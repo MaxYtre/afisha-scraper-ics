@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:golodnye-igry-rassvet-zhatvy-1001731-2026-11-27@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 7.6\nКинопоиск: 7.3\n
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Мазерати
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:mazerati-1002679-2026-12-07@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.6\n\nО фил
@@ -50,29 +50,30 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/mazerati-1002679/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Ведьмин лес
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261203
-DTSTAMP:20261207T190528Z
-UID:vedmin-les-1003904-2026-12-03@perm-cinema
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261208T180135Z
+UID:vedmin-les-1003904-2026-12-10@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:6+\nСтрана США\nIMDb: 8.7\nКинопоиск: 8.2\n
- \nО фильме Когда стая ворон похищает мале
- нького брата Прю МакКил\, девочка отправ
- ляется на его поиски в заколдованный лес
-  у самой окраины города. Вместе с верным\,
-  но неуклюжим одноклассником Кертисом е
- й предстоит исследовать мир\, населенный
-  говорящими животными\, разбойниками и д
- ревними могущественными ...\n\nТрейлер: https
- ://www.youtube.com/watch?v=YnjDLtL98uA\n\nПодробнее: https://www.
- afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
+DESCRIPTION:18+\nСтрана США\nIMDb: 8.7\nКинопоиск: 8.4\n
+ Средняя цена: 406 ₽\n\nО фильме Когда стая в
+ орон похищает маленького брата Прю МакК
+ ил\, девочка отправляется на его поиски в
+  заколдованный лес у самой окраины го�р
+ ода. Вместе с верным\, но неуклюжим однок
+ лассником Кертисом ей предстоит исследо
+ вать мир\, населенный говорящими животны
+ ми\, разбойниками и древними могуществен
+ ными...\n\nТрейлер: https://www.youtube.com/watch?v=W8q_hYcu-fQ
+ \n\nПодробнее: https://www.afisha.ru/prm/schedule_cinema_product/
+ vedmin-les-1003904/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Рокки — это я
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:rokki-eto-ya-1001981-2026-12-03@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 8.2\n\nВдох
@@ -93,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Сумерки. Сага. Рассвет: Часть 1
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:sumerki-saga-rassvet-chast-1-202689-2026-12-10@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 5.0\nКинопоиск: 6.6\n
@@ -114,21 +115,21 @@ BEGIN:VEVENT
 SUMMARY:🎬 Щелкунчик и Крысиный король
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:shchelkunchik-i-krysiniy-korol-199432-2026-12-09@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана Великобритания\nIMDb: 7.6\nКи
- нопоиск: 3.0\nСредняя цена: 464 ₽\n\nО фильме 
- Вена\, 1920-е годы. Девятилетняя Мэри живет 
- в доме\, который полон прекрасных вещей и
-  одиночества. Брат Макс\, неутомимый прок
- азник\, донимает ее\, а родители\, хотя и г
- орячо ее любят\, слишком заняты\, чтобы уд
- елять ей достаточно внимания. Мэри тоску
- ет по общению с друзьями и приключениям. 
- Наканун...\n\nТрейлер: https://www.youtube.com/watch?v=g6qr4
- mMlw2g\n\nПодробнее: https://www.afisha.ru/prm/schedule_cinema_pr
- oduct/shchelkunchik-i-krysiniy-korol-199432/
+ нопоиск: 3.0\n\nО фильме Вена\, 1920-е годы. Дев
+ ятилетняя Мэри живет в доме\, который пол
+ он прекрасных вещей и одиночества. Брат 
+ Макс\, неутомимый проказник\, донимает ее
+ \, а родители\, хотя и горячо ее любят\, сли
+ шком заняты\, чтобы уделять ей достаточн
+ о внимания. Мэри тоскует по общению с дру
+ зьями и приключениям. Наканун...\n\nТрейле
+ р: https://www.youtube.com/watch?v=g6qr4mMlw2g\n\nПодробнее: htt
+ ps://www.afisha.ru/prm/schedule_cinema_product/shchelkunchik-i-krysiniy-ko
+ rol-199432/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/shchelkunchik-i-krys
  iniy-korol-199432/
 END:VEVENT
@@ -136,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 ДворняШка
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:dvornyashka-1004084-2026-12-08@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана США\n\nО фильме Наш дворов
@@ -153,74 +154,31 @@ DESCRIPTION:6+\nСтрана США\n\nО фильме Наш дворов
 URL:https://www.afisha.ru/prm/schedule_cinema_product/dvornyashka-1004084/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Плетеный муж
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261126
-DTSTAMP:20261207T190528Z
-UID:pleteniy-muzh-1004533-2026-11-26@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nIMDb: 7.4\nКинопоиск: 7.7\n
- \nО фильме Устав от насмешек всей деревни
- \, Рыбачка просит Корзинщика сплести ей м
- ужа из лозы и получает верного\, заботлив
- ого и очень привлекательного супруга. Од
- нако счастливая любовь Рыбачки оказывае
- тся для соседей испытанием\, к которому о
- ни не готовы. Привычная жизнь деревни ру
- шится на глазах.\n\nТрейлер: https://www.youtube.com/w
- atch?v=3FqCH-Q_3TM\n\nПодробнее: https://www.afisha.ru/prm/schedu
- le_cinema_product/pleteniy-muzh-1004533/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/pleteniy-muzh-100453
- 3/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Дневник Бриджит Джонс
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:dnevnik-bridzhit-dzhons-168335-2026-12-09@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Франция\nIMDb: 6.8\nКинопоис
- к: 7.4\nСредняя цена: 431 ₽\n\nКомедия по бест
- селлеру Хелен Филдинг про толстую неукл
- южую англичанку Ужасна жизнь британской
-  девушки: даже малознакомые люди на вече
- ринке гадко интересуются\, почему она не 
- замужем. Не умея перевести разговор на д
- ругую тему\, 32-летняя Бриджит Джонс (Зель
- вегер) страдает\, много пьет\, ест и спит с
- о сво...\n\nТрейлер: https://www.youtube.com/watch?v=xjlKnDWZYz
- c\n\nПодробнее: https://www.afisha.ru/prm/schedule_cinema_product
- /dnevnik-bridzhit-dzhons-168335/
+ к: 7.4\n\nКомедия по бестселлеру Хелен Филд
+ инг про толстую неуклюжую англичанку Уж
+ асна жизнь британской девушки: даже мало
+ знакомые люди на вечеринке гадко интере
+ суются\, почему она не замужем. Не умея пе
+ ревести разговор на другую тему\, 32-летня
+ я Бриджит Джонс (Зельвегер) страдает\, мн
+ ого пьет\, ест и спит со сво...\n\nТрейлер: htt
+ ps://www.youtube.com/watch?v=xjlKnDWZYzc\n\nПодробнее: https://ww
+ w.afisha.ru/prm/schedule_cinema_product/dnevnik-bridzhit-dzhons-168335/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/dnevnik-bridzhit-dzh
  ons-168335/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Астрал. Иной мир
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261207T190528Z
-UID:astral-inoy-mir-1003518-2026-12-07@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Индонезия\nIMDb: 6.3\n\nО филь
- ме Ночная поездка матери и ее слабовидящ
- ей дочери превращается в кошмар\, когда и
- х ав�тобус ломается посреди проклятого 
- леса. Пока мать отчаянно ищет пропавшего
-  ребенка в реальном мире\, девочка оказыв
- ается заперта в зловещем «ином мире» — и
- скаженной и смертельно опасной реальнос
- ти. Чтобы выжить...\n\nТрейлер: https://www.youtube.co
- m/watch?v=b23r0XvWW_Q\n\nПодробнее: https://www.afisha.ru/prm/sch
- edule_cinema_product/astral-inoy-mir-1003518/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-inoy-mir-1003
- 518/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Гнев улья
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:gnev-ulya-1004785-2026-12-04@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 6.1\n\nПчел
@@ -237,11 +195,33 @@ DESCRIPTION:18+\nСтрана США\nКинопоиск: 6.1\n\nПчел
 URL:https://www.afisha.ru/prm/schedule_cinema_product/gnev-ulya-1004785/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 ДримКвил. Корпорация грез
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261208T180135Z
+UID:drimkvil-korporaciya-grez-1004787-2026-12-17@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:16+\nСтрана США\nКинопоиск: 5.3\nСредн
+ яя цена: 350 ₽\n\nО фильме В недалеком будущ
+ ем уставшая от работы и семейных проблем
+  Кэрол отпр�авляется в виртуальный оздо
+ ровительный ретрит\, надеясь наладить св
+ ою жизнь. Вернувшись домой\, она обнаружи
+ вает\, что ее место заняла безупречная ко
+ пия\, от которой в восторге вся ее семья. 
+ Сможет ли Кэрол вернуть свою жизнь\,...\n\nТ
+ рейлер: https://www.youtube.com/watch?v=YUN6b41_VXc\n\nПодроб
+ нее: https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korpora
+ ciya-grez-1004787/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korporaciya
+ -grez-1004787/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Созданный в Бездне: Тайна пробуж
  дения
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:sozdanniy-v-bezdne-tiyna-probuzhdeniya-1005203-2026-12-08@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Япония\n\nО фильме Найдя 
@@ -259,52 +239,72 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/sozdanniy-v-bezdne-t
  iyna-probuzhdeniya-1005203/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Нуреев: Щелкунчик
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261207T190528Z
-UID:nureev-shchelkunchik-218002-2026-12-16@perm-cinema
+SUMMARY:🎬 Плетеный муж
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261126
+DTSTAMP:20261208T180135Z
+UID:pleteniy-muzh-1004533-2026-11-26@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:6+\nСтрана Австрия\nСредняя цена: 500 
- ₽\n\nО фильме Постановка театра Wiener Staatsoper
-  (Австрия).\nЮная Клара взрослеет. Родные\,
-  друзья — все теперь кажутся не такими\, 
- как прежде. А помыслы заняты поиском «ид
- еального возлюбленного». Способного рад
- и нее на подвиг\, галантного\, внимательн
- ого и милого. И конечно\, немного волшебн
- ика. Во сне Клара...\n\nТрейлер: https://www.youtube.c
- om/watch?v=TOlx-xN4IQQ\n\nПодробнее: https://www.afisha.ru/prm/sc
- hedule_cinema_product/nureev-shchelkunchik-218002/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/nureev-shchelkunchik
- -218002/
+DESCRIPTION:18+\nСтрана США\nIMDb: 7.4\nКинопоиск: 7.7\n
+ \nО фильме Устав от насмешек всей деревни
+ \, Рыбачка просит Корзинщика сплести ей м
+ ужа из лозы и получает верного\, заботлив
+ ого и очень привлекательного супруга. Од
+ нако счастливая любовь Рыбачки оказывае
+ тся для соседей испытанием\, к которому о
+ ни не готовы. Привычная жизнь деревни ру
+ шится на глазах.\n\nТрейлер: https://www.youtube.com/w
+ atch?v=3FqCH-Q_3TM\n\nПодробнее: https://www.afisha.ru/prm/schedu
+ le_cinema_product/pleteniy-muzh-1004533/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/pleteniy-muzh-100453
+ 3/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Чернила
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:chernila-1004160-2026-12-11@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Великобритания\nСредняя
-  цена: 678 ₽\n\nО фильме Амбициозный медиам
- агнат Руперт Мердок покупает убыточную 
- газету и поручает дерзкому журналисту Л
- арри Лэмбу превратить ее в машину сенсац
- ий\, используя громкие заголовки\, сканда
- лы и сплетни. Но чем выше взлетают продаж
- и\, тем быстрее каждый из них становится 
- заложником собственной игры без пра...\n\n
- Трейлер: https://www.youtube.com/watch?v=IdIaiqvtUCw\n\nПодро
- бнее: https://www.afisha.ru/prm/schedule_cinema_product/chernila-10041
- 60/
+DESCRIPTION:18+\nСтрана Великобритания\n\nО филь
+ ме Амбициозный медиамагнат Руперт Мердо
+ к покупает убыточную газету и поручает д
+ ерзкому журналисту Ларри Лэмбу преврати
+ ть ее в машину сенсаций\, используя громк
+ ие заголовки\, скандалы и сплетни. Но чем 
+ выше взлетают продажи\, тем быстрее кажд
+ ый из них становится заложником собстве
+ нной игры без пра...\n\nТрейлер: https://www.youtube.
+ com/watch?v=IdIaiqvtUCw\n\nПодробнее: https://www.afisha.ru/prm/s
+ chedule_cinema_product/chernila-1004160/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/chernila-1004160/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Астрал. Иной мир
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261208T180135Z
+UID:astral-inoy-mir-1003518-2026-12-07@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана Индонезия\nIMDb: 6.3\n\nО филь
+ ме Ночная поездка матери и ее слабовидящ
+ ей дочери превращается в кошмар\, когда и
+ х ав�тобус ломается посреди проклятого 
+ леса. Пока мать отчаянно ищет пропавшего
+  ребенка в реальном мире\, девочка оказыв
+ ается заперта в зловещем «ином мире» — и
+ скаженной и смертельно опасной реальнос
+ ти. Чтобы выжить...\n\nТрейлер: https://www.youtube.co
+ m/watch?v=b23r0XvWW_Q\n\nПодробнее: https://www.afisha.ru/prm/sch
+ edule_cinema_product/astral-inoy-mir-1003518/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-inoy-mir-1003
+ 518/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Женщина в черном. Восставшая
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:zhenshchina-v-chernom-vosstavshaya-1005360-2026-12-04@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Индонезия\nIMDb: 4.7\n\nО филь
@@ -322,10 +322,99 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/zhenshchina-v-cherno
  m-vosstavshaya-1005360/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Нуреев: Щелкунчик
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261208T180135Z
+UID:nureev-shchelkunchik-218002-2026-12-16@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:6+\nСтрана Австрия\n\nО фильме Поста
+ новка театра Wiener Staatsoper (Австрия).\nЮная Кл
+ ара взрослеет. Родные\, друзья — все тепе
+ рь кажутся не такими\, как прежде. А помыс
+ лы заняты поиском «идеального возлюблен
+ ного». Способного ради нее на подвиг\, га
+ лантного\, внимательного и милого. И коне
+ чно\, немного волшебника. Во сне Клара...\n
+ \nТрейлер: https://www.youtube.com/watch?v=TOlx-xN4IQQ\n\nПодр
+ обнее: https://www.afisha.ru/prm/schedule_cinema_product/nureev-shche
+ lkunchik-218002/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/nureev-shchelkunchik
+ -218002/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Унесенные призраками
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261208T180135Z
+UID:unesennye-prizrakami-170648-2026-12-10@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:12+\nСтрана Япония\nКинопоиск: 8.6\nСр
+ едняя цена: 200 ₽\n\nАниме Миядзаки о прикл
+ ючениях десятилетней Тихиро в мире духо
+ в и колдунов Захватывающая сказка о прик
+ лючениях десятилетней Тихиро в мире дух
+ ов и колдунов — фильм-классика японской 
+ анимации Миядзаки\, о котором Акира Куро
+ сава сказал: «Нельзя преуменьшать значе
+ ние творчества Миядзаки\, сравнивая его 
+ с м...\n\nТрейлер: https://s4.afisha.ru/mediastorage/a3/67/bb24a5
+ 8ea7f649b29e3b366d67a3.mp4#t=0.1\n\nПостер: https://img11.rl0.ru/afi
+ sha/e1050x600p28x0f2523x1442q85i/s3.afisha.ru/mediastorage/4c/27/45c0ae92f
+ fae4d9cabde19a0274c.jpg\n\nПодробнее: https://www.afisha.ru/prm/s
+ chedule_cinema_product/unesennye-prizrakami-170648/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/unesennye-prizrakami
+ -170648/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Globe: Двенадцатая ночь
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261208T180135Z
+UID:globe-dvenadcataya-noch-219085-2026-12-29@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 8.9\nК
+ инопоиск: 8.8\n\nО фильме «Двенадцатая ночь
+ » — комедия запутанных романтических от
+ ношений\, искрящаяся наиболее изящными д
+ иалогами\, когда-либо написанными Уиллья
+ мом Шекспиром.\n\nВсе роли в спектакле (ка
+ к и полагалось во времена Шекспира) испо
+ лняются исключительно мужчинами. Костюм
+ ы\, музыка и хореография в этом спектак...
+ \n\nТрейлер: https://www.youtube.com/watch?v=R39jE4SUEF4\n\nПод
+ робнее: https://www.afisha.ru/prm/schedule_cinema_product/globe-dven
+ adcataya-noch-219085/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/globe-dvenadcataya-n
+ och-219085/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Роберт Уилсон. Красота — в загад
+ ке
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261213
+DTSTAMP:20261208T180135Z
+UID:robert-uilson-krasota-v-zagadke-1005068-2026-12-13@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана Германия\n\nО фильме Уинс
+ тон Черчилль как-то сказал о «загадке\, з
+ авернутой в тайну и помещенной внутрь го
+ ловоломки». Ничто не описывает точнее си
+ мволичный мир Роберта Уилсона. Что связы
+ вает минималистичную бензоколонку с сон
+ етами Шекспира? Почему Парсифаль носит т
+ реугольный шлем? Как Алиса из Страны чуд
+ ес оказа...\n\nТрейлер: https://www.youtube.com/watch?v=BxvR
+ UBqV3jo\n\nПодробнее: https://www.afisha.ru/prm/schedule_cinema_p
+ roduct/robert-uilson-krasota-v-zagadke-1005068/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/robert-uilson-krasot
+ a-v-zagadke-1005068/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Адский Голливуд
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:adskiy-gollivud-1004998-2026-11-27@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 5.0\n\nО фильме Нач
@@ -342,52 +431,31 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/adskiy-gollivud-1004
  998/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Globe: Двенадцатая ночь
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261207T190528Z
-UID:globe-dvenadcataya-noch-219085-2026-12-29@perm-cinema
+SUMMARY:🎬 Взрослые под присмотром
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261208T180135Z
+UID:vzroslye-pod-prismotrom-1004449-2026-12-11@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 8.9\nК
- инопоиск: 8.8\nСредняя цена: 500 ₽\n\nО фильме
-  «Двенадцатая ночь» — комедия запутанны
- х романтических отношений\, искрящаяся н
- аиболее изящными диалогами\, когда-либо 
- написанными Уилльямом Шекспиром.\n\nВсе р
- оли в спектакле (как и полагалось во врем
- ена Шекспира) исполняются исключительно
-  мужчинами. Костюмы\, музыка и хореографи
- я в этом спектак...\n\nТрейлер: https://www.youtube.co
- m/watch?v=R39jE4SUEF4\n\nПодробнее: https://www.afisha.ru/prm/sch
- edule_cinema_product/globe-dvenadcataya-noch-219085/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/globe-dvenadcataya-n
- och-219085/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Риголетто
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261207T190528Z
-UID:rigoletto-201168-2026-12-26@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Германия\nСредняя цена: 6
- 50 ₽\n\nО фильме Лучано Паваротти в фильме
- \, пропитанном духом Ренессанса. Обязате
- льный пункт в меню каждого оперного гурм
- ана.\nФильм Поннеля\, рассказывающий мело
- драматичную кровавую историю о горбатом
-  шуте\, его похищенной дочери и мести\, ко
- торая обернулась ужасной катастрофой\, в
- оспроизводит вердиевскую драму...\n\nТрей
- лер: https://www.youtube.com/watch?v=b9fzcKOaftA\n\nПодробнее:
-  https://www.afisha.ru/prm/schedule_cinema_product/rigoletto-201168/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/rigoletto-201168/
+DESCRIPTION:18+\nСтрана Швеция\nСредняя цена: 330 
+ ₽\n\nО фильме Трое отцов отправляются соп
+ ровождать дочерей-подростков в школьный
+  лагерь на далеком архипелаге. Но поездк
+ а идет не по плану — взрослые теряют кон
+ троль над происходящим: их собственное п
+ рошлое дает о себе знать\, а безобидные с
+ соры перерастают в жестокую борьбу за вл
+ асть. Вскоре становится я...\n\nТрейлер: https
+ ://www.youtube.com/watch?v=ke00C6G7ewg\n\nПодробнее: https://www.
+ afisha.ru/prm/schedule_cinema_product/vzroslye-pod-prismotrom-1004449/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/vzroslye-pod-prismot
+ rom-1004449/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Дебют
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:debyut-1004401-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.7\n\nО фил
@@ -407,143 +475,29 @@ BEGIN:VEVENT
 SUMMARY:🎬 Globe: Зимняя сказка
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:globe-zimnyaya-skazka-244800-2026-12-20@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 5.6\nС
- редняя цена: 500 ₽\n\nО фильме Беспроблемна
- я глобусовская постановка одной из «про
- блемных» поздних пьес Шекспира.\n«Зимняя
-  сказка» — манифест тотальной драматург
- ической свободы позднего Шекспира — ожи
- вает на сцене «Глобуса» в постановке вет
- ерана TheatreHD Бланш МакИнтайр. Подобно бол
- ьшому дирижеру\, выжимающему из оркестра
- ...\n\nТрейлер: https://www.youtube.com/watch?v=9ayu890NSNY\n\nПо
- дробнее: https://www.afisha.ru/prm/schedule_cinema_product/globe-zi
- mnyaya-skazka-244800/
+DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 5.6\n\n
+ О фильме Беспроблемная глобусовская пос
+ тановка одной из «проблемных» поздних п
+ ьес Шекспира.\n«Зимняя сказка» — манифес
+ т тотальной драматургической свободы по
+ зднего Шекспира — оживает на сцене «Гло
+ буса» в постановке ветерана TheatreHD Бланш 
+ МакИнтайр. Подобно большому дирижеру\, в
+ ыжимающему из оркестра...\n\nТрейлер: https://w
+ ww.youtube.com/watch?v=9ayu890NSNY\n\nПодробнее: https://www.afis
+ ha.ru/prm/schedule_cinema_product/globe-zimnyaya-skazka-244800/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/globe-zimnyaya-skazk
  a-244800/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Роберт Уилсон. Красота — в загад
- ке
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261207T190528Z
-UID:robert-uilson-krasota-v-zagadke-1005068-2026-12-13@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Германия\nСредняя цена: 4
- 00 ₽\n\nО фильме Уинстон Черчилль как-то ск
- азал о «загадке\, завернутой в тайну и по
- мещенной внутрь головоломки». Ничто не о
- писывает точнее символичный мир Роберта
-  Уилсона. Что связывает минималистичную 
- бензоколонку с сонетами Шекспира? Почем
- у Парсифаль носит треугольный шлем? Как 
- Алиса из Страны чудес оказа...\n\nТрейлер: h
- ttps://www.youtube.com/watch?v=BxvRUBqV3jo\n\nПодробнее: https://
- www.afisha.ru/prm/schedule_cinema_product/robert-uilson-krasota-v-zagadke-
- 1005068/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/robert-uilson-krasot
- a-v-zagadke-1005068/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Курентзис: Утопия
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261208
-DTSTAMP:20261207T190528Z
-UID:kurentzis-utopiya-307153-2026-12-08@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:12+\nСтрана Австрия\nСредняя цена: 500
-  ₽\n\nО фильме Теодор Курентзис представл
- яет международный фестивальный оркестр 
- Utopia\, в котором принимают участие 116 музы
- кантов из 30 стран мира.\nПрограмма первог
- о концерта Utopia включает произведения\, э
- талонно воплощающие творческие установ
- ки своей эпохи — первых десятилетий XX ве
- ка. Оркестр исполняе...\n\nТрейлер: https://www.yo
- utube.com/watch?v=pSuCutpsVPg\n\nПодробнее: https://www.afisha.ru
- /prm/schedule_cinema_product/kurentzis-utopiya-307153/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/kurentzis-utopiya-30
- 7153/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 TheatreHD: Дрезден. Щелкунчик
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261212
-DTSTAMP:20261207T190528Z
-UID:theatrehd-drezden-shchelkunchik-1002116-2026-12-12@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:6+\nСтрана Германия\nСредняя цена: 50
- 0 ₽\n\nО фильме Удивительно атмосферная\, 
- даже по меркам классических «Щелкунчико
- в»\, по-настоящему рождественская версия
-  балета со сцены Дрезденской оперы.\nСказ
- ка рождается на глазах у зрителей благод
- аря одному фантазеру и двум найденным им
-  на рождественской ярмарке игрушкам — Щ
- елкунчику и мыши.\n\nМир детски...\n\nТрейле
- р: https://www.youtube.com/watch?v=VuZPXNa9KMA\n\nПодробнее: htt
- ps://www.afisha.ru/prm/schedule_cinema_product/theatrehd-drezden-shchelkun
- chik-1002116/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-drezden-sh
- chelkunchik-1002116/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 TheatreHD: Баден-Баден. Любовный напит
- ок
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261207T190528Z
-UID:theatrehd-baden-baden-lyubovniy-napitok-217999-2026-12-18@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:16+\nСтрана Германия\nСредняя цена: 6
- 50 ₽\n\nО фильме Ковбойское бельканто. Опе
- ра в стиле «Человека с бульвара Капуцино
- в».\nБилеты на «Любовный напиток» Троицк
- ого фестиваля в Баден-Бадене разлетелис
- ь мгновенно\, а критики до сих пор вспоми
- нают этот спектакль как одну из самых см
- елых и обаятельных интерпретаций донице
- ттиевского шедевра. Все потом...\n\nТрейле
- р: https://www.youtube.com/watch?v=x4pXU5Qx1zc\n\nПодробнее: htt
- ps://www.afisha.ru/prm/schedule_cinema_product/theatrehd-baden-baden-lyubo
- vniy-napitok-217999/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-baden-bade
- n-lyubovniy-napitok-217999/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 TheatreHD: Венская опера. Волшебная фл
- ейта
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261207T190528Z
-UID:theatrehd-venskaya-opera-volshebnaya-fleyta-1004527-2026-12-15@perm-ci
- nema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:16+\nСтрана Австрия\nСредняя цена: 650
-  ₽\n\nО фильме Масонская притча в стиле Хи
- чкока — неожиданная венская трактовка М
- оцарта.\n«Волшебная флейта» с венской сц
- ены разрушает привычные представления о
-  «сказочной» опере Моцарта. Режиссер Бар
- бора Горакова и сценограф Фалько Хероль
- д превратили Большой зал Венской оперы в
-  сюрреалистический дом с при...\n\nТрейлер:
-  https://www.youtube.com/watch?v=esvSTRUufhc\n\nПодробнее: https:
- //www.afisha.ru/prm/schedule_cinema_product/theatrehd-venskaya-opera-volsh
- ebnaya-fleyta-1004527/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-venskaya-o
- pera-volshebnaya-fleyta-1004527/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
  ой королеве
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261207T190528Z
+DTSTAMP:20261208T180135Z
 UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-11@perm-c
  inema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
@@ -560,5 +514,91 @@ DESCRIPTION:6+\nСтрана Норвегия\n\nО фильме Юная
  roduct/kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/kay-i-gerda-puteshes
  tvie-k-snezhnoy-koroleve-1002476/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 TheatreHD: Дрезден. Щелкунчик
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261208T180135Z
+UID:theatrehd-drezden-shchelkunchik-1002116-2026-12-12@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:6+\nСтрана Германия\n\nО фильме Удив
+ ительно атмосферная\, даже по меркам кла
+ ссических «Щелкунчиков»\, по-настоящему 
+ рождественская версия балета со сцены Д
+ резденской оперы.\nСказка рождается на г
+ лазах у зрителей благодаря одному фанта
+ зеру и двум найденным им на рождественск
+ ой ярмарке игрушкам — Щелкунчику и мыши.
+ \n\nМир детски...\n\nТрейлер: https://www.youtube.com/watc
+ h?v=VuZPXNa9KMA\n\nПодробнее: https://www.afisha.ru/prm/schedule_
+ cinema_product/theatrehd-drezden-shchelkunchik-1002116/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-drezden-sh
+ chelkunchik-1002116/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 TheatreHD: Баден-Баден. Любовный напит
+ ок
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261208T180135Z
+UID:theatrehd-baden-baden-lyubovniy-napitok-217999-2026-12-18@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:16+\nСтрана Германия\n\nО фильме Ковб
+ ойское бельканто. Опера в стиле «Человек
+ а с бульвара Капуцинов».\nБилеты на «Любо
+ вный напиток» Троицкого фестиваля в Бад
+ ен-Бадене разлетелись мгновенно\, а крит
+ ики до сих пор вспоминают этот спектакль
+  как одну из самых смелых и обаятельных и
+ нтерпретаций доницеттиевского шедевра. 
+ Все потом...\n\nТрейлер: https://www.youtube.com/watch?v=x4
+ pXU5Qx1zc\n\nПодробнее: https://www.afisha.ru/prm/schedule_cinema
+ _product/theatrehd-baden-baden-lyubovniy-napitok-217999/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-baden-bade
+ n-lyubovniy-napitok-217999/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Риголетто
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261208T180135Z
+UID:rigoletto-201168-2026-12-26@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана Германия\n\nО фильме Луча
+ но Паваротти в фильме\, пропитанном духо
+ м Ренессанса. Обязательный пункт в меню 
+ каждого оперного гурмана.\nФильм Поннеля
+ \, рассказывающий мелодраматичную крова
+ вую историю о горбатом шуте\, его похищен
+ ной дочери и мести\, которая обернулась у
+ жасной катастрофой\, воспроизводит верд
+ иевскую драму...\n\nТрейлер: https://www.youtube.com/wa
+ tch?v=b9fzcKOaftA\n\nПодробнее: https://www.afisha.ru/prm/schedul
+ e_cinema_product/rigoletto-201168/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/rigoletto-201168/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 TheatreHD: Венская опера. Волшебная фл
+ ейта
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261208T180135Z
+UID:theatrehd-venskaya-opera-volshebnaya-fleyta-1004527-2026-12-15@perm-ci
+ nema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:16+\nСтрана Австрия\n\nО фильме Масон
+ ская притча в стиле Хичкока — неожиданн
+ ая венская трактовка Моцарта.\n«Волшебна
+ я флейта» с венской сцены разрушает прив
+ ычные представления о «сказочной» опере
+  Моцарта. Режиссер Барбора Горакова и сц
+ енограф Фалько Херольд превратили Больш
+ ой зал Венской оперы в сюрреалистически
+ й дом с при...\n\nТрейлер: https://www.youtube.com/watch?v=
+ esvSTRUufhc\n\nПодробнее: https://www.afisha.ru/prm/schedule_cine
+ ma_product/theatrehd-venskaya-opera-volshebnaya-fleyta-1004527/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-venskaya-o
+ pera-volshebnaya-fleyta-1004527/
 END:VEVENT
 END:VCALENDAR
