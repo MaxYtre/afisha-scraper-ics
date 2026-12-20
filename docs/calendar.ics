@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-11@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 7.6\nКинопоиск: 7.6\n
@@ -29,10 +29,51 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/golodnye-igry-rassve
  t-zhatvy-1001731/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Мазерати
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261220T115648Z
+UID:mazerati-1002679-2026-12-07@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.6\n\nО фил
+ ьме В 1914 году Альфьери Мазерати открывае
+ т автомастерскую\, а вскоре вместе с млад
+ шими братья�ми Биндо и Эрнесто они конс
+ труируют свой первый спортивный автомоб
+ иль. Их путь начинается в небольшой маст
+ ерской в Болонье\, но семейная идея быстр
+ о превращается в дело всей жизни. На пути
+  к созданию бу...\n\nТрейлер: https://www.youtube.com/wa
+ tch?v=tbpSj_gGCuc\n\nПодробнее: https://www.afisha.ru/prm/schedul
+ e_cinema_product/mazerati-1002679/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/mazerati-1002679/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Астрал. Ритуал Сантет
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261220T115648Z
+UID:astral-ritual-santet-1005011-2026-12-18@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана Индонезия\n\nО фильме Уче
+ ник закрытой школы Сатрио становится св
+ идетелем серии зверских убийств: неизве
+ стные в масках и черной одежде жестоко р
+ асправляются с его учителями и друзьями.
+  Вскоре он выясняет\, что причиной стали 
+ массовые обвинения в черной магии\, из-за
+  которых люди убивают всех\, кто попал по
+ д подозрен...\n\nТрейлер: https://www.youtube.com/watch?v=
+ W8FUcJbD270\n\nПодробнее: https://www.afisha.ru/prm/schedule_cine
+ ma_product/astral-ritual-santet-1005011/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-ritual-santet
+ -1005011/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Унесенные призраками
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:unesennye-prizrakami-170648-2026-12-10@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:12+\nСтрана Япония\nКинопоиск: 8.6\n\nА
@@ -53,51 +94,31 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/unesennye-prizrakami
  -170648/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Мазерати
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261219T114652Z
-UID:mazerati-1002679-2026-12-07@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.6\n\nО фил
- ьме В 1914 году Альфьери Мазерати открывае
- т автомастерскую\, а вскоре вместе с млад
- шими братья�ми Биндо и Эрнесто они конс
- труируют свой первый спортивный автомоб
- иль. Их путь начинается в небольшой маст
- ерской в Болонье\, но семейная идея быстр
- о превращается в дело всей жизни. На пути
-  к созданию бу...\n\nТрейлер: https://www.youtube.com/wa
- tch?v=tbpSj_gGCuc\n\nПодробнее: https://www.afisha.ru/prm/schedul
- e_cinema_product/mazerati-1002679/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/mazerati-1002679/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Астрал. Ритуал Сантет
+SUMMARY:🎬 Рокки — это я
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261219T114652Z
-UID:astral-ritual-santet-1005011-2026-12-18@perm-cinema
+DTSTAMP:20261220T115648Z
+UID:rokki-eto-ya-1001981-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Индонезия\n\nО фильме Уче
- ник закрытой школы Сатрио становится св
- идетелем серии зверских убийств: неизве
- стные в масках и черной одежде жестоко р
- асправляются с его учителями и друзьями.
-  Вскоре он выясняет\, что причиной стали 
- массовые обвинения в черной магии\, из-за
-  которых люди убивают всех\, кто попал по
- д подозрен...\n\nТрейлер: https://www.youtube.com/watch?v=
- W8FUcJbD270\n\nПодробнее: https://www.afisha.ru/prm/schedule_cine
- ma_product/astral-ritual-santet-1005011/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-ritual-santet
- -1005011/
+DESCRIPTION:18+\nСтрана США\nКинопоиск: 8.1\n\nВдох
+ новляющий байопик о Сильвестре Сталлоне
+  от оскароносного режиссера «Зеленой кн
+ иги» Реальная история невероятного успе
+ ха. Начинающий актер Сильвестр Сталлоне 
+ пишет сценарий про молодого боксера. Бле
+ стящую историю хочет купить крупная гол
+ ливудская студия\, но Сталлоне готов ее п
+ родать только при ус...\n\nТрейлер: https://www.yo
+ utube.com/watch?v=V_g_Ut0jO-0\n\nПодробнее: https://www.afisha.ru
+ /prm/schedule_cinema_product/rokki-eto-ya-1001981/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981
+ /
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Чернила
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:chernila-1004160-2026-12-11@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Великобритания\n\nО филь
@@ -117,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Сумерки. Сага. Рассвет: Часть 1
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:sumerki-saga-rassvet-chast-1-202689-2026-12-21@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 5.0\nКинопоиск: 6.6\n
@@ -138,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Ведьмин лес
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:vedmin-les-1003904-2026-12-10@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 8.7\nКинопоиск: 8.4\n
@@ -158,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Мангуст
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:mangust-1005317-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Австралия\nКинопоиск: 5.4
@@ -173,74 +194,11 @@ DESCRIPTION:18+\nСтрана Австралия\nКинопоиск: 5.4
 URL:https://www.afisha.ru/prm/schedule_cinema_product/mangust-1005317/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Рокки — это я
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261219T114652Z
-UID:rokki-eto-ya-1001981-2026-12-18@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nКинопоиск: 8.1\n\nВдох
- новляющий байопик о Сильвестре Сталлоне
-  от оскароносного режиссера «Зеленой кн
- иги» Реальная история невероятного успе
- ха. Начинающий актер Сильвестр Сталлоне 
- пишет сценарий про молодого боксера. Бле
- стящую историю хочет купить крупная гол
- ливудская студия\, но Сталлоне готов ее п
- родать только при ус...\n\nТрейлер: https://www.yo
- utube.com/watch?v=V_g_Ut0jO-0\n\nПодробнее: https://www.afisha.ru
- /prm/schedule_cinema_product/rokki-eto-ya-1001981/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Плетеный муж
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261219T114652Z
-UID:pleteniy-muzh-1004533-2026-12-14@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nIMDb: 7.4\nКинопоиск: 7.5\n
- \nО фильме Устав от насмешек всей деревни
- \, Рыбачка просит Корзинщика сплести ей м
- ужа из лозы и получает верного\, заботлив
- ого и очень привлекательного супруга. Од
- нако счастливая любовь Рыбачки оказывае
- тся для соседей испытанием\, к которому о
- ни не готовы. Привычная жизнь деревни ру
- шится на глазах.\n\nТрейлер: https://www.youtube.com/w
- atch?v=fg4oXsFcdiI\n\nПодробнее: https://www.afisha.ru/prm/schedu
- le_cinema_product/pleteniy-muzh-1004533/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/pleteniy-muzh-100453
- 3/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Призрак оперы
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261227
-DTSTAMP:20261219T114652Z
-UID:prizrak-opery-1003516-2026-12-27@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:16+\nСтрана Франция\nКинопоиск: 7.8\n\n
- О фильме Юная Анастасия приезжает в Пари
- ж\, чтобы осуществить свою мечту и танцев
- ать на сцене легендарной Оперы Гарнье. Н
- о все меняется после встречи с таинствен
- ным Призраком\, скрывающимся в стенах те
- атра. Между ними возникает чувство\, кото
- рому невозможно сопротивляться\, даже ко
- гда вокруг начинают пр...\n\nТрейлер: https://ww
- w.youtube.com/watch?v=QIoJMP9iTQQ\n\nПодробнее: https://www.afish
- a.ru/prm/schedule_cinema_product/prizrak-opery-1003516/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/prizrak-opery-100351
- 6/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
  ой королеве
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-11@perm-c
  inema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
@@ -262,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 ДримКвил. Корпорация грез
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:drimkvil-korporaciya-grez-1004787-2026-12-17@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:16+\nСтрана США\nКинопоиск: 5.3\n\nО фил
@@ -280,11 +238,32 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korporaciya
  -grez-1004787/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Плетеный муж
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261220T115648Z
+UID:pleteniy-muzh-1004533-2026-12-14@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nIMDb: 7.4\nКинопоиск: 7.5\n
+ \nО фильме Устав от насмешек всей деревни
+ \, Рыбачка просит Корзинщика сплести ей м
+ ужа из лозы и получает верного\, заботлив
+ ого и очень привлекательного супруга. Од
+ нако счастливая любовь Рыбачки оказывае
+ тся для соседей испытанием\, к которому о
+ ни не готовы. Привычная жизнь деревни ру
+ шится на глазах.\n\nТрейлер: https://www.youtube.com/w
+ atch?v=fg4oXsFcdiI\n\nПодробнее: https://www.afisha.ru/prm/schedu
+ le_cinema_product/pleteniy-muzh-1004533/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/pleteniy-muzh-100453
+ 3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Созданный в Бездне: Тайна пробуж
  дения
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:sozdanniy-v-bezdne-tiyna-probuzhdeniya-1005203-2026-12-14@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Япония\n\nО фильме Найдя 
@@ -305,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Дебют
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:debyut-1004401-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.7\n\nО фил
@@ -322,10 +301,31 @@ DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.7\n\nО фил
 URL:https://www.afisha.ru/prm/schedule_cinema_product/debyut-1004401/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Призрак оперы
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261227
+DTSTAMP:20261220T115648Z
+UID:prizrak-opery-1003516-2026-12-27@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:16+\nСтрана Франция\nКинопоиск: 7.8\n\n
+ О фильме Юная Анастасия приезжает в Пари
+ ж\, чтобы осуществить свою мечту и танцев
+ ать на сцене легендарной Оперы Гарнье. Н
+ о все меняется после встречи с таинствен
+ ным Призраком\, скрывающимся в стенах те
+ атра. Между ними возникает чувство\, кото
+ рому невозможно сопротивляться\, даже ко
+ гда вокруг начинают пр...\n\nТрейлер: https://ww
+ w.youtube.com/watch?v=QIoJMP9iTQQ\n\nПодробнее: https://www.afish
+ a.ru/prm/schedule_cinema_product/prizrak-opery-1003516/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/prizrak-opery-100351
+ 6/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Взрослые под присмотром
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:vzroslye-pod-prismotrom-1004449-2026-12-11@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Швеция\n\nО фильме Трое о
@@ -346,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Нуреев: Щелкунчик
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:nureev-shchelkunchik-218002-2026-12-16@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана Австрия\n\nО фильме Поста
@@ -367,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 TheatreHD: Дрезден. Щелкунчик
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:theatrehd-drezden-shchelkunchik-1002116-2026-12-12@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана Германия\n\nО фильме Удив
@@ -385,30 +385,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/theatrehd-drezden-sh
  chelkunchik-1002116/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Риголетто
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T114652Z
-UID:rigoletto-201168-2026-12-26@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Германия\n\nО фильме Луча
- но Паваротти в фильме\, пропитанном духо
- м Ренессанса. Обязательный пункт в меню 
- каждого оперного гурмана.\nФильм Поннеля
- \, рассказывающий мелодраматичную крова
- вую историю о горбатом шуте\, его похищен
- ной дочери и мести\, которая обернулась у
- жасной катастрофой\, воспроизводит верд
- иевскую драму...\n\nТрейлер: https://www.youtube.com/wa
- tch?v=b9fzcKOaftA\n\nПодробнее: https://www.afisha.ru/prm/schedul
- e_cinema_product/rigoletto-201168/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/rigoletto-201168/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Globe: Двенадцатая ночь
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261219T114652Z
+DTSTAMP:20261220T115648Z
 UID:globe-dvenadcataya-noch-219085-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 8.9\nК
@@ -427,24 +407,23 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/globe-dvenadcataya-n
  och-219085/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Globe: Зимняя сказка
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T114652Z
-UID:globe-zimnyaya-skazka-244800-2026-12-20@perm-cinema
+SUMMARY:🎬 Риголетто
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261220T115648Z
+UID:rigoletto-201168-2026-12-26@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 5.6\n\n
- О фильме Беспроблемная глобусовская пос
- тановка одной из «проблемных» поздних п
- ьес Шекспира.\n«Зимняя сказка» — манифес
- т тотальной драматургической свободы по
- зднего Шекспира — оживает на сцене «Гло
- буса» в постановке ветерана TheatreHD Бланш 
- МакИнтайр. Подобно большому дирижеру\, в
- ыжимающему из оркестра...\n\nТрейлер: https://w
- ww.youtube.com/watch?v=9ayu890NSNY\n\nПодробнее: https://www.afis
- ha.ru/prm/schedule_cinema_product/globe-zimnyaya-skazka-244800/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/globe-zimnyaya-skazk
- a-244800/
+DESCRIPTION:18+\nСтрана Германия\n\nО фильме Луча
+ но Паваротти в фильме\, пропитанном духо
+ м Ренессанса. Обязательный пункт в меню 
+ каждого оперного гурмана.\nФильм Поннеля
+ \, рассказывающий мелодраматичную крова
+ вую историю о горбатом шуте\, его похищен
+ ной дочери и мести\, которая обернулась у
+ жасной катастрофой\, воспроизводит верд
+ иевскую драму...\n\nТрейлер: https://www.youtube.com/wa
+ tch?v=b9fzcKOaftA\n\nПодробнее: https://www.afisha.ru/prm/schedul
+ e_cinema_product/rigoletto-201168/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/rigoletto-201168/
 END:VEVENT
 END:VCALENDAR
