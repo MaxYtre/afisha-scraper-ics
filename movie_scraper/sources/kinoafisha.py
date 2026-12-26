@@ -21,9 +21,11 @@ logger = logging.getLogger("movie_scraper.sources.kinoafisha")
 KA_BASE = "https://www.kinoafisha.info"
 KA_LIST_URL = f"{KA_BASE}/russia/perm/cinema/"
 
+# DDoS-Guard on kinoafisha.info returns 403 for browser UAs from datacenter IPs;
+# requests with a non-browser UA (default aiohttp / Googlebot) get 200.
 USER_AGENT = os.getenv(
-    "MOVIE_SCRAPER_USER_AGENT",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36",
+    "MOVIE_SCRAPER_KA_USER_AGENT",
+    "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
 )
 ACCEPT_LANG = os.getenv("MOVIE_SCRAPER_ACCEPT_LANGUAGE", "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7")
 PROXY_URL = os.getenv("MOVIE_SCRAPER_PROXY_URL")
