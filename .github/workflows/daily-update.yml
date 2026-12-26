@@ -117,6 +117,7 @@ jobs:
           max_films = os.getenv('MOVIE_SCRAPER_MAX_FILMS','200')
           diag.append("limit=%s foreign_films=%d 429=%d 403=%d cache_hits=%d cache_misses=%d sleep_total=%.1f" % (
             max_films, len(films), stats['429'], stats['403'], stats['cache_hits'], stats['cache_misses'], stats['sleep_total']))
+          diag.extend(stats.get('diag_ext', [])[:200])
           write_diag(docs, diag)
           print('[STAGE] WRITE_DIAG done')
         asyncio.run(run())

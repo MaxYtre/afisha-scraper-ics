@@ -40,16 +40,21 @@ def _headers(referer: str) -> dict:
     }
 
 
-async def _get(session: aiohttp.ClientSession, url: str, referer: str) -> Optional[str]:
+async def _get(session: aiohttp.ClientSession, url: str, referer: str, diag: Optional[list] = None) -> Optional[str]:
+    last = "unknown"
     for attempt in range(len(_BACKOFFS)):
         try:
             async with session.get(url, headers=_headers(referer), proxy=PROXY_URL) as resp:
                 if resp.status == 200:
                     return await resp.text()
-                logger.debug("[KA] %s status=%s", url, resp.status)
+                last = f"status={resp.status}"
         except Exception as e:
-            logger.debug("[KA] %s error %s: %s", url, type(e).__name__, e)
-        await asyncio.sleep(_BACKOFFS[min(attempt, len(_BACKOFFS) - 1)])
+            last = f"{type(e).__name__}: {e}"
+        logger.debug("[KA] %s attempt=%d %s", url, attempt + 1, last)
+        if diag is not None:
+            diag.append(f"[KA] GET {url} attempt={attempt + 1} {last}")
+        if attempt < len(_BACKOFFS) - 1:
+            await asyncio.sleep(_BACKOFFS[attempt])
     return None
 
 
@@ -135,7 +140,7 @@ async def collect_kinoafisha_films(
     rate_min: float,
     diag: Optional[list] = None,
 ) -> List[Dict]:
-    html = await _get(session, KA_LIST_URL, KA_BASE + "/")
+    html = await _get(session, KA_LIST_URL, KA_BASE + "/", diag=diag)
     if not html:
         if diag is not None:
             diag.append("[KA] list fetch failed")
@@ -156,7 +161,7 @@ async def collect_kinoafisha_films(
             if diag is not None:
                 diag.append(f"[KA] SKIP {card['slug']} NOT_FOREIGN country={card['country']}")
             continue
-        page = await _get(session, card["url"], KA_LIST_URL)
+        page = await _get(session, card["url"], KA_LIST_URL, diag=diag)
         details = _parse_movie_page(page) if page else {}
         if not page and diag is not None:
             diag.append(f"[KA] detail fetch failed {card['slug']}")
