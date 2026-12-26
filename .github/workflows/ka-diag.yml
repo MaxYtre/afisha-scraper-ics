@@ -36,7 +36,8 @@ jobs:
                   print(f"[PROBE] {name} error {type(e).__name__}: {e}")
 
           async def main():
-              # exact headers from movie_scraper/sources/kinoafisha.py _headers()
+              # historical header combos used to diagnose DDoS-Guard 403s;
+              # adapter now sends only User-Agent (see "googlebot-only")
               await probe("adapter-exact", {"User-Agent": UA, "Accept-Language": LANG, "Accept": ACCEPT, "Referer": "https://www.kinoafisha.info/"})
               await probe("no-referer", {"User-Agent": UA, "Accept-Language": LANG, "Accept": ACCEPT})
               await probe("googlebot-only", {"User-Agent": UA})
