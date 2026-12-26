@@ -16,11 +16,16 @@
 
 - Ревью: субагент @reviewer вернул пустой ответ (инфраструктура после рестарта) — проведён само-аудит: секреты только через GitHub secrets (daily-update.yml:82-84), импорты workflow совместимы (scrape/write_ics/write_index/write_diag/BASE/film_url существуют), CacheDB 15 колонок согласованы (тест round-trip), keep-логика согласована во всех 3 ветках (simple_scraper.py:285,323,393), миграция идемпотентна (тест). Критичных замечаний нет.
 
+- Коммит 029cf0f запушен в origin/main (по явному запросу пользователя); экшн Daily Cinema Calendar Update (run 51965551563) — success, закоммитил docs+cache (1dae009), Pages deploy ok.
+- Итог прогона: SUMMARY candidates_processed=21 sources_ok=2/3 (KA 12→2, TL 20→6, C5 8→0 empty — легитимно: все РФ/дубли); ICS 21 VEVENT (baseline 16), 5 событий с «В ролях», 429=0 403=0.
+
+- 2026-12-26 13:30: исправлены битые ссылки (user получил 404 по `raw.githubusercontent.com/MaxYtre/movie/development/...`): RAW_ICS_URL → env+Pages-default (simple_scraper.py:42), docs/index.html:5, pyproject.toml:74-77, settings.py:90 UA, README.md:5. Тесты 71 OK. Pages/raw URL проверены — 200.
+
 ## Следующий точный шаг
-Отчёт пользователю. Коммит — только по явному запросу. Опционально: полный сетевой прогон simple_scraper для end-to-end проверки.
+Задача завершена. Опционально: мониторинг плановых прогонов (06:00 UTC) на стабильность sources_ok; после push — проверить, что экшн перегенерировал index.html с корректной ссылкой.
 
 ## Коммиты
-- a3cebe3 (ka-diag probe comments) — последний; изменения ещё не закоммичены.
+- 1dae009 (action: docs+cache) — последний в origin/main; локально — коммит с фиксом ссылок (после push).
 
 ## Ключевые пути
 - movie_scraper/sources/{base,ticketland,cinema5,kinoafisha,__init__}.py

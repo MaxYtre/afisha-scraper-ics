@@ -2,7 +2,7 @@
 
 Ежедневный сбор расписания иностранных фильмов в кинотеатрах Перми и генерация ICS-календаря для импорта в Google Calendar / Outlook / Apple Calendar.
 
-**Календарь:** [docs/calendar.ics](docs/calendar.ics) · **Отладка:** [docs/index.html](docs/index.html), [docs/diag.txt](docs/diag.txt)
+**Календарь (подписка):** https://maxytre.github.io/afisha-scraper-ics/calendar.ics · **Файл:** [docs/calendar.ics](docs/calendar.ics) · **Отладка:** [docs/index.html](docs/index.html), [docs/diag.txt](docs/diag.txt)
 
 ## Источники
 

@@ -87,7 +87,7 @@ class Settings(BaseSettings):
     )
     
     user_agent: str = Field(
-        default="Mozilla/5.0 (compatible; movie-scraper/1.0; +https://github.com/MaxYtre/movie)",
+        default="Mozilla/5.0 (compatible; movie-scraper/1.0; +https://github.com/MaxYtre/afisha-scraper-ics)",
         description="User-Agent string for HTTP requests"
     )
     

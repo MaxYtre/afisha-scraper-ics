@@ -39,7 +39,10 @@ logging.basicConfig(level=LOG_LEVEL, format="%(levelname)s:%(name)s:%(message)s"
 
 BASE = "https://www.afisha.ru"
 LIST_URL = f"{BASE}/prm/schedule_cinema/"
-RAW_ICS_URL = "https://raw.githubusercontent.com/MaxYtre/movie/development/docs/calendar.ics"
+RAW_ICS_URL = os.getenv(
+    "MOVIE_SCRAPER_ICS_URL",
+    "https://maxytre.github.io/afisha-scraper-ics/calendar.ics",
+)
 
 MONTHS_RU = {
     'января': 1, 'февраля': 2, 'марта': 3, 'апреля': 4,

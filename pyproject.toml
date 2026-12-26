@@ -71,10 +71,10 @@ monitoring = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/MaxYtre/movie"
-Repository = "https://github.com/MaxYtre/movie.git"
-Issues = "https://github.com/MaxYtre/movie/issues"
-Calendar = "https://maxytree.github.io/movie/calendar.ics"
+Homepage = "https://github.com/MaxYtre/afisha-scraper-ics"
+Repository = "https://github.com/MaxYtre/afisha-scraper-ics.git"
+Issues = "https://github.com/MaxYtre/afisha-scraper-ics/issues"
+Calendar = "https://maxytre.github.io/afisha-scraper-ics/calendar.ics"
 
 [project.scripts]
 movie-scraper = "movie_scraper.main:cli"
