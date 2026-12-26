@@ -20,6 +20,7 @@ from icalendar import Calendar, Event
 from movie_scraper.patches.enrichment import enrich_film, build_description
 from movie_scraper.patches.parse_first_day_new_fix import parse_first_day_new
 from movie_scraper.patches.migration import ensure_enrichment_columns
+from movie_scraper.sources.kinoafisha import collect_kinoafisha_films
 
 LOG_LEVEL = os.getenv("MOVIE_SCRAPER_LOG_LEVEL", "DEBUG").upper()
 USER_AGENT_BASE = os.getenv("MOVIE_SCRAPER_USER_AGENT", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36")
@@ -314,10 +315,64 @@ async def scrape() -> Tuple[List['Film'], dict]:
             stats["sleep_total"] += pause
             await asyncio.sleep(pause)
 
+        known_titles = {normalize_title(f.title) for f in films} | {normalize_title(f.title) for f in processed}
+        try:
+            ka_entries = await collect_kinoafisha_films(session, MAX_FILMS, RATE_MIN, diag=stats.setdefault('diag_ext', []))
+        except Exception as e:
+            stats.setdefault('diag_ext', []).append(f"[KA] collect error {type(e).__name__}: {e}")
+            ka_entries = []
+        for entry in ka_entries:
+            nt = normalize_title(entry["title"])
+            if not nt or nt in known_titles:
+                stats.setdefault('diag_ext', []).append(f"[KA] SKIP {entry['slug']} DUP {entry['title']}")
+                continue
+            known_titles.add(nt)
+            f = Film(title=entry["title"], url=entry["url"], slug=entry["slug"])
+            f.country = entry.get("country")
+            f.year = entry.get("year")
+            f.poster_url = entry.get("poster_url")
+            f.description = entry.get("description")
+            f.age_limit = entry.get("age_limit")
+            f.next_date = entry.get("next_date")
+
+            if CACHE_TTL_DAYS > 0 and db.is_fresh(f.slug, CACHE_TTL_DAYS):
+                row = db.get_film_row(f.slug)
+                next_dt = db.get_session(f.slug)
+                if row:
+                    (_, title, country, _, description, age, _, _, imdb_r, kp_r, trl, pst, year_val) = row
+                    f.title = title or f.title
+                    f.country = country
+                    f.description = description
+                    f.age_limit = age
+                    f.next_date = next_dt
+                    f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
+                    stats["cache_hits"] += 1
+
+            keep = bool(f.country) and f.is_foreign and bool(f.next_date)
+            if not keep:
+                stats.setdefault('diag_ext', []).append(f"[KA] SKIP {f.slug} keep=False country={f.country} date={f.next_date}")
+            else:
+                db.upsert_film(f.slug, f.title, f.country, None, f.description, f.age_limit, f.url,
+                               imdb_rating=f.imdb_rating, kp_rating=f.kp_rating, trailer_url=f.trailer_url, poster_url=f.poster_url, year=f.year)
+                db.upsert_session(f.slug, f.next_date)
+                processed.append(f)
+
         return processed, stats
 
 def slug_from_url(u: str) -> str:
     return urlparse(u).path.rstrip('/').split('/')[-1]
+
+def normalize_title(title: Optional[str]) -> str:
+    if not title:
+        return ""
+    t = re.sub(r"[«»\"'()]", "", title.lower())
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+def film_url(f: Film) -> str:
+    if f.slug.startswith("ka"):
+        return f.url
+    return urljoin(BASE, f"/prm/schedule_cinema_product/{f.slug}/")
 
 def write_ics(films: List[Film], docs_dir: Path) -> Path:
     cal = Calendar()
@@ -337,8 +392,7 @@ def write_ics(films: List[Film], docs_dir: Path) -> Path:
         title = ("🎬 " + f.title)
         ev.add('summary', title)
         ev.add('description', build_description(f))
-        more_url = urljoin(BASE, f"/prm/schedule_cinema_product/{f.slug}/")
-        ev.add('url', more_url)
+        ev.add('url', film_url(f))
         ev.add('categories', ['ЗАРУБЕЖНЫЕ-ФИЛЬМЫ','КИНО','ПЕРМЬ'])
         cal.add_component(ev)
     docs_dir.mkdir(exist_ok=True)
@@ -388,7 +442,7 @@ async def main():
         diag.append(f"SUMMARY candidates_processed={len(films)}")
         preview = []
         for f in films[:10]:
-            preview.append(f"{f.title} | {f.next_date} | {f.country} | {f.age_limit or ''} | {urljoin(BASE, f'/prm/schedule_cinema_product/{f.slug}/')}")
+            preview.append(f"{f.title} | {f.next_date} | {f.country} | {f.age_limit or ''} | {film_url(f)}")
         ics_path = write_ics(films, docs)
         write_index(docs, len(films), preview, stats)
         diag.append("=== DIAG COPY START ===")

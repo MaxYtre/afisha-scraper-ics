@@ -87,7 +87,7 @@ jobs:
         python - <<'PY'
         import asyncio, sys, time, os
         sys.path.insert(0, '.')
-        from movie_scraper.simple_scraper import scrape, write_ics, write_index, write_diag, BASE
+        from movie_scraper.simple_scraper import scrape, write_ics, write_index, write_diag, BASE, film_url
         from pathlib import Path
         from datetime import date
         from urllib.parse import urljoin
@@ -101,7 +101,7 @@ jobs:
           print(f"[STAGE] SCRAPE_DONE candidates={len(films)} elapsed={time.time()-t0:.1f}s")
           preview = []
           for f in films[:10]:
-            preview.append(f"%s | %s | %s | %s | %s" % (f.title, f.next_date, f.country, f.age_limit or '', urljoin(BASE, f"/prm/schedule_cinema_product/{f.slug}/")))
+            preview.append(f"%s | %s | %s | %s | %s" % (f.title, f.next_date, f.country, f.age_limit or '', film_url(f)))
           print('[STAGE] WRITE_ICS start')
           ics_path = write_ics(films, docs)
           print(f"[STAGE] WRITE_ICS done path={ics_path} size={ics_path.stat().st_size if ics_path.exists() else 0}")

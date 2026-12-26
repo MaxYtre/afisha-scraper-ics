@@ -1,0 +1,1 @@
+"""Source adapters for movie_scraper (kinoafisha.info and others)."""
