@@ -28,6 +28,7 @@ ACCEPT_LANG = os.getenv("MOVIE_SCRAPER_ACCEPT_LANGUAGE", "ru-RU,ru;q=0.9,en-US;q
 PROXY_URL = os.getenv("MOVIE_SCRAPER_PROXY_URL")
 RATE_MIN = float(os.getenv("MOVIE_SCRAPER_RATE_LIMIT", "5.0"))
 MAX_FILMS = int(os.getenv("MOVIE_SCRAPER_MAX_FILMS", "50"))
+MAX_KEPT = int(os.getenv("MOVIE_SCRAPER_MAX_KEPT", "60"))
 CACHE_TTL_DAYS = int(os.getenv("MOVIE_SCRAPER_CACHE_TTL_DAYS", "15"))
 
 logger = logging.getLogger("movie_scraper.simple_scraper")
@@ -166,19 +167,21 @@ async def fetch(session: aiohttp.ClientSession, url: str, attempt: int, backoffs
             status = resp.status
             if status == 200:
                 return await resp.text(), status
-            if status == 429:
-                delay = [30.0, 60.0, 120.0, 180.0, 300.0, 300.0, 450.0, 600.0, 600.0, 900.0][min(attempt-1, 9)]
-                backoffs.append(delay)
             return None, status
     except Exception:
         return None, -1
 
 async def robust_get(session: aiohttp.ClientSession, url: str, backoffs: List[float]) -> Optional[str]:
-    for attempt in range(1, 11):
+    for attempt in range(1, 5):
         html, status = await fetch(session, url, attempt, backoffs)
         if html:
             return html
-        await asyncio.sleep([30.0, 60.0, 120.0, 180.0, 300.0, 300.0, 450.0, 600.0, 600.0, 900.0][min(attempt-1, 9)])
+        if status not in (429, -1):
+            return None
+        if attempt < 4:
+            delay = [30.0, 60.0, 120.0][attempt - 1]
+            backoffs.append(delay)
+            await asyncio.sleep(delay)
     return None
 
 def parse_country_new(soup: BeautifulSoup) -> Tuple[Optional[str], str]:
@@ -242,6 +245,8 @@ async def scrape() -> Tuple[List['Film'], dict]:
         db = CacheDB(CACHE_DB)
         ensure_enrichment_columns(db.conn)
         for i, f in enumerate(films, 1):
+            if len(processed) >= MAX_KEPT:
+                break
             date_url = urljoin(BASE, f"/prm/schedule_cinema_product/{f.slug}/")
             stats["region"].append((f.slug, date_url))
 
@@ -267,9 +272,6 @@ async def scrape() -> Tuple[List['Film'], dict]:
                 elif not f.is_foreign: stats["reasons"].append((f.slug, "NOT_FOREIGN"))
                 elif not f.next_date: stats["reasons"].append((f.slug, "NO_DATE"))
                 if keep: processed.append(f)
-                pause = RATE_MIN + random.uniform(0.1, 0.3)
-                stats["sleep_total"] += pause
-                await asyncio.sleep(pause)
                 continue
 
             stats["cache_misses"] += 1
