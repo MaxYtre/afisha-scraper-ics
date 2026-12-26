@@ -1,6 +1,15 @@
-SUMMARY candidates_processed=15
+SUMMARY candidates_processed=21 sources_ok=2/3
 === DIAG COPY START ===
-limit=200 foreign_films=15 429=0 403=0 cache_hits=62 cache_misses=0 sleep_total=56.5
+limit=200 foreign_films=21 429=0 403=0 cache_hits=62 cache_misses=1 sleep_total=60.5
+[POSTER] url=-
+[TRAILER] afisha=0 url=-
+[KP.dev] title='Пункт назначения. Семейное проклятие' year=2025 status=200 original='Kitab sijjin dan illiyyin' kp=- t=0.90s
+[OMDb] attempt=1/2 title='Kitab sijjin dan illiyyin' year=2025 status=200 imdb=- t=0.10s
+[OMDb] attempt=2/2 title='Пункт назначения. Семейное проклятие' year=2025 status=200 imdb=- t=0.04s
+[OMDb] NO RATING FOUND for any variant of 'Пункт назначения. Семейное проклятие'
+[API] YT q='Kitab sijjin dan illiyyin trailer 2025' status=200 videoId=5phzV1OX6IA t=0.30s
+[PRICE] found=16 avg=750
+[KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=1 status=403
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
 [KA] SKIP ka8385204 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385250 NOT_FOREIGN country=Россия
@@ -12,3 +21,33 @@ limit=200 foreign_films=15 429=0 403=0 cache_hits=62 cache_misses=0 sleep_total=
 [KA] SKIP ka1250373 DUP Унесенные призраками
 [KA] SKIP ka8378465 DUP Ведьмин лес
 [KA] SKIP ka8380024 DUP Дебют
+[KP] actors title='Гарри Поттер (сериал) (1-2 серия)' id=4324441 found=3 status=200 t=0.26s
+[KP] actors title='Гарри Поттер и Дары смерти. Часть вторая' id=407636 found=3 status=200 t=0.25s
+SOURCE name=kinoafisha cards=2 kept=2 status=ok
+[TL] cards=20 from https://perm.ticketland.ru/kino/
+[TL] SKIP tl_7828278 DUP Нуреев: Щелкунчик
+[TL] SKIP tl_9985807 NOT_FOREIGN country=Россия
+[TL] SKIP tl_10823874 DUP Мороз
+[TL] SKIP tl_10901580 DUP Призрак оперы
+[TL] SKIP tl_7829016 DUP Большой театр: Щелкунчик
+[TL] SKIP tl_11169369 NOT_FOREIGN country=Россия
+[TL] SKIP tl_8529139 NOT_FOREIGN country=Россия
+[TL] SKIP tl_7829790 DUP Арт-лекторий: Джотто. Предчувствие Ренессанса
+[TL] SKIP tl_7828919 DUP TheatreHD: Евгений Онегин
+[TL] SKIP tl_10527255 DUP TheatreHD: Нетребко: Богема
+[TL] SKIP tl_9123714 DUP Безумный день в Комеди Франсез
+[TL] SKIP tl_9752069 NOT_FOREIGN country=Россия
+[TL] SKIP tl_10586906 DUP Мариинский театр: Щелкунчик
+[TL] SKIP tl_8479541 DUP TheatreHD: Григорий Соколов. Концерт в Экс-ан-Провансе
+[KP] actors title='TheatreHD: Дрезден: Щелкунчик' id=9806719 found=3 status=200 t=0.25s
+SOURCE name=ticketland cards=6 kept=6 status=ok
+[C5] cards=8 from https://cinema5.ru/perm
+[C5] SKIP c5_14303 NOT_FOREIGN country=Россия
+[C5] SKIP c5_14457 DUP БАСТА. Начало игры
+[C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
+[C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
+[C5] SKIP c5_14456 DUP Зима в Простоквашино
+[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
+[C5] SKIP c5_14815 DUP Дебют
+[C5] SKIP c5_15019 DUP Астрал. Ритуал Сантет
+SOURCE name=cinema5 cards=0 kept=0 status=empty
