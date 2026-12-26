@@ -8,31 +8,10 @@ X-WR-CALDESC:Иностранные фильмы, идущие в кино
 X-WR-CALNAME:Зарубежные фильмы в кинотеатрах 
  Перми
 BEGIN:VEVENT
-SUMMARY:🎬 Голодные игры: Рассвет Жатвы
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T052621Z
-UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-28@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nIMDb: 7.6\nКинопоиск: 7.5\n
- \nО фильме Действие фильма будет происхо
- дить за 24 года до событий оригинальной т
- рилогии. Молодой Хеймитч Эбернети из 12-г
- о Дистрик�та участвует в легендарных 50-
- х Голодных играх. Но шансов уцелеть у нег
- о немного — в последний раз трибут из ег
- о района побеждал на играх сорок лет наз
- ад.\n\nТрейлер: https://www.youtube.com/watch?v=fS35YSjopjE\n\nП
- одробнее: https://www.afisha.ru/prm/schedule_cinema_product/golodn
- ye-igry-rassvet-zhatvy-1001731/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/golodnye-igry-rassve
- t-zhatvy-1001731/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Астрал. Ритуал Сантет
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:astral-ritual-santet-1005011-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Индонезия\n\nО фильме Уче
@@ -53,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Унесенные призраками
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:unesennye-prizrakami-170648-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:12+\nСтрана Япония\nКинопоиск: 8.6\n\nА
@@ -74,10 +53,50 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/unesennye-prizrakami
  -170648/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Голодные игры: Рассвет Жатвы
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261226T081427Z
+UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-28@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nIMDb: 7.6\nКинопоиск: 7.5\n
+ \nО фильме Действие фильма будет происхо
+ дить за 24 года до событий оригинальной т
+ рилогии. Молодой Хеймитч Эбернети из 12-г
+ о Дистрик�та участвует в легендарных 50-
+ х Голодных играх. Но шансов уцелеть у нег
+ о немного — в последний раз трибут из ег
+ о района побеждал на играх сорок лет наз
+ ад.\n\nТрейлер: https://www.youtube.com/watch?v=fS35YSjopjE\n\nП
+ одробнее: https://www.afisha.ru/prm/schedule_cinema_product/golodn
+ ye-igry-rassvet-zhatvy-1001731/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/golodnye-igry-rassve
+ t-zhatvy-1001731/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Заклятье. Повелитель душ
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261226T081427Z
+UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.3\n\nО фил
+ ьме Город потрясает череда странных сме
+ ртей. Полиция подозревает недавно появи
+ вшегося в нем Уинтропа. Но в ходе расслед
+ ования выясняется\, что все ответы нужно 
+ искать там\, где зло собиралось и прятало
+ сь миллионы лет.\n\nТрейлер: https://www.youtube.com/w
+ atch?v=-_-4fiQ3gwM\n\nПодробнее: https://www.afisha.ru/prm/schedu
+ le_cinema_product/zaklyate-povelitel-dush-1004598/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
+ ush-1004598/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Дебют
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:debyut-1004401-2026-12-24@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.6\n\nО фил
@@ -94,72 +113,10 @@ DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.6\n\nО фил
 URL:https://www.afisha.ru/prm/schedule_cinema_product/debyut-1004401/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Ведьмин лес
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T052621Z
-UID:vedmin-les-1003904-2026-12-28@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nIMDb: 8.7\nКинопоиск: 8.1\n
- \nО фильме Когда стая ворон похищает мале
- нького брата Прю МакКил\, девочка отправ
- ляется на его поиски в заколдованный лес
-  у самой окраины города. Вместе с верным\,
-  но неуклюжим одноклассником Кертисом е
- й предстоит исследовать мир\, населенный
-  говорящими животными\, разбойниками и д
- ревними могущественными ...\n\nТрейлер: https
- ://www.youtube.com/watch?v=95zIZDc6_iw\n\nПодробнее: https://www.
- afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261226T052621Z
-UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана Великобритания\nСредняя
-  цена: 590 ₽\n\nО фильме После переезда в ую
- тный дом семью начинает терроризировать
-  некая зловещая сила. Пытаясь разобратьс
- я\, что происходит\, герои выясняют\, что и
- х дом мечты местные прозвали «клеткой» 
- — больше 300 лет здесь происходили жуткие
-  события\, связанные с религиозными обря
- дами. Родители принимают решение п...\n\nТр
- ейлер: https://www.youtube.com/watch?v=SQWEnMonpTo\n\nПодробн
- ее: https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k
- -dyavolu-1004132/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
- yavolu-1004132/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Заклятье. Повелитель душ
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261226T052621Z
-UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.3\nСредн
- яя цена: 590 ₽\n\nО фильме Город потрясает ч
- ереда странных смертей. Полиция подозре
- вает недавно появившегося в нем Уинтроп
- а. Но в ходе расследования выясняется\, ч
- то все ответы нужно искать там\, где зло с
- обиралось и пряталось миллионы лет.\n\nТр
- ейлер: https://www.youtube.com/watch?v=-_-4fiQ3gwM\n\nПодробн
- ее: https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel
- -dush-1004598/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
- ush-1004598/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Рокки — это я
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:rokki-eto-ya-1001981-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 8.1\n\nВдох
@@ -177,11 +134,52 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981
  /
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 ДримКвил. Корпорация грез
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261226T081427Z
+UID:drimkvil-korporaciya-grez-1004787-2026-12-28@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.3\n\nО фил
+ ьме В недалеком будущем уставшая от рабо
+ ты и семейных проблем Кэрол отправляетс
+ я в виртуальный оздоровительный ретрит\,
+  надеясь наладить свою жизнь. Вернувшись
+  домой\, она обнаруживает\, что ее место з
+ аняла безупречная копия\, от которой в во
+ сторге вся ее семья. Сможет ли Кэрол верн
+ уть свою жизнь\, ...\n\nТрейлер: https://www.youtube.co
+ m/watch?v=X6JCuA-oeEQ\n\nПодробнее: https://www.afisha.ru/prm/sch
+ edule_cinema_product/drimkvil-korporaciya-grez-1004787/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korporaciya
+ -grez-1004787/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Ведьмин лес
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261226T081427Z
+UID:vedmin-les-1003904-2026-12-28@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nIMDb: 8.7\nКинопоиск: 8.1\n
+ \nО фильме Когда стая ворон похищает мале
+ нького брата Прю МакКил\, девочка отправ
+ ляется на его поиски в заколдованный лес
+  у самой окраины города. Вместе с верным\,
+  но неуклюжим одноклассником Кертисом е
+ й предстоит исследовать мир\, населенный
+  говорящими животными\, разбойниками и д
+ ревними могущественными ...\n\nТрейлер: https
+ ://www.youtube.com/watch?v=95zIZDc6_iw\n\nПодробнее: https://www.
+ afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
  ой королеве
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-23@perm-c
  inema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
@@ -200,31 +198,31 @@ URL:https://www.afisha.ru/movie/kay-i-gerda-puteshestvie-k-snezhnoy-korole
  ve-1002476/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 ДримКвил. Корпорация грез
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T052621Z
-UID:drimkvil-korporaciya-grez-1004787-2026-12-28@perm-cinema
+SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261226T081427Z
+UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.3\n\nО фил
- ьме В недалеком будущем уставшая от рабо
- ты и семейных проблем Кэрол отправляетс
- я в виртуальный оздоровительный ретрит\,
-  надеясь наладить свою жизнь. Вернувшись
-  домой\, она обнаруживает\, что ее место з
- аняла безупречная копия\, от которой в во
- сторге вся ее семья. Сможет ли Кэрол верн
- уть свою жизнь\, ...\n\nТрейлер: https://www.youtube.co
- m/watch?v=X6JCuA-oeEQ\n\nПодробнее: https://www.afisha.ru/prm/sch
- edule_cinema_product/drimkvil-korporaciya-grez-1004787/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korporaciya
- -grez-1004787/
+DESCRIPTION:18+\nСтрана Великобритания\n\nО филь
+ ме После переезда в уютный дом семью нач
+ инает терроризировать некая зловещая си
+ ла. Пытаясь разобраться\, что происходит
+ \, герои выясняют\, что их дом мечты местн
+ ые прозвали «клеткой» — больше 300 лет зд
+ есь происходили жуткие события\, связанн
+ ые с религиозными обрядами. Родители при
+ нимают решение п...\n\nТрейлер: https://www.youtube.c
+ om/watch?v=SQWEnMonpTo\n\nПодробнее: https://www.afisha.ru/prm/sc
+ hedule_cinema_product/dom-kletka-spusk-k-dyavolu-1004132/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
+ yavolu-1004132/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Риголетто
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:rigoletto-201168-2026-12-26@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Германия\n\nО фильме Луча
@@ -244,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Нуреев: Щелкунчик
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:nureev-shchelkunchik-218002-2026-12-25@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана Австрия\nКинопоиск: 7.9\n\nО
@@ -265,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Мертвец
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:mertvec-167324-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.9\n\nМист
@@ -285,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Globe: Двенадцатая ночь
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261226T052621Z
+DTSTAMP:20261226T081427Z
 UID:globe-dvenadcataya-noch-219085-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 8.9\nК
