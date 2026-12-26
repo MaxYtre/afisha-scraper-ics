@@ -1,6 +1,6 @@
 SUMMARY candidates_processed=16
 === DIAG COPY START ===
-limit=200 foreign_films=16 429=0 403=0 cache_hits=61 cache_misses=0 sleep_total=55.8
+limit=200 foreign_films=16 429=0 403=0 cache_hits=63 cache_misses=0 sleep_total=55.2
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
 [KA] SKIP ka8385204 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385250 NOT_FOREIGN country=Россия
