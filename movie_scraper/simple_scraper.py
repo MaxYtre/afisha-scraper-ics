@@ -3,6 +3,7 @@ Afisha (Perm) scraper with enrichment integration (development branch).
 """
 
 import asyncio
+import json
 import logging
 import os
 import re
@@ -17,10 +18,11 @@ import aiohttp
 from bs4 import BeautifulSoup
 from icalendar import Calendar, Event
 
-from movie_scraper.patches.enrichment import enrich_film, build_description
+from movie_scraper.patches.enrichment import enrich_film, build_description, get_top_actors, KINOPOISK_API_KEY
 from movie_scraper.patches.parse_first_day_new_fix import parse_first_day_new
 from movie_scraper.patches.migration import ensure_enrichment_columns
-from movie_scraper.sources.kinoafisha import collect_kinoafisha_films
+from movie_scraper.sources import build_registry
+from movie_scraper.sources.base import SourceStatus, normalize_title
 
 LOG_LEVEL = os.getenv("MOVIE_SCRAPER_LOG_LEVEL", "DEBUG").upper()
 USER_AGENT_BASE = os.getenv("MOVIE_SCRAPER_USER_AGENT", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36")
@@ -30,6 +32,7 @@ RATE_MIN = float(os.getenv("MOVIE_SCRAPER_RATE_LIMIT", "5.0"))
 MAX_FILMS = int(os.getenv("MOVIE_SCRAPER_MAX_FILMS", "50"))
 MAX_KEPT = int(os.getenv("MOVIE_SCRAPER_MAX_KEPT", "60"))
 CACHE_TTL_DAYS = int(os.getenv("MOVIE_SCRAPER_CACHE_TTL_DAYS", "15"))
+CITY = os.getenv("MOVIE_SCRAPER_CITY", "perm")
 
 logger = logging.getLogger("movie_scraper.simple_scraper")
 logging.basicConfig(level=LOG_LEVEL, format="%(levelname)s:%(name)s:%(message)s")
@@ -66,7 +69,9 @@ class CacheDB:
               kp_rating REAL,
               trailer_url TEXT,
               poster_url TEXT,
-              year INTEGER
+              year INTEGER,
+              is_drama INTEGER,
+              actors TEXT
             );
             CREATE TABLE IF NOT EXISTS sessions (
               slug TEXT PRIMARY KEY,
@@ -78,15 +83,16 @@ class CacheDB:
         self.conn.commit()
 
     def get_film_row(self, slug: str):
-        cur = self.conn.execute("SELECT slug,title,country,rating,description,age,url,updated_at,imdb_rating,kp_rating,trailer_url,poster_url,year FROM films WHERE slug=?", (slug,))
+        cur = self.conn.execute("SELECT slug,title,country,rating,description,age,url,updated_at,imdb_rating,kp_rating,trailer_url,poster_url,year,is_drama,actors FROM films WHERE slug=?", (slug,))
         return cur.fetchone()
 
     def upsert_film(self, slug: str, title: Optional[str], country: Optional[str], rating: Optional[str], description: Optional[str], age: Optional[str], url: str,
-                    imdb_rating: Optional[float]=None, kp_rating: Optional[float]=None, trailer_url: Optional[str]=None, poster_url: Optional[str]=None, year: Optional[int]=None) -> None:
+                    imdb_rating: Optional[float]=None, kp_rating: Optional[float]=None, trailer_url: Optional[str]=None, poster_url: Optional[str]=None, year: Optional[int]=None,
+                    is_drama: Optional[int]=None, actors: Optional[str]=None) -> None:
         now = datetime.utcnow().isoformat()
         self.conn.execute(
-            "REPLACE INTO films(slug,title,country,rating,description,age,url,updated_at,imdb_rating,kp_rating,trailer_url,poster_url,year) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)",
-            (slug, title, country, rating, description, age, url, now, imdb_rating, kp_rating, trailer_url, poster_url, year)
+            "REPLACE INTO films(slug,title,country,rating,description,age,url,updated_at,imdb_rating,kp_rating,trailer_url,poster_url,year,is_drama,actors) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (slug, title, country, rating, description, age, url, now, imdb_rating, kp_rating, trailer_url, poster_url, year, is_drama, actors)
         )
         self.conn.commit()
 
@@ -133,6 +139,8 @@ class Film:
         self.poster_url: Optional[str] = None
         self.year: Optional[int] = None
         self.avg_price: Optional[int] = None
+        self.is_drama: bool = False
+        self.actors: Optional[List[str]] = None
 
     @property
     def is_foreign(self) -> bool:
@@ -211,6 +219,11 @@ def parse_desc_new(soup: BeautifulSoup) -> Tuple[Optional[str], str]:
         return (desc[:300] + '...') if len(desc) > 300 else desc, "object-desc"
     return None, "miss"
 
+def parse_is_drama(soup: BeautifulSoup) -> bool:
+    if soup.select_one('a[href*="/movie/tv_drama"]'):
+        return True
+    return bool(re.search(r"фильм-спектакл", soup.get_text(" ", strip=True), re.IGNORECASE))
+
 async def scrape() -> Tuple[List['Film'], dict]:
     stats = {"429": 0, "403": 0, "errors": 0, "cache_hits": 0, "cache_misses": 0, "sleep_total": 0.0, "backoffs": [], "selectors": [], "region": [], "reasons": []}
     logger.info(f"[BOOT] py={os.sys.version.split()[0]} ua={USER_AGENT_BASE[:20]}… proxy={'on' if PROXY_URL else 'off'}")
@@ -255,20 +268,23 @@ async def scrape() -> Tuple[List['Film'], dict]:
                 row = db.get_film_row(f.slug)
                 next_dt = db.get_session(f.slug)
                 if row:
-                    (_, title, country, _, description, age, _, _, imdb_r, kp_r, trl, pst, year_val) = row
+                    (_, title, country, _, description, age, _, _, imdb_r, kp_r, trl, pst, year_val, is_drama_val, actors_val) = row
                     f.title = title or f.title
                     f.country = country
                     f.description = description
                     f.age_limit = age
                     f.next_date = next_dt
                     f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
+                    f.is_drama = bool(is_drama_val)
+                    f.actors = json.loads(actors_val) if actors_val else None
                     stats["cache_hits"] += 1
                     stats["selectors"].append((f.slug, "cache", "cache", "cache", "cache" if next_dt else "cache-miss-date"))
                     cached_ok = True
 
             if cached_ok:
-                keep = bool(f.country) and f.is_foreign and bool(f.next_date)
-                if not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
+                keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama
+                if f.is_drama: stats["reasons"].append((f.slug, "IS_DRAMA"))
+                elif not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
                 elif not f.is_foreign: stats["reasons"].append((f.slug, "NOT_FOREIGN"))
                 elif not f.next_date: stats["reasons"].append((f.slug, "NO_DATE"))
                 if keep: processed.append(f)
@@ -284,6 +300,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
             f.country, c_via = parse_country_new(soup)
             f.age_limit, a_via = parse_age_new(soup)
             f.description, d_via = parse_desc_new(soup)
+            f.is_drama = parse_is_drama(soup)
             t_override = parse_item_name(soup)
             if t_override: f.title = t_override
 
@@ -303,13 +320,21 @@ async def scrape() -> Tuple[List['Film'], dict]:
 
             stats["selectors"].append((f.slug, c_via, a_via, d_via, n_via))
 
-            keep = bool(f.country) and f.is_foreign and bool(f.next_date)
-            if not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
+            keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama
+            if f.is_drama: stats["reasons"].append((f.slug, "IS_DRAMA"))
+            elif not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
             elif not f.is_foreign: stats["reasons"].append((f.slug, "NOT_FOREIGN"))
             elif not f.next_date: stats["reasons"].append((f.slug, "NO_DATE"))
 
+            if keep and not f.actors and KINOPOISK_API_KEY:
+                try:
+                    f.actors = await get_top_actors(session, f.title, f.year, diag=stats.setdefault('diag_ext', [])) or None
+                except Exception as e:
+                    stats.setdefault('diag_ext', []).append(f"[KP] actors error {f.slug} {type(e).__name__}: {e}")
+
             db.upsert_film(f.slug, f.title, f.country, None, f.description, f.age_limit, f.url,
-                           imdb_rating=f.imdb_rating, kp_rating=f.kp_rating, trailer_url=f.trailer_url, poster_url=f.poster_url, year=f.year)
+                           imdb_rating=f.imdb_rating, kp_rating=f.kp_rating, trailer_url=f.trailer_url, poster_url=f.poster_url, year=f.year,
+                           is_drama=1 if f.is_drama else 0, actors=json.dumps(f.actors, ensure_ascii=False) if f.actors else None)
             db.upsert_session(f.slug, f.next_date)
             if keep: processed.append(f)
 
@@ -318,61 +343,79 @@ async def scrape() -> Tuple[List['Film'], dict]:
             await asyncio.sleep(pause)
 
         known_titles = {normalize_title(f.title) for f in films} | {normalize_title(f.title) for f in processed}
-        try:
-            ka_entries = await collect_kinoafisha_films(session, MAX_FILMS, RATE_MIN, diag=stats.setdefault('diag_ext', []))
-        except Exception as e:
-            stats.setdefault('diag_ext', []).append(f"[KA] collect error {type(e).__name__}: {e}")
-            ka_entries = []
-        for entry in ka_entries:
-            nt = normalize_title(entry["title"])
-            if not nt or nt in known_titles:
-                stats.setdefault('diag_ext', []).append(f"[KA] SKIP {entry['slug']} DUP {entry['title']}")
-                continue
-            known_titles.add(nt)
-            f = Film(title=entry["title"], url=entry["url"], slug=entry["slug"])
-            f.country = entry.get("country")
-            f.year = entry.get("year")
-            f.poster_url = entry.get("poster_url")
-            f.description = entry.get("description")
-            f.age_limit = entry.get("age_limit")
-            f.next_date = entry.get("next_date")
+        diag_ext = stats.setdefault('diag_ext', [])
+        source_statuses = []
+        for adapter in build_registry(CITY):
+            st = SourceStatus(name=adapter.name)
+            try:
+                entries = await adapter.collect(session, MAX_FILMS, RATE_MIN, CITY, diag=diag_ext, skip_titles=known_titles)
+            except Exception as e:
+                st.status = "fail"
+                st.last_error = f"{type(e).__name__}: {e}"
+                diag_ext.append(f"[SRC] {adapter.name} FAILED {type(e).__name__}: {e}")
+                entries = []
+            st.cards = len(entries)
+            if st.status != "fail":
+                st.status = "ok" if entries else "empty"
+            for entry in entries:
+                if len(processed) >= MAX_KEPT:
+                    break
+                nt = normalize_title(entry["title"])
+                if not nt or nt in known_titles:
+                    diag_ext.append(f"[SRC {adapter.name}] SKIP {entry['slug']} DUP {entry['title']}")
+                    continue
+                known_titles.add(nt)
+                f = Film(title=entry["title"], url=entry["url"], slug=entry["slug"])
+                f.country = entry.get("country")
+                f.year = entry.get("year")
+                f.poster_url = entry.get("poster_url")
+                f.description = entry.get("description")
+                f.age_limit = entry.get("age_limit")
+                f.next_date = entry.get("next_date")
+                f.actors = entry.get("actors")
+                f.is_drama = bool(entry.get("is_drama"))
 
-            if CACHE_TTL_DAYS > 0 and db.is_fresh(f.slug, CACHE_TTL_DAYS):
-                row = db.get_film_row(f.slug)
-                next_dt = db.get_session(f.slug)
-                if row:
-                    (_, title, country, _, description, age, _, _, imdb_r, kp_r, trl, pst, year_val) = row
-                    f.title = title or f.title
-                    f.country = country
-                    f.description = description
-                    f.age_limit = age
-                    f.next_date = next_dt
-                    f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
-                    stats["cache_hits"] += 1
+                if CACHE_TTL_DAYS > 0 and db.is_fresh(f.slug, CACHE_TTL_DAYS):
+                    row = db.get_film_row(f.slug)
+                    next_dt = db.get_session(f.slug)
+                    if row:
+                        (_, title, country, _, description, age, _, _, imdb_r, kp_r, trl, pst, year_val, is_drama_val, actors_val) = row
+                        f.title = title or f.title
+                        f.country = country
+                        f.description = description
+                        f.age_limit = age
+                        f.next_date = next_dt
+                        f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
+                        f.is_drama = bool(is_drama_val)
+                        f.actors = json.loads(actors_val) if actors_val else None
+                        stats["cache_hits"] += 1
 
-            keep = bool(f.country) and f.is_foreign and bool(f.next_date)
-            if not keep:
-                stats.setdefault('diag_ext', []).append(f"[KA] SKIP {f.slug} keep=False country={f.country} date={f.next_date}")
-            else:
-                db.upsert_film(f.slug, f.title, f.country, None, f.description, f.age_limit, f.url,
-                               imdb_rating=f.imdb_rating, kp_rating=f.kp_rating, trailer_url=f.trailer_url, poster_url=f.poster_url, year=f.year)
-                db.upsert_session(f.slug, f.next_date)
-                processed.append(f)
+                keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama
+                if not keep:
+                    diag_ext.append(f"[SRC {adapter.name}] SKIP {f.slug} keep=False country={f.country} date={f.next_date} drama={f.is_drama}")
+                else:
+                    if not f.actors and KINOPOISK_API_KEY:
+                        try:
+                            f.actors = await get_top_actors(session, f.title, f.year, diag=diag_ext) or None
+                        except Exception as e:
+                            diag_ext.append(f"[KP] actors error {f.slug} {type(e).__name__}: {e}")
+                    db.upsert_film(f.slug, f.title, f.country, None, f.description, f.age_limit, f.url,
+                                   imdb_rating=f.imdb_rating, kp_rating=f.kp_rating, trailer_url=f.trailer_url, poster_url=f.poster_url, year=f.year,
+                                   is_drama=1 if f.is_drama else 0, actors=json.dumps(f.actors, ensure_ascii=False) if f.actors else None)
+                    db.upsert_session(f.slug, f.next_date)
+                    processed.append(f)
+                    st.kept += 1
+            diag_ext.append(st.line())
+            source_statuses.append(st)
+        stats["source_statuses"] = source_statuses
 
         return processed, stats
 
 def slug_from_url(u: str) -> str:
     return urlparse(u).path.rstrip('/').split('/')[-1]
 
-def normalize_title(title: Optional[str]) -> str:
-    if not title:
-        return ""
-    t = re.sub(r"[«»\"'()]", "", title.lower())
-    t = re.sub(r"\s+", " ", t).strip()
-    return t
-
 def film_url(f: Film) -> str:
-    if f.slug.startswith("ka"):
+    if f.slug.startswith(("tl_", "c5_")) or re.fullmatch(r"ka\d+", f.slug):
         return f.url
     return urljoin(BASE, f"/prm/schedule_cinema_product/{f.slug}/")
 
@@ -441,7 +484,9 @@ async def main():
     try:
         diag.append(f"BOOT py={os.sys.version.split()[0]} ua={USER_AGENT_BASE[:30]}… proxy={'on' if PROXY_URL else 'off'}")
         films, stats = await scrape()
-        diag.append(f"SUMMARY candidates_processed={len(films)}")
+        statuses = stats.get("source_statuses", [])
+        ok = sum(1 for s in statuses if s.status == "ok")
+        diag.append(f"SUMMARY candidates_processed={len(films)} sources_ok={ok}/{len(statuses)}")
         preview = []
         for f in films[:10]:
             preview.append(f"{f.title} | {f.next_date} | {f.country} | {f.age_limit or ''} | {film_url(f)}")

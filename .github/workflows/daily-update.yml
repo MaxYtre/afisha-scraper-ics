@@ -112,7 +112,9 @@ jobs:
           write_index(docs, len(films), preview, stats)
           print('[STAGE] WRITE_INDEX done')
           print('[STAGE] WRITE_DIAG start')
-          diag.append(f"SUMMARY candidates_processed={len(films)}")
+          statuses = stats.get('source_statuses', [])
+          ok = sum(1 for s in statuses if s.status == 'ok')
+          diag.append(f"SUMMARY candidates_processed={len(films)} sources_ok={ok}/{len(statuses)}")
           diag.append('=== DIAG COPY START ===')
           max_films = os.getenv('MOVIE_SCRAPER_MAX_FILMS','200')
           diag.append("limit=%s foreign_films=%d 429=%d 403=%d cache_hits=%d cache_misses=%d sleep_total=%.1f" % (

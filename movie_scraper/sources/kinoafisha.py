@@ -16,6 +16,8 @@ from typing import Dict, List, Optional
 
 import aiohttp
 
+from movie_scraper.sources.base import is_foreign_country, normalize_title
+
 logger = logging.getLogger("movie_scraper.sources.kinoafisha")
 
 KA_BASE = "https://www.kinoafisha.info"
@@ -95,15 +97,6 @@ def parse_cards(html: str) -> List[Dict]:
     return cards
 
 
-def is_foreign_country(country: Optional[str]) -> bool:
-    if not country:
-        return False
-    for part in re.split(r"[,/;|]", country):
-        if re.search(r"\b(россия|russia|рф|ссср|ussr)\b", part.strip(), re.IGNORECASE):
-            return False
-    return True
-
-
 def _parse_movie_page(html: str) -> Dict:
     out: Dict = {"description": None, "age_limit": None, "next_date": None}
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
@@ -136,15 +129,17 @@ async def collect_kinoafisha_films(
     max_films: int,
     rate_min: float,
     diag: Optional[list] = None,
+    city: str = "perm",
 ) -> List[Dict]:
-    html = await _get(session, KA_LIST_URL, diag=diag)
+    list_url = f"{KA_BASE}/russia/{city}/cinema/"
+    html = await _get(session, list_url, diag=diag)
     if not html:
         if diag is not None:
             diag.append("[KA] list fetch failed")
         return []
     cards = parse_cards(html)
     if diag is not None:
-        diag.append(f"[KA] cards={len(cards)} from {KA_LIST_URL}")
+        diag.append(f"[KA] cards={len(cards)} from {list_url}")
 
     results: List[Dict] = []
     seen_ids = set()
@@ -171,3 +166,34 @@ async def collect_kinoafisha_films(
         results.append(entry)
         await asyncio.sleep(rate_min + random.uniform(0.3, 0.9))
     return results
+
+
+class KinoafishaAdapter:
+    name = "kinoafisha"
+
+    def __init__(self, city: str = "perm") -> None:
+        self.city = city
+
+    async def collect(
+        self,
+        session: aiohttp.ClientSession,
+        max_films: int,
+        rate_min: float,
+        city: str = "perm",
+        diag: Optional[list] = None,
+        skip_titles: Optional[set] = None,
+    ) -> List[Dict]:
+        entries = await collect_kinoafisha_films(
+            session, max_films, rate_min, diag=diag, city=city or self.city
+        )
+        out: List[Dict] = []
+        for e in entries:
+            e.setdefault("actors", None)
+            e.setdefault("is_drama", False)
+            e["source_url"] = e.get("url")
+            if skip_titles and normalize_title(e["title"]) in skip_titles:
+                if diag is not None:
+                    diag.append(f"[KA] SKIP {e['slug']} DUP {e['title']}")
+                continue
+            out.append(e)
+        return out

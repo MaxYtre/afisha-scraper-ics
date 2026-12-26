@@ -53,6 +53,32 @@ def parse_poster(soup: BeautifulSoup) -> Optional[str]:
         return video.get('poster')
     return None
 
+def parse_actors_afisha(soup: BeautifulSoup, limit: int = 3) -> Optional[list]:
+    for script in soup.find_all("script", type="application/ld+json"):
+        raw = script.string or script.get_text()
+        if not raw:
+            continue
+        try:
+            data = json.loads(raw)
+        except Exception:
+            continue
+        nodes = data if isinstance(data, list) else [data]
+        for node in nodes:
+            if not isinstance(node, dict):
+                continue
+            actors = node.get("actor")
+            if not actors or not isinstance(actors, list):
+                continue
+            names = []
+            for a in actors:
+                if isinstance(a, dict) and a.get("name"):
+                    names.append(str(a["name"]).strip())
+                elif isinstance(a, str) and a.strip():
+                    names.append(a.strip())
+            if names:
+                return names[:limit]
+    return None
+
 async def fetch_json(session, url, headers=None):
     t0 = time.perf_counter()
     try:
@@ -125,6 +151,43 @@ async def get_original_title_from_kp(session, title: str, year: Optional[int], d
     
     _log(diag, f"[KP.dev] title='{title}' year={year or '-'} status={status} original='{original_title or '-'}' kp={kp_rating or '-'} t={dt:.2f}s")
     return original_title, kp_rating
+
+async def get_top_actors(session, title: str, year: Optional[int], diag=None) -> Optional[list]:
+    if not KINOPOISK_API_KEY:
+        return None
+    headers = {'X-API-KEY': KINOPOISK_API_KEY}
+    q = quote_plus(clean_title_for_search(title))
+    url = f"https://api.kinopoisk.dev/v1.4/movie/search?page=1&limit=5&query={q}&selectFields=id,year"
+    status, data, dt = await fetch_json(session, url, headers=headers)
+    await asyncio.sleep(API_COOLDOWN)
+    movie_id = None
+    docs = (data or {}).get('docs') or []
+    for doc in docs:
+        if year and doc.get('year') and abs(doc['year'] - year) <= 1:
+            movie_id = doc.get('id')
+            break
+    if not movie_id and docs:
+        movie_id = docs[0].get('id')
+    if not movie_id:
+        _log(diag, f"[KP] actors no match title='{title}' status={status}")
+        return None
+    url = f"https://api.kinopoisk.dev/v1.4/movie/{movie_id}?selectFields=persons"
+    status, data, dt = await fetch_json(session, url, headers=headers)
+    await asyncio.sleep(API_COOLDOWN)
+    names = []
+    try:
+        for p in (data or {}).get('persons') or []:
+            if not isinstance(p, dict) or not p.get('name'):
+                continue
+            prof = f"{p.get('profession') or ''} {p.get('enProfession') or ''}".lower()
+            if re.search(r'акт[её]р|актрис|actor|actress', prof):
+                names.append(str(p['name']).strip())
+            if len(names) >= 3:
+                break
+    except Exception as e:
+        _log(diag, f"[KP] actors parse error: {e}")
+    _log(diag, f"[KP] actors title='{title}' id={movie_id} found={len(names)} status={status} t={dt:.2f}s")
+    return names[:3] or None
 
 async def get_imdb_rating_enhanced(session, title: str, year: Optional[int], original_title: Optional[str], diag=None):
     """
@@ -256,6 +319,9 @@ async def enrich_film(session: aiohttp.ClientSession, film, detail_soup: Beautif
     # Год
     film.year = parse_year(detail_soup)
     
+    # Актёры с афиши (JSON-LD)
+    film.actors = parse_actors_afisha(detail_soup)
+    
     # Трейлер с афиши
     afisha_tr = detail_soup.select_one('video[src]')
     film.trailer_url = (afisha_tr and afisha_tr.get('src')) or None
@@ -285,10 +351,14 @@ def build_description(f):
     if f.country: parts.append("Страна " + f.country)
     if f.imdb_rating: parts.append(f"IMDb: {f.imdb_rating:.1f}")
     if f.kp_rating: parts.append(f"Кинопоиск: {f.kp_rating:.1f}")
+    if getattr(f, "actors", None): parts.append("В ролях: " + ", ".join(f.actors[:3]))
     if f.avg_price: parts.append(f"Средняя цена: {f.avg_price} ₽")
     if f.description: parts.append("\n" + f.description)
     if f.trailer_url: parts.append("\nТрейлер: " + f.trailer_url)
     if f.poster_url: parts.append("\nПостер: " + f.poster_url)
-    more_url = _u(BASE, f"/prm/schedule_cinema_product/{f.slug}/")
+    if f.slug.startswith(("tl_", "c5_")) or re.fullmatch(r"ka\d+", f.slug):
+        more_url = f.url
+    else:
+        more_url = _u(BASE, f"/prm/schedule_cinema_product/{f.slug}/")
     parts.append("\nПодробнее: " + more_url)
     return "\n".join(parts)
