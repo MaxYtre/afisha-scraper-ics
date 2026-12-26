@@ -25,7 +25,7 @@
 Задача завершена. Опционально: мониторинг плановых прогонов (06:00 UTC) на стабильность sources_ok; после push — проверить, что экшн перегенерировал index.html с корректной ссылкой.
 
 ## Коммиты
-- 1dae009 (action: docs+cache) — последний в origin/main; локально — коммит с фиксом ссылок (после push).
+- 50352b5 (action: docs+cache после фикса ссылок) — последний в origin/main; фикс ссылок = 7f694b7, экшн success, живая страница проверялась (link ok, ICS 200).
 
 ## Ключевые пути
 - movie_scraper/sources/{base,ticketland,cinema5,kinoafisha,__init__}.py
