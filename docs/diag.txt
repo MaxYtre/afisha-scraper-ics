@@ -1,7 +1,14 @@
-SUMMARY candidates_processed=14
+SUMMARY candidates_processed=16
 === DIAG COPY START ===
-limit=200 foreign_films=14 429=0 403=0 cache_hits=61 cache_misses=0 sleep_total=56.3
-[KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=1 status=403
-[KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=2 status=403
-[KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=3 status=403
-[KA] list fetch failed
+limit=200 foreign_films=16 429=0 403=0 cache_hits=61 cache_misses=0 sleep_total=55.8
+[KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
+[KA] SKIP ka8385204 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
+[KA] SKIP ka8386399 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385342 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385730 NOT_FOREIGN country=Россия / Молдавия
+[KA] SKIP ka8385510 NOT_FOREIGN country=Россия
+[KA] SKIP ka8377209 DUP Голодные игры: Рассвет Жатвы
+[KA] SKIP ka1250373 DUP Унесенные призраками
+[KA] SKIP ka8378465 DUP Ведьмин лес
+[KA] SKIP ka8380024 DUP Дебют
