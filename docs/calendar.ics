@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Астрал. Ритуал Сантет
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:astral-ritual-santet-1005011-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Индонезия\n\nО фильме Уче
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Унесенные призраками
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:unesennye-prizrakami-170648-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:12+\nСтрана Япония\nКинопоиск: 8.6\n\nА
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 7.6\nКинопоиск: 7.5\n
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Заклятье. Повелитель душ
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.3\n\nО фил
@@ -96,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Дебют
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:debyut-1004401-2026-12-24@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.6\n\nО фил
@@ -116,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Рокки — это я
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:rokki-eto-ya-1001981-2026-12-18@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 8.1\n\nВдох
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 ДримКвил. Корпорация грез
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:drimkvil-korporaciya-grez-1004787-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nКинопоиск: 5.3\n\nО фил
@@ -158,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Ведьмин лес
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:vedmin-les-1003904-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nIMDb: 8.7\nКинопоиск: 8.1\n
@@ -179,7 +179,7 @@ SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
  ой королеве
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-23@perm-c
  inema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
@@ -201,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Великобритания\n\nО филь
@@ -222,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Риголетто
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:rigoletto-201168-2026-12-26@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Германия\n\nО фильме Луча
@@ -242,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Нуреев: Щелкунчик
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:nureev-shchelkunchik-218002-2026-12-25@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана Австрия\nКинопоиск: 7.9\n\nО
@@ -260,30 +260,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/nureev-shchelkunchik
  -218002/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Мертвец
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261226T083747Z
-UID:mertvec-167324-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.9\n\nМист
- ический вестерн Джима Джармуша После см
- ерти родителей молодой счетовод Билли Б
- лейк (Джонни Депп) в надежде найти работу
-  приезжает на Дикий Запад\, где\, обороняя
- сь\, убивает человека и сам получает пулю
- . Его выхаживает индеец Никто (Гэри Фарме
- р)\, принявший юношу за дух поэта Уилльям
- а Блейка\, которы...\n\nТрейлер: https://www.youtube.c
- om/watch?v=nn2nQMfLqwg\n\nПодробнее: https://www.afisha.ru/prm/sc
- hedule_cinema_product/mertvec-167324/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/mertvec-167324/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Globe: Двенадцатая ночь
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261226T083747Z
+DTSTAMP:20261226T084625Z
 UID:globe-dvenadcataya-noch-219085-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 8.9\nК
@@ -300,5 +280,25 @@ DESCRIPTION:16+\nСтрана Великобритания\nIMDb: 8.9\nК
  adcataya-noch-219085/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/globe-dvenadcataya-n
  och-219085/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Мертвец
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261226T084625Z
+UID:mertvec-167324-2026-12-31@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nКинопоиск: 7.9\n\nМист
+ ический вестерн Джима Джармуша После см
+ ерти родителей молодой счетовод Билли Б
+ лейк (Джонни Депп) в надежде найти работу
+  приезжает на Дикий Запад\, где\, обороняя
+ сь\, убивает человека и сам получает пулю
+ . Его выхаживает индеец Никто (Гэри Фарме
+ р)\, принявший юношу за дух поэта Уилльям
+ а Блейка\, которы...\n\nТрейлер: https://www.youtube.c
+ om/watch?v=nn2nQMfLqwg\n\nПодробнее: https://www.afisha.ru/prm/sc
+ hedule_cinema_product/mertvec-167324/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/mertvec-167324/
 END:VEVENT
 END:VCALENDAR
