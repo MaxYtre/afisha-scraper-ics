@@ -1,6 +1,6 @@
 SUMMARY candidates_processed=14
 === DIAG COPY START ===
-limit=200 foreign_films=14 429=0 403=0 cache_hits=61 cache_misses=0 sleep_total=56.0
+limit=200 foreign_films=14 429=0 403=0 cache_hits=61 cache_misses=0 sleep_total=56.3
 [KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=1 status=403
 [KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=2 status=403
 [KA] GET https://www.kinoafisha.info/russia/perm/cinema/ attempt=3 status=403
