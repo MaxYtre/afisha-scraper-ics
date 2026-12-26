@@ -12,41 +12,35 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install probes deps
-        run: pip install aiohttp curl_cffi
-      - name: Probe kinoafisha from runner IP
+        run: pip install aiohttp
+      - name: Probe kinoafisha from runner IP (exact adapter headers)
         run: |
           python - <<'PY'
           import asyncio, aiohttp
 
           URL = "https://www.kinoafisha.info/russia/perm/cinema/"
-          UA_CHROME = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36"
-          UA_GBOT = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
-          UA_CURL = "curl/8.5.0"
+          UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+          LANG = "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+          ACCEPT = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 
-          async def probe(name, headers=None, **kw):
+          async def probe(name, headers):
               try:
                   async with aiohttp.ClientSession() as s:
-                      async with s.get(URL, headers=headers or {}, **kw) as r:
+                      async with s.get(URL, headers=headers) as r:
                           body = await r.text()
-                          print(f"[PROBE] {name} status={r.status} len={len(body)} head={body[:120]!r}")
+                          print(f"[PROBE] {name} status={r.status} len={len(body)}")
+                          if r.status != 200:
+                              print(f"[PROBE] {name} headers={dict(r.headers)}")
+                              print(f"[PROBE] {name} body_head={body[:400]!r}")
               except Exception as e:
                   print(f"[PROBE] {name} error {type(e).__name__}: {e}")
 
           async def main():
-              await probe("aiohttp-chrome-ua", {"User-Agent": UA_CHROME, "Accept-Language": "ru-RU,ru;q=0.9"})
-              await probe("aiohttp-no-ua")
-              await probe("aiohttp-googlebot", {"User-Agent": UA_GBOT})
-              try:
-                  from curl_cffi import requests as cr
-                  r = cr.get(URL, headers={"Accept-Language": "ru-RU,ru;q=0.9"}, impersonate="chrome", timeout=30)
-                  print(f"[PROBE] curl_cffi-chrome status={r.status_code} len={len(r.text)} head={r.text[:120]!r}")
-              except Exception as e:
-                  print(f"[PROBE] curl_cffi-chrome error {type(e).__name__}: {e}")
+              # exact headers from movie_scraper/sources/kinoafisha.py _headers()
+              await probe("adapter-exact", {"User-Agent": UA, "Accept-Language": LANG, "Accept": ACCEPT, "Referer": "https://www.kinoafisha.info/"})
+              await probe("no-referer", {"User-Agent": UA, "Accept-Language": LANG, "Accept": ACCEPT})
+              await probe("googlebot-only", {"User-Agent": UA})
+              await probe("aiohttp-default")
 
           asyncio.run(main())
           PY
-      - name: Probe with system curl
-        run: |
-          code=$(curl -s -o /tmp/ka.html -w "%{http_code}" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36" https://www.kinoafisha.info/russia/perm/cinema/)
-          echo "[PROBE] curl-chrome status=$code size=$(wc -c < /tmp/ka.html)"
-          head -c 200 /tmp/ka.html; echo
