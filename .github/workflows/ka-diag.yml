@@ -1,0 +1,52 @@
+name: ka-diag
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install probes deps
+        run: pip install aiohttp curl_cffi
+      - name: Probe kinoafisha from runner IP
+        run: |
+          python - <<'PY'
+          import asyncio, aiohttp
+
+          URL = "https://www.kinoafisha.info/russia/perm/cinema/"
+          UA_CHROME = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36"
+          UA_GBOT = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+          UA_CURL = "curl/8.5.0"
+
+          async def probe(name, headers=None, **kw):
+              try:
+                  async with aiohttp.ClientSession() as s:
+                      async with s.get(URL, headers=headers or {}, **kw) as r:
+                          body = await r.text()
+                          print(f"[PROBE] {name} status={r.status} len={len(body)} head={body[:120]!r}")
+              except Exception as e:
+                  print(f"[PROBE] {name} error {type(e).__name__}: {e}")
+
+          async def main():
+              await probe("aiohttp-chrome-ua", {"User-Agent": UA_CHROME, "Accept-Language": "ru-RU,ru;q=0.9"})
+              await probe("aiohttp-no-ua")
+              await probe("aiohttp-googlebot", {"User-Agent": UA_GBOT})
+              try:
+                  from curl_cffi import requests as cr
+                  r = cr.get(URL, headers={"Accept-Language": "ru-RU,ru;q=0.9"}, impersonate="chrome", timeout=30)
+                  print(f"[PROBE] curl_cffi-chrome status={r.status_code} len={len(r.text)} head={r.text[:120]!r}")
+              except Exception as e:
+                  print(f"[PROBE] curl_cffi-chrome error {type(e).__name__}: {e}")
+
+          asyncio.run(main())
+          PY
+      - name: Probe with system curl
+        run: |
+          code=$(curl -s -o /tmp/ka.html -w "%{http_code}" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36" https://www.kinoafisha.info/russia/perm/cinema/)
+          echo "[PROBE] curl-chrome status=$code size=$(wc -c < /tmp/ka.html)"
+          head -c 200 /tmp/ka.html; echo
