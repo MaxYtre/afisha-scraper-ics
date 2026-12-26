@@ -23,7 +23,7 @@ jobs:
           LANG = "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
           ACCEPT = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 
-          async def probe(name, headers):
+          async def probe(name, headers=None):
               try:
                   async with aiohttp.ClientSession() as s:
                       async with s.get(URL, headers=headers) as r:

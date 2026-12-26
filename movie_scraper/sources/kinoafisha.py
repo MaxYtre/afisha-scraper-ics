@@ -21,32 +21,27 @@ logger = logging.getLogger("movie_scraper.sources.kinoafisha")
 KA_BASE = "https://www.kinoafisha.info"
 KA_LIST_URL = f"{KA_BASE}/russia/perm/cinema/"
 
-# DDoS-Guard on kinoafisha.info returns 403 for browser UAs from datacenter IPs;
-# requests with a non-browser UA (default aiohttp / Googlebot) get 200.
+# DDoS-Guard on kinoafisha.info returns 403 for browser UAs from datacenter IPs,
+# and also 403s a bot UA when browser-like Accept/Accept-Language headers are sent.
+# Verified from runner IP: only User-Agent alone gets 200 -> send minimal headers.
 USER_AGENT = os.getenv(
     "MOVIE_SCRAPER_KA_USER_AGENT",
     "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
 )
-ACCEPT_LANG = os.getenv("MOVIE_SCRAPER_ACCEPT_LANGUAGE", "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7")
 PROXY_URL = os.getenv("MOVIE_SCRAPER_PROXY_URL")
 
 _BACKOFFS = [5.0, 15.0, 45.0]
 
 
-def _headers(referer: str) -> dict:
-    return {
-        "User-Agent": USER_AGENT,
-        "Accept-Language": ACCEPT_LANG,
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Referer": referer,
-    }
+def _headers() -> dict:
+    return {"User-Agent": USER_AGENT}
 
 
-async def _get(session: aiohttp.ClientSession, url: str, referer: str, diag: Optional[list] = None) -> Optional[str]:
+async def _get(session: aiohttp.ClientSession, url: str, diag: Optional[list] = None) -> Optional[str]:
     last = "unknown"
     for attempt in range(len(_BACKOFFS)):
         try:
-            async with session.get(url, headers=_headers(referer), proxy=PROXY_URL) as resp:
+            async with session.get(url, headers=_headers(), proxy=PROXY_URL) as resp:
                 if resp.status == 200:
                     return await resp.text()
                 last = f"status={resp.status}"
@@ -142,7 +137,7 @@ async def collect_kinoafisha_films(
     rate_min: float,
     diag: Optional[list] = None,
 ) -> List[Dict]:
-    html = await _get(session, KA_LIST_URL, KA_BASE + "/", diag=diag)
+    html = await _get(session, KA_LIST_URL, diag=diag)
     if not html:
         if diag is not None:
             diag.append("[KA] list fetch failed")
@@ -163,7 +158,7 @@ async def collect_kinoafisha_films(
             if diag is not None:
                 diag.append(f"[KA] SKIP {card['slug']} NOT_FOREIGN country={card['country']}")
             continue
-        page = await _get(session, card["url"], KA_LIST_URL, diag=diag)
+        page = await _get(session, card["url"], diag=diag)
         details = _parse_movie_page(page) if page else {}
         if not page and diag is not None:
             diag.append(f"[KA] detail fetch failed {card['slug']}")
