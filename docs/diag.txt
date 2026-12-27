@@ -1,25 +1,7 @@
-SUMMARY candidates_processed=12 sources_ok=1/3
+SUMMARY candidates_processed=13 sources_ok=2/3
 === DIAG COPY START ===
-limit=200 foreign_films=12 429=0 403=0 cache_hits=62 cache_misses=0 sleep_total=56.4
-[DATE] refresh basta-nachalo-igry-1003045 -> 2026-12-28
-[DATE] refresh zima-v-prostokvashino-1003375 -> 2026-12-28
-[DATE] refresh elki-13-1003116 -> 2026-12-28
-[DATE] refresh tri-bogatyrya-i-gusi-lebedi-1003150 -> 2026-12-28
-[DATE] refresh padshiy-1004714 -> 2026-12-28
-[DATE] refresh ochen-skazochnye-dela-1004818 -> 2026-12-28
-[DATE] refresh rozhdenie-imperii-306962 -> 2026-12-28
-[DATE] refresh astral-ritual-santet-1005011 -> 2026-12-28
-[DATE] refresh tri-kota-dalnie-strany-1003192 -> 2026-12-28
-[DATE] refresh bitva-motorov-306960 -> 2026-12-29
-[DATE] refresh debyut-1004401 -> 2026-12-28
-[DATE] refresh skazochnye-vyhodnye-295818 -> 2026-12-30
-[DATE] refresh rokki-eto-ya-1001981 -> 2026-12-29
-[DATE] refresh dedmobil-1001885 -> 2026-12-30
-[DATE] refresh kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476 -> 2026-12-28
-[DATE] refresh nureev-shchelkunchik-218002 -> 2026-12-30
-[DATE] refresh mult-v-kino-vypusk-203-chudesa-pod-elkiy-1005459 -> 2026-12-31
-[DATE] refresh teatr-v-kino-rozhdestvenskaya-istoriya-1002328 -> 2027-01-08
-[DATE] refresh mariinskiy-teatr-shchelkunchik-215033 -> 2026-12-30
+limit=200 foreign_films=13 429=0 403=0 cache_hits=62 cache_misses=0 sleep_total=55.1
+[DATE] refresh teatr-v-kino-zolushka-1005279 -> 2027-01-22
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
 [KA] SKIP ka8385204 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385250 NOT_FOREIGN country=Россия
@@ -33,16 +15,34 @@ limit=200 foreign_films=12 429=0 403=0 cache_hits=62 cache_misses=0 sleep_total=
 [KA] SKIP ka8376694 DUP Рокки — это я
 [SRC kinoafisha] SKIP ka8390018 keep=False country=Великобритания / США date=2026-12-27 drama=False fest=True
 SOURCE name=kinoafisha cards=2 kept=1 status=ok
-[SRC] ticketland FAILED AttributeError: 'dict' object has no attribute 'strip'
-SOURCE name=ticketland cards=0 kept=0 status=fail err=AttributeError: 'dict' object has no attribute 'strip'
-[C5] cards=13 from https://cinema5.ru/perm
-[C5] SKIP c5_14456 DUP Зима в Простоквашино
+[TL] cards=20 from https://perm.ticketland.ru/kino/
+[TL] SKIP tl_10089105 DUP Волшебник Изумрудного города. Великий и ужасный
+[TL] SKIP tl_10119783 DUP Умка
+[TL] SKIP tl_10127219 DUP Три богатыря и гуси-лебеди
+[TL] SKIP tl_10127220 DUP Зима в Простоквашино
+[TL] SKIP tl_10155164 DUP Хоттабыч
+[TL] SKIP tl_10324259 DUP Кай и Герда: Путешествие к Снежной королеве
+[TL] SKIP tl_10516499 DUP Сказочные выходные
+[TL] SKIP tl_10527255 DUP TheatreHD: Нетребко: Богема
+[TL] SKIP tl_10531228 DUP Три кота. Дальние страны
+[TL] SKIP tl_10586906 DUP Мариинский театр: Щелкунчик
+[TL] SKIP tl_10624680 DUP Ведьмин лес
+[TL] SKIP tl_10665616 FESTIVAL Театр в кино: Золушка. Пермский театр оперы и балета
+[TL] SKIP tl_10688578 DUP Дебют
+[TL] SKIP tl_10722995 DUP Астрал. Ритуал Сантет
+[TL] SKIP tl_10793775 DUP Падший
+[TL] SKIP tl_10819529 DUP Дом-клетка. Спуск к дьяволу
+[TL] SKIP tl_10823874 DUP Мороз
+[TL] SKIP tl_10834821 DUP Бочка
+[TL] SKIP tl_10901580 DUP Призрак оперы
+SOURCE name=ticketland cards=1 kept=1 status=ok
+[C5] cards=12 from https://cinema5.ru/perm
 [C5] SKIP c5_14457 DUP БАСТА. Начало игры
+[C5] SKIP c5_14456 DUP Зима в Простоквашино
 [C5] SKIP c5_14303 NOT_FOREIGN country=Россия
-[C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
 [C5] SKIP c5_14418 DUP Три богатыря и Гуси-лебеди
 [C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
-[C5] SKIP c5_11869 DUP Большой театр: Щелкунчик
+[C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
 [C5] SKIP c5_14304 DUP Три кота. Дальние страны
 [C5] SKIP c5_14815 DUP Дебют
 [C5] SKIP c5_14652 DUP Ведьмин лес
@@ -50,4 +50,25 @@ SOURCE name=ticketland cards=0 kept=0 status=fail err=AttributeError: 'dict' obj
 [C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
 [C5] SKIP c5_15019 DUP Астрал. Ритуал Сантет
 SOURCE name=cinema5 cards=0 kept=0 status=empty
-[CACHE] purged=1684 vacuum=0 size=1314816
+[KP.dev] title='Голодные игры: Рассвет Жатвы' year=2026 status=200 original='The Hunger Games: Sunrise on the Reaping' kp=7.533 poster=1 t=1.09s
+[KP] poster backfilled golodnye-igry-rassvet-zhatvy-1001731
+[KP.dev] title='Астрал. Ритуал Сантет' year=2025 status=200 original='Pembantaian Dukun Santet' kp=- poster=1 t=1.17s
+[KP] poster backfilled astral-ritual-santet-1005011
+[KP.dev] title='Ведьмин лес' year=2026 status=200 original='Wildwood' kp=8.118 poster=1 t=1.13s
+[KP] poster backfilled vedmin-les-1003904
+[KP.dev] title='Дебют' year=2026 status=200 original='The Debut' kp=7.68 poster=1 t=1.15s
+[KP] poster backfilled debyut-1004401
+[KP.dev] title='Дом-клетка. Спуск к дьяволу' year=2026 status=200 original='The Caged' kp=- poster=1 t=1.16s
+[KP] poster backfilled dom-kletka-spusk-k-dyavolu-1004132
+[KP.dev] title='Рокки — это я' year=2026 status=200 original='I Play Rocky' kp=8.05 poster=1 t=1.06s
+[KP] poster backfilled rokki-eto-ya-1001981
+[KP.dev] title='Заклятье. Повелитель душ' year=2026 status=200 original='Lockbox' kp=5.232 poster=1 t=1.07s
+[KP] poster backfilled zaklyate-povelitel-dush-1004598
+[KP.dev] title='Кай и Герда: Путешествие к Снежной королеве' year=2025 status=200 original='Reisen mot nord' kp=- poster=1 t=1.10s
+[KP] poster backfilled kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476
+[KP.dev] title='ДримКвил. Корпорация грез' year=2026 status=200 original='Dreamquil' kp=5.358 poster=1 t=1.10s
+[KP] poster backfilled drimkvil-korporaciya-grez-1004787
+[KP.dev] title='Мертвец' year=1995 status=200 original='Dead Man' kp=7.864 poster=1 t=1.05s
+[KP] poster backfilled mertvec-167324
+[KP] poster backfill filled=10 cap=20
+[CACHE] purged=0 vacuum=0 size=1314816
