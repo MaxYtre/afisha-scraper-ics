@@ -21,8 +21,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install httpx beautifulsoup4 pydantic aiosqlite
+          pip install aiohttp beautifulsoup4 lxml icalendar python-dateutil pytz aiosqlite
 
-      - name: Run scraper
-        id: scrape
-        run: python main.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests

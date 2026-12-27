@@ -55,6 +55,7 @@ CACHE_DB = DATA_DIR / "cache.sqlite"
 
 class CacheDB:
     def __init__(self, path: Path) -> None:
+        self.path = Path(path)
         self.conn = sqlite3.connect(path)
         self.conn.execute("PRAGMA journal_mode=WAL")
         self.conn.executescript(
@@ -124,6 +125,24 @@ class CacheDB:
             ts = datetime.fromisoformat(row[0])
             return datetime.utcnow() - ts < timedelta(days=ttl_days)
         except Exception:
+            return False
+
+    def purge_expired(self, ttl_days: int) -> int:
+        """Delete film/session rows older than ttl_days. Returns rows removed."""
+        cutoff = (datetime.utcnow() - timedelta(days=ttl_days)).isoformat()
+        cur_f = self.conn.execute("DELETE FROM films WHERE updated_at < ?", (cutoff,))
+        cur_s = self.conn.execute("DELETE FROM sessions WHERE updated_at < ?", (cutoff,))
+        self.conn.commit()
+        return (cur_f.rowcount or 0) + (cur_s.rowcount or 0)
+
+    def vacuum_if_large(self, min_bytes: int = 2 * 1024 * 1024) -> bool:
+        """VACUUM only when the DB file grew past the threshold (cheap on CI)."""
+        try:
+            if not self.path.exists() or self.path.stat().st_size < min_bytes:
+                return False
+            self.conn.execute("VACUUM")
+            return True
+        except (OSError, sqlite3.Error):
             return False
 
 class Film:
@@ -490,6 +509,14 @@ async def scrape() -> Tuple[List['Film'], dict]:
             diag_ext.append(st.line())
             source_statuses.append(st)
         stats["source_statuses"] = source_statuses
+
+        try:
+            purged = db.purge_expired(CACHE_TTL_DAYS)
+            vacuumed = db.vacuum_if_large()
+            size = CACHE_DB.stat().st_size if CACHE_DB.exists() else 0
+            stats.setdefault('diag_ext', []).append(f"[CACHE] purged={purged} vacuum={'1' if vacuumed else '0'} size={size}")
+        except Exception as e:
+            stats.setdefault('diag_ext', []).append(f"[CACHE] purge error {type(e).__name__}: {e}")
 
         return processed, stats
 

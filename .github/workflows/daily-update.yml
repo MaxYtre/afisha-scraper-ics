@@ -49,6 +49,13 @@ jobs:
         pip install aiohttp beautifulsoup4 lxml icalendar python-dateutil pytz aiosqlite
         echo "[WF] Pip packages installed."
 
+    - name: Run unit tests
+      run: |
+        set -euo pipefail
+        echo "[WF] Running unit tests…"
+        python -m unittest discover -s tests
+        echo "[WF] Unit tests passed."
+
     - name: Prepare data dir and optionally clear cache
       run: |
         echo "[WF] Preparing data dir…"

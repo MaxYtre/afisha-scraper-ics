@@ -30,7 +30,7 @@ pip install aiohttp beautifulsoup4 lxml icalendar python-dateutil pytz
 python -m movie_scraper.simple_scraper
 ```
 
-Результаты — в `docs/` (calendar.ics, index.html, diag.txt). Кэш — `data/cache.sqlite` (TTL 15 дней).
+Результаты — в `docs/` (calendar.ics, index.html, diag.txt). Кэш — `data/cache.sqlite` (TTL 15 дней; устаревшие записи вычищаются автоматически при каждом прогоне).
 
 ## Настройки (env)
 
@@ -38,7 +38,7 @@ python -m movie_scraper.simple_scraper
 
 ## Автоматизация
 
-GitHub Actions: `daily-update.yml` (ежедневно в 06:00 UTC + при push в `movie_scraper/**`), коммитит `docs/` и кэш в `main`.
+GitHub Actions: `daily-update.yml` (ежедневно в 22:00 UTC = 03:00 Перми + при push в `movie_scraper/**`), коммитит `docs/` и кэш в `main`; перед прогоном запускает юнит-тесты.
 
 ## Лицензия
 
