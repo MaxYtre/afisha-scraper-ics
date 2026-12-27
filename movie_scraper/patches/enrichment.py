@@ -44,13 +44,36 @@ def clean_title_for_search(title: str) -> str:
     
     return title.strip()
 
+def normalize_image_url(url: object) -> Optional[str]:
+    """Normalize a poster/image URL: strip, upgrade protocol-relative and http to https."""
+    if not url or not isinstance(url, str):
+        return None
+    url = url.strip()
+    if not url:
+        return None
+    if url.startswith("//"):
+        return "https:" + url
+    if url.lower().startswith("http://"):
+        return "https://" + url[len("http://"):]
+    return url
+
+
 def parse_poster(soup: BeautifulSoup) -> Optional[str]:
     img = soup.select_one('img[alt*="постер" i], img[alt*="poster" i], [class*="poster"] img, img[data-src]')
     if img:
-        return img.get('src') or img.get('data-src')
+        url = normalize_image_url(img.get('src') or img.get('data-src'))
+        if url:
+            return url
     video = soup.select_one('video[poster]')
     if video:
-        return video.get('poster')
+        url = normalize_image_url(video.get('poster'))
+        if url:
+            return url
+    og = soup.find('meta', attrs={'property': 'og:image'})
+    if og:
+        url = normalize_image_url(og.get('content'))
+        if url:
+            return url
     return None
 
 def parse_actors_afisha(soup: BeautifulSoup, limit: int = 3) -> Optional[list]:
@@ -95,13 +118,34 @@ async def fetch_json(session, url, headers=None):
         dt = time.perf_counter() - t0
         return -1, None, dt
 
-async def get_original_title_from_kp(session, title: str, year: Optional[int], diag=None) -> Tuple[Optional[str], Optional[float]]:
+def _extract_kp_poster(poster_field: object) -> Optional[str]:
+    """Best-effort poster URL from a KP.dev `poster` field (str | dict | list | None)."""
+    if not poster_field:
+        return None
+    if isinstance(poster_field, str):
+        return normalize_image_url(poster_field)
+    if isinstance(poster_field, dict):
+        for key in ("url", "previewUrl", "originalUrl"):
+            val = poster_field.get(key)
+            if isinstance(val, str) and val.strip():
+                return normalize_image_url(val)
+        return None
+    if isinstance(poster_field, (list, tuple)):
+        for item in poster_field:
+            url = _extract_kp_poster(item)
+            if url:
+                return url
+        return None
+    return None
+
+
+async def get_original_title_from_kp(session, title: str, year: Optional[int], diag=None) -> Tuple[Optional[str], Optional[float], Optional[str]]:
     """
-    Получаем оригинальное название и рейтинг Кинопоиска одним запросом
-    Возвращает (original_title, kp_rating)
+    Получаем оригинальное название, рейтинг Кинопоиска и постер одним запросом
+    Возвращает (original_title, kp_rating, poster_url)
     """
     if not KINOPOISK_API_KEY:
-        return None, None
+        return None, None, None
     
     headers = {'X-API-KEY': KINOPOISK_API_KEY}
     q = quote_plus(clean_title_for_search(title))
@@ -115,6 +159,7 @@ async def get_original_title_from_kp(session, title: str, year: Optional[int], d
     
     original_title = None
     kp_rating = None
+    kp_poster = None
     
     try:
         docs = data and data.get('docs') or []
@@ -145,12 +190,15 @@ async def get_original_title_from_kp(session, title: str, year: Optional[int], d
                     kp_rating = float(kp)
                 except (ValueError, TypeError):
                     pass
+            
+            # Постер (fallback, если на афише не нашли)
+            kp_poster = _extract_kp_poster(best_match.get('poster'))
     
     except Exception as e:
         _log(diag, f"[KP] error parsing response: {e}")
     
-    _log(diag, f"[KP.dev] title='{title}' year={year or '-'} status={status} original='{original_title or '-'}' kp={kp_rating or '-'} t={dt:.2f}s")
-    return original_title, kp_rating
+    _log(diag, f"[KP.dev] title='{title}' year={year or '-'} status={status} original='{original_title or '-'}' kp={kp_rating or '-'} poster={'1' if kp_poster else '0'} t={dt:.2f}s")
+    return original_title, kp_rating, kp_poster
 
 async def get_top_actors(session, title: str, year: Optional[int], diag=None) -> Optional[list]:
     if not KINOPOISK_API_KEY:
@@ -285,7 +333,7 @@ async def get_imdb_rating(session, title: str, year: Optional[int], diag=None):
 
 async def get_kp_rating(session, title: str, diag=None):
     """Устаревшая функция - получение только рейтинга КП"""
-    _, rating = await get_original_title_from_kp(session, title, None, diag)
+    _, rating, _ = await get_original_title_from_kp(session, title, None, diag)
     return rating
 
 def parse_year(soup: BeautifulSoup) -> Optional[int]:
@@ -327,9 +375,11 @@ async def enrich_film(session: aiohttp.ClientSession, film, detail_soup: Beautif
     film.trailer_url = (afisha_tr and afisha_tr.get('src')) or None
     _log(diag, f"[TRAILER] afisha={'1' if film.trailer_url else '0'} url={film.trailer_url or '-'}")
     
-    # Получаем оригинальное название и рейтинг КП одним запросом
-    original_title, kp_rating = await get_original_title_from_kp(session, film.title, film.year, diag)
+    # Получаем оригинальное название, рейтинг КП и постер одним запросом
+    original_title, kp_rating, kp_poster = await get_original_title_from_kp(session, film.title, film.year, diag)
     film.kp_rating = kp_rating
+    if not film.poster_url:
+        film.poster_url = kp_poster
     
     # Улучшенный поиск рейтинга IMDb с использованием оригинального названия
     film.imdb_rating = await get_imdb_rating_enhanced(session, film.title, film.year, original_title, diag)

@@ -294,7 +294,10 @@ async def scrape() -> Tuple[List['Film'], dict]:
                     f.description = description
                     f.age_limit = age
                     f.next_date = next_dt
-                    f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
+                    f.imdb_rating, f.kp_rating, f.trailer_url = imdb_r, kp_r, trl
+                    # Coalesce: a NULL in cache must not wipe a fresher value
+                    f.poster_url = pst or f.poster_url
+                    f.year = year_val or f.year
                     f.is_drama = bool(is_drama_val)
                     f.actors = json.loads(actors_val) if actors_val else None
                     # reval only for afisha-style slugs: tl_/c5_/kaNNN have no
@@ -454,7 +457,10 @@ async def scrape() -> Tuple[List['Film'], dict]:
                         # one when the cached date is still valid (not in the past).
                         if next_dt and next_dt >= date.today():
                             f.next_date = next_dt
-                        f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
+                        f.imdb_rating, f.kp_rating, f.trailer_url = imdb_r, kp_r, trl
+                        # Coalesce: a NULL in cache must not wipe a fresher value
+                        f.poster_url = pst or f.poster_url
+                        f.year = year_val or f.year
                         if is_drama_val is None:
                             # Legacy cache row: keep the adapter-computed is_drama
                             # (e.g. Ticketland card subgenres) and backfill it.
