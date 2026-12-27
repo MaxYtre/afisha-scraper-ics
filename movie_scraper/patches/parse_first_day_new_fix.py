@@ -6,6 +6,7 @@ Fix: pick the earliest available session date (>= today) on the Perm schedule pa
 
 # ... imports and constants from main branch are assumed present above ...
 from datetime import date
+from typing import Optional
 from bs4 import BeautifulSoup
 import re
 
@@ -15,11 +16,30 @@ MONTHS_RU = {
     'сентября': 9, 'октября': 10, 'ноября': 11, 'декабря': 12
 }
 
-def parse_first_day_new(soup: BeautifulSoup):
+def _resolve(today: date, d: int, mon: int) -> Optional[date]:
+    """Build a candidate date for day d in month mon, handling year rollover.
+
+    In late December the schedule page already shows January sessions; those
+    belong to next year, so a January date that lands in the past of the
+    current year is re-resolved to the next year.
+    """
+    try:
+        cand = date(today.year, mon, d)
+    except ValueError:
+        return None
+    if cand < today and today.month == 12 and mon == 1:
+        try:
+            return date(today.year + 1, 1, d)
+        except ValueError:
+            return None
+    return cand
+
+def parse_first_day_new(soup: BeautifulSoup, today: Optional[date] = None):
     """Return the earliest enabled calendar day >= today.
     Falls back to regex scan if needed.
     """
-    today = date.today()
+    if today is None:
+        today = date.today()
     candidates = []
 
     # 1) Collect all enabled day buttons
@@ -32,12 +52,9 @@ def parse_first_day_new(soup: BeautifulSoup):
         mon = MONTHS_RU.get(mon_name)
         if not mon:
             continue
-        try:
-            cand = date(today.year, mon, d)
-            if cand >= today:
-                candidates.append(cand)
-        except ValueError:
-            continue
+        cand = _resolve(today, d, mon)
+        if cand and cand >= today:
+            candidates.append(cand)
 
     if candidates:
         return min(candidates), "calendar-all"
@@ -46,11 +63,8 @@ def parse_first_day_new(soup: BeautifulSoup):
     txt = soup.get_text(" ", strip=True)
     for m in re.finditer(r"(\d{1,2})\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)", txt, re.IGNORECASE):
         d = int(m.group(1)); mon = MONTHS_RU[m.group(2).lower()]
-        try:
-            cand = date(today.year, mon, d)
-            if cand >= today:
-                candidates.append(cand)
-        except ValueError:
-            pass
+        cand = _resolve(today, d, mon)
+        if cand and cand >= today:
+            candidates.append(cand)
 
     return (min(candidates), "fallback-scan") if candidates else (None, "miss")

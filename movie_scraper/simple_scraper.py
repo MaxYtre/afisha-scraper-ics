@@ -154,6 +154,12 @@ class Film:
                 return False
         return True
 
+def is_future_date(d: Optional[date], today: Optional[date] = None) -> bool:
+    """True when d is set and falls on today or later (no past-date events)."""
+    if d is None:
+        return False
+    return d >= (today or date.today())
+
 def parse_item_name(soup: BeautifulSoup) -> Optional[str]:
     name = soup.select_one('[data-test="ITEM-NAME"]')
     if name:
@@ -303,8 +309,24 @@ async def scrape() -> Tuple[List['Film'], dict]:
                     cached_ok = True
 
             if cached_ok:
+                # A cached session date can be stale (in the past) while the row
+                # is still fresh by TTL — refresh it from the schedule page so
+                # past dates never reach the ICS.
+                if f.next_date and f.next_date < date.today():
+                    try:
+                        date_html = await robust_get(session, date_url, stats["backoffs"])
+                        new_dt = parse_first_day_new(BeautifulSoup(date_html, 'lxml'))[0] if date_html else None
+                        if new_dt:
+                            f.next_date = new_dt
+                            db.upsert_session(f.slug, f.next_date)
+                            stats.setdefault('diag_ext', []).append(f"[DATE] refresh {f.slug} -> {new_dt.isoformat()}")
+                        else:
+                            stats.setdefault('diag_ext', []).append(f"[DATE] refresh {f.slug} -> no future session")
+                    except Exception as e:
+                        stats.setdefault('diag_ext', []).append(f"[DATE] refresh error {f.slug} {type(e).__name__}: {e}")
+                    await asyncio.sleep(RATE_MIN + random.uniform(0.3, 0.9))
                 fest = is_festival_title(f.title)
-                base_keep = bool(f.country) and f.is_foreign and bool(f.next_date)
+                base_keep = bool(f.country) and f.is_foreign and is_future_date(f.next_date)
                 if needs_reval and base_keep:
                     # Legacy row cached before is_drama existed: recompute from
                     # the detail page and backfill via targeted UPDATE (keeps
@@ -328,6 +350,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
                 elif not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
                 elif not f.is_foreign: stats["reasons"].append((f.slug, "NOT_FOREIGN"))
                 elif not f.next_date: stats["reasons"].append((f.slug, "NO_DATE"))
+                elif not is_future_date(f.next_date): stats["reasons"].append((f.slug, "STALE_DATE"))
                 if keep: processed.append(f)
                 continue
 
@@ -427,7 +450,10 @@ async def scrape() -> Tuple[List['Film'], dict]:
                         f.country = country
                         f.description = description
                         f.age_limit = age
-                        f.next_date = next_dt
+                        # Only overwrite the adapter-fresh date with the cached
+                        # one when the cached date is still valid (not in the past).
+                        if next_dt and next_dt >= date.today():
+                            f.next_date = next_dt
                         f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
                         if is_drama_val is None:
                             # Legacy cache row: keep the adapter-computed is_drama
@@ -440,7 +466,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
                         stats["cache_hits"] += 1
 
                 fest = is_festival_title(f.title)
-                keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama and not fest
+                keep = bool(f.country) and f.is_foreign and is_future_date(f.next_date) and not f.is_drama and not fest
                 if not keep:
                     diag_ext.append(f"[SRC {adapter.name}] SKIP {f.slug} keep=False country={f.country} date={f.next_date} drama={f.is_drama} fest={fest}")
                 else:
