@@ -8,7 +8,8 @@
   - `patches/enrichment.py` `build_description`: постер — `<img src="..." width="300">` ПЕРВЫМ параметром (строка «Постер:» удалена); добавлена строка «Год: YYYY» сразу после «Страна …» (пропускается при None).
   - `.github/workflows/daily-update.yml`: cron `0 6 * * *` → `0 22 * * *` (22:00 UTC = 03:00 Перми; прогон завершается ~04:15–04:45, дедлайн 05:00 Перми).
 - Проверено: `python -m unittest discover -s tests` — **87 OK** (exit 0; было 71, +16: TestIsFestivalTitle x6, TestCardIsDrama x5, is_drama-ключ карточек x1, parse_is_drama по тексту ссылки x3, Год x2, обновлён test_full_fields). Ревью @reviewer: APPROVE, критичных замечаний нет; по замечанию №1 добавлен guard — reval не выполняется для слагов `tl_`/`c5_`/`kaNNN` (нет страницы afisha → 404; их бэкфилит adapter-loop).
-- Осталось: commit+push → CI-прогон (перегенерирует docs+cache с ключами) → review docs/calendar.ics → отчёт + ресёрч похожих проектов.
+- Commit 3bd8d09 запушен; CI run 52057078119 — success, Pages deploy 52058416831 — success.
+- Верификация живого прогона (2026-12-27): ICS 13 VEVENT (было 21). Снижение объясняется двумя факторами: (1) фильтр сработал — `[REVAL]` бэкфилит 13 legacy-строк, 2 помечены is_drama=True и исключены (globe-dvenadcataya-noch, nureev-shchelkunchik); (2) TL-источник недоступен с раннера. В ICS нет TheaterHD/Арт-лекторий/Золотая Маска/«Спектакль» (ранее это были TL-карточки — их отсутствие в этом прогоне связано с недоступностью TL, а не фильтром; карточный фильтр `_card_is_drama` проверен юнит-тестами). «Год:» в 12/13 описаний, `<img>` в 3 (poster_url есть не у всех строк кеша), «Постер:» = 0. `ticketland cards=0` — ClientConnectorError к perm.ticketland.ru:443 (3 попытки), адаптер задеградировал штатно (sources_ok=2/3, календарь не пуст); не регрессия кода — наблюдать следующий плановый прогон.
 
 ## 2026-12-26 13:30
 - Исправлены битые ссылки на репозиторий/ICS (пользователь получил 404 по `MaxYtre/movie/development`):

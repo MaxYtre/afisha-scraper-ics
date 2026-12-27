@@ -23,12 +23,14 @@
 
 - 2026-12-27 09:24: новая задача (детали в CHANGELOG.md): (1) cron CI 06:00→22:00 UTC (03:00 Перми, финиш до 05:00); (2) блок спектаклей/фестивалей — `is_festival_title` в base.py, `BLOCKED_SUBGENRES`/`_card_is_drama` в ticketland (фильтрация по карточкам ДО fetch), расширенный `parse_is_drama` по тексту ссылок, reval legacy `is_drama IS NULL` в simple_scraper (targeted UPDATE, imdb/kp не трогаются), keep-логика x3 + reason FESTIVAL_TITLE; (3) `build_description`: `<img>` первым + «Год:» после «Страна», «Постер:» удалена. Тесты **87 OK** (exit 0). Известное ограничение: «Безумный день в Комеди Франсез» [комедия] не ловится. Локальные docs/calendar.ics и data/cache.sqlite НЕ коммитить (в кеше 232 imdb + 470 kp, локальный прогон без ключей затрёт) — перегенерирует CI.
 
+- 2026-12-27: commit 3bd8d09 (фильтр спектаклей/фестивалей + <img>/«Год:» + cron 22:00 UTC) запушен; CI run 52057078119 success, Pages 52058416831 success. Ревью @reviewer — APPROVE (добавлен guard reval для tl_/c5_/kaNNN-слагов). Живой прогон: ICS 13 VEVENT, REVAL исключил globe-dvenadcataya-noch + nureev-shchelkunchik (is_drama=True), «Год:» 12/13, `<img>` 3, «Постер:» 0, спектаклей нет. ticketland cards=0 — сетевой сбой раннера (ClientConnectorError к perm.ticketland.ru), не регрессия; sources_ok=2/3.
+
 ## Следующий точный шаг
-Commit (только код+тесты+CHANGELOG/STATE) → push → мониторинг CI-прогона → review docs/calendar.ics (нет спектаклей, есть <img> и «Год:») → отчёт пользователю + ресёрч похожих проектов.
+Задача выполнена. Наблюдать следующий плановый прогон (22:00 UTC): (1) вернётся ли ticketland (если cards=0 повторяется — проверить доступность perm.ticketland.ru с datacenter IP, возможно антибот); (2) бэкфиллится ли is_drama у TL-строк через adapter-loop; (3) прогресс poster_url (сейчас <img> только у 3/13 — у остальных строк кеша poster_url NULL).
 
 ## Коммиты
-- 50352b5 (action: docs+cache после фикса ссылок) — последний в origin/main на момент 2026-12-26; фикс ссылок = 7f694b7, экшн success.
-- (ожидается) commit фильтрации спектаклей 2026-12-27.
+- 3bd8d09 (feat: block theatre/festival events...) — последний в origin/main; CI success.
+- 50352b5 (action: docs+cache после фикса ссылок) — предыдущий.
 
 ## Ключевые пути
 - movie_scraper/sources/{base,ticketland,cinema5,kinoafisha,__init__}.py
