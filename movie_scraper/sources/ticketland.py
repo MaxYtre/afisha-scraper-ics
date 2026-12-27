@@ -76,6 +76,20 @@ def parse_initial_state(html: str) -> Optional[dict]:
 BLOCKED_SUBGENRES = {"спектакль", "опера", "балет", "концерт", "цирк", "гала", "театр в кино"}
 
 
+def _text(v) -> str:
+    """Coerce a card field to str: ticketland may send dicts/numbers instead of strings."""
+    if isinstance(v, str):
+        return v
+    if isinstance(v, (int, float)):
+        return str(v)
+    if isinstance(v, dict):
+        for key in ("name", "title", "value", "ru", "text"):
+            x = v.get(key)
+            if isinstance(x, str):
+                return x
+    return ""
+
+
 def _card_is_drama(card: Dict) -> bool:
     terms = set()
     for key in ("subgenres", "genres"):
@@ -83,11 +97,13 @@ def _card_is_drama(card: Dict) -> bool:
         if isinstance(vals, str):
             vals = [vals]
         for v in vals:
-            terms.add((v or "").strip().lower())
+            term = _text(v).strip().lower()
+            if term:
+                terms.add(term)
     for t in terms:
         if t in BLOCKED_SUBGENRES or "фестивал" in t:
             return True
-    return is_festival_title(card.get("name"))
+    return is_festival_title(_text(card.get("name")))
 
 
 def parse_movie_cards(state: Optional[dict]) -> List[Dict]:
@@ -107,7 +123,7 @@ def parse_movie_cards(state: Optional[dict]) -> List[Dict]:
             except (TypeError, ValueError):
                 year = None
         image = c.get("image") or {}
-        title = (c.get("name") or "").strip()
+        title = _text(c.get("name")).strip()
         if not title:
             continue
         out.append({
@@ -118,7 +134,7 @@ def parse_movie_cards(state: Optional[dict]) -> List[Dict]:
             "year": year,
             "country": None,
             "poster_url": image.get("path"),
-            "age_limit": (c.get("minAge") or "").strip() or None,
+            "age_limit": _text(c.get("minAge")).strip() or None,
             "is_drama": _card_is_drama(c),
         })
     return out

@@ -240,6 +240,51 @@ class TestTicketlandParseMovieCards(unittest.TestCase):
         self.assertEqual(ticketland.parse_movie_cards({"search": {}}), [])
 
 
+class TestTicketlandDictFields(unittest.TestCase):
+    """CI 2026-12-27: сайт начал слать name/subgenres/minAge не-строками —
+    AttributeError: 'dict' object has no attribute 'strip'. Коэрсия через _text()."""
+
+    def _state(self, card):
+        return {"search": {"cards": [card]}}
+
+    def test_dict_name_coerced(self):
+        cards = ticketland.parse_movie_cards(self._state({
+            "id": 1, "productType": "movie", "url": "/kino/movie/1/",
+            "name": {"ru": "Тест"}, "minAge": 18,
+        }))
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(cards[0]["title"], "Тест")
+        self.assertEqual(cards[0]["age_limit"], "18")
+
+    def test_dict_minAge_coerced(self):
+        cards = ticketland.parse_movie_cards(self._state({
+            "id": 2, "productType": "movie", "url": "/u/",
+            "name": "Ф", "minAge": {"name": "18+"},
+        }))
+        self.assertEqual(cards[0]["age_limit"], "18+")
+
+    def test_dict_subgenres_mark_drama(self):
+        self.assertTrue(ticketland._card_is_drama({"name": "Гамлет", "subgenres": [{"name": "спектакль"}]}))
+        self.assertTrue(ticketland._card_is_drama({"name": "Х", "genres": [{"name": "фестивальный показ"}]}))
+
+    def test_dict_name_festival_prefix(self):
+        self.assertTrue(ticketland._card_is_drama({"name": {"ru": "Большой театр: Щелкунчик"}}))
+
+    def test_unsupported_name_shape_skipped_not_crash(self):
+        self.assertEqual(ticketland.parse_movie_cards(self._state({
+            "id": 3, "productType": "movie", "url": "/u/", "name": ["Ф"],
+        })), [])
+
+    def test_str_fields_unchanged(self):
+        cards = ticketland.parse_movie_cards(self._state({
+            "id": 4, "productType": "movie", "url": "/u/",
+            "name": "Обычный фильм", "minAge": "12+", "subgenres": ["драма"],
+        }))
+        self.assertEqual(cards[0]["title"], "Обычный фильм")
+        self.assertEqual(cards[0]["age_limit"], "12+")
+        self.assertFalse(cards[0]["is_drama"])
+
+
 TL_PAGE = """<html><head>
 <meta property="og:description" content="OG описание фильма">
 </head><body>

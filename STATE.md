@@ -27,14 +27,16 @@
 
 - 2026-12-27 14:12: вечерний план П1–П6а выполнен: (1) корректность дат — cache-hit refresh устаревших `next_date` + year-rollover в `parse_first_day_new_fix` + `is_future_date` в keep-условиях (reason `STALE_DATE`); (2) коалесценция poster/year в cache-hit ветках + KP-poster fallback (`normalize_image_url`, `og:image`, `_extract_kp_poster`); (3) `CacheDB.purge_expired` + `vacuum_if_large(2MB)` с diag `[CACHE]`; (4) юнит-тесты в CI (`daily-update.yml`) + починка `test-on-pr.yml`; (5) README: 22:00 UTC + авто-чистка кеша. Тесты **130 OK** (exit 0; +43: test_dates/test_posters/test_cache). П4: ticketland-адаптер оставлен (graceful degradation, sources_ok=2/3). Коммиты 3027b22, 579d8d6, 690f1cf — push ожидается (П3: искусственный прогон). П6b (параметризация города) — не начата.
 
+- 2026-12-27 14:35: hotfix ticketland (`_text()` коэрсия dict/int полей `name`/`subgenres`/`minAge`; краш `AttributeError: 'dict' object has no attribute 'strip'` на искусственном прогоне, сайт снова отвечает). Тесты **136 OK** (+6 TestTicketlandDictFields). Искусственный прогон (run 52087451033, CI-коммит 3c87ada) — success: ICS 12 VEVENT без прошедших дат, `[DATE] refresh` ×19, `[CACHE] purged=1684 vacuum=0 size=1314816`. Открытый вопрос: постеры 2/12 — KP-fallback не сработал (нет [KP]-строк в diag; проверить KINOPOISK_API_KEY в CI-secrets и вызов enrichment для cache-hit строк).
+
 ## Следующий точный шаг
-Push в main (после подтверждения пользователя) → наблюдение CI run (П3): (1) в ICS нет событий с прошедшими датами; (2) diag содержит `[DATE] refresh` и `[CACHE] purged=N`; (3) покрытие постером выросло (было 3/13); (4) ticketland — повторится ли cards=0. Затем П6b (город) отдельной сессией.
+Push hotfix-коммита (после подтверждения) → расследовать постеры: (1) задан ли `KINOPOISK_API_KEY` в GitHub secrets (`gh secret list`); (2) вызывается ли `enrich_film` для cache-hit строк в `scrape()`; при подтверждении — точечная правка. Затем П6b (город) отдельной сессией.
 
 ## Коммиты
-- 690f1cf (chore hygiene: cache purge/vacuum, CI unit tests, README) — локально, push ожидается.
-- 579d8d6 (feat posters/coalesce) — локально, push ожидается.
-- 3027b22 (fix dates: cache-hit refresh, rollover, STALE_DATE) — локально, push ожидается.
-- 3bd8d09 (feat: block theatre/festival events...) — последний в origin/main; CI success.
+- (local) fix(ticketland): _text() коэрсия dict/int полей + тесты + память — push ожидается.
+- 3c87ada (action: docs+cache после искусственного прогона) — CI-коммит, в origin/main.
+- f715b38 (docs memory), 690f1cf (hygiene), 579d8d6 (posters/coalesce), 3027b22 (fix dates) — запушены (e51d3b7..f715b38); CI run 52087451033 success.
+- 3bd8d09 (feat: block theatre/festival events...) — предыдущий в origin/main.
 
 ## Ключевые пути
 - movie_scraper/sources/{base,ticketland,cinema5,kinoafisha,__init__}.py

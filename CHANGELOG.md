@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-27 14:35
+- Hotfix адаптера ticketland (найден на искусственном прогоне П3, CI run 52087451033 — success):
+  - Симптом: `[SRC] ticketland FAILED AttributeError: 'dict' object has no attribute 'strip'`, `sources_ok=1/3`. Сайт снова отвечает (ранее ClientConnectorError) — вскрылся латентный баг: поля `name`/`subgenres`/`minAge` могут приходить dict/int.
+  - `sources/ticketland.py`: хелпер `_text(v)` (str/int/float → str; dict → name/title/value/ru/text); применён в `_card_is_drama` (terms + `is_festival_title`) и `parse_movie_cards` (title, age_limit). Неожиданная форма (list) → карточка штатно пропускается, без краша.
+  - Тесты: +6 (`TestTicketlandDictFields`) — **136 OK** (exit 0).
+- Итоги искусственного прогона (CI-коммит 3c87ada): ICS 12 VEVENT, все даты 20261227–20270108 (прошедших нет — фикс дат работает); `[DATE] refresh` ×19; `[CACHE] purged=1684 vacuum=0 size=1314816` (П5 работает; <2 МБ — без VACUUM, штатно); 429=0 403=0 cache_hits=62 cache_misses=0; постеры 2/12 (`<img>`) — KP-fallback не сработал (в diag нет строк [KP]: вероятно, KINOPOISK_API_KEY не задан в CI или enrichment не вызывается для cache-hit строк — требует расследования).
+
 ## 2026-12-27 14:12
 - Корректность дат + постеры/коалесценция + гигиена CI/кеша (план П1–П6а, evening-план):
   - `simple_scraper.py`: хелпер `is_future_date(d, today=None)`; cache-hit ветка — если закэшированная `next_date` в прошлом, ре-fetch страницы сеансов и refresh дат (`[DATE] refresh` в diag); adapter-loop перезаписывает дату адаптера закэшированной только если та `>= today`; keep-условия cache-hit-веток требуют `next_date >= today` (reason `STALE_DATE`). Корень проблемы «5/13 событий с прошедшими датами»: cache-hit ставил `next_date` из sessions без валидации (TTL 15 дней).
