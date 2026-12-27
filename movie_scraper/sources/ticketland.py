@@ -19,7 +19,7 @@ from typing import Dict, List, Optional
 import aiohttp
 from bs4 import BeautifulSoup
 
-from movie_scraper.sources.base import BACKOFFS, is_foreign_country, normalize_title
+from movie_scraper.sources.base import BACKOFFS, is_festival_title, is_foreign_country, normalize_title
 
 logger = logging.getLogger("movie_scraper.sources.ticketland")
 
@@ -71,6 +71,25 @@ def parse_initial_state(html: str) -> Optional[dict]:
         return None
 
 
+# Subgenres that mark a theatre/opera/ballet/concert recording rather than a
+# feature film. Matched exactly (case-insensitive) against card genres/subgenres.
+BLOCKED_SUBGENRES = {"спектакль", "опера", "балет", "концерт", "цирк", "гала", "театр в кино"}
+
+
+def _card_is_drama(card: Dict) -> bool:
+    terms = set()
+    for key in ("subgenres", "genres"):
+        vals = card.get(key) or []
+        if isinstance(vals, str):
+            vals = [vals]
+        for v in vals:
+            terms.add((v or "").strip().lower())
+    for t in terms:
+        if t in BLOCKED_SUBGENRES or "фестивал" in t:
+            return True
+    return is_festival_title(card.get("name"))
+
+
 def parse_movie_cards(state: Optional[dict]) -> List[Dict]:
     cards = ((state or {}).get("search") or {}).get("cards") or []
     out: List[Dict] = []
@@ -100,6 +119,7 @@ def parse_movie_cards(state: Optional[dict]) -> List[Dict]:
             "country": None,
             "poster_url": image.get("path"),
             "age_limit": (c.get("minAge") or "").strip() or None,
+            "is_drama": _card_is_drama(c),
         })
     return out
 
@@ -178,6 +198,10 @@ class TicketlandAdapter:
             if skip_titles and normalize_title(card["title"]) in skip_titles:
                 if diag is not None:
                     diag.append(f"[TL] SKIP {card['slug']} DUP {card['title']}")
+                continue
+            if card.get("is_drama"):
+                if diag is not None:
+                    diag.append(f"[TL] SKIP {card['slug']} FESTIVAL {card['title']}")
                 continue
             card["url"] = base + card["url"]
             page = await _get(session, card["url"], diag=diag)

@@ -19,6 +19,7 @@ from movie_scraper.sources.base import (
     SourceAdapter,
     SourceStatus,
     build_registry,
+    is_festival_title,
     is_foreign_country,
     normalize_title,
 )
@@ -72,6 +73,34 @@ class TestIsForeignCountry(unittest.TestCase):
 
     def test_multi_part_fully_foreign(self):
         self.assertTrue(is_foreign_country("США; Франция"))
+
+
+class TestIsFestivalTitle(unittest.TestCase):
+    def test_theatre_prefix_blocked(self):
+        self.assertTrue(is_festival_title("TheatreHD: Гамлет"))
+        self.assertTrue(is_festival_title("Большой театр: Щелкунчик"))
+        self.assertTrue(is_festival_title("Арт-лекторий: Джотто"))
+        self.assertTrue(is_festival_title("театр в кино: МАМТ: Снежная королева"))
+
+    def test_festival_substring_blocked(self):
+        self.assertTrue(is_festival_title("Зальцбургский фестиваль: Кармен"))
+        self.assertTrue(is_festival_title("Кинофестиваль «Окно в Европу»"))
+
+    def test_serial_substring_blocked(self):
+        self.assertTrue(is_festival_title("Сериал «Твин Пикс»"))
+
+    def test_regular_title_kept(self):
+        self.assertFalse(is_festival_title("Призрак оперы"))
+        self.assertFalse(is_festival_title("Один дома"))
+        self.assertFalse(is_festival_title("Мороз"))
+
+    def test_empty_and_none(self):
+        self.assertFalse(is_festival_title(None))
+        self.assertFalse(is_festival_title(""))
+        self.assertFalse(is_festival_title("   "))
+
+    def test_prefix_is_case_insensitive_and_stripped(self):
+        self.assertTrue(is_festival_title("  globe: Двенадцатая ночь  "))
 
 
 class TestSourceStatusLine(unittest.TestCase):
@@ -152,7 +181,36 @@ class TestTicketlandParseInitialState(unittest.TestCase):
         self.assertIsNone(ticketland.parse_initial_state(html))
 
 
+class TestCardIsDrama(unittest.TestCase):
+    def test_blocked_subgenre(self):
+        self.assertTrue(ticketland._card_is_drama({"name": "Гамлет", "subgenres": ["спектакль"]}))
+        self.assertTrue(ticketland._card_is_drama({"name": "Щелкунчик", "genres": ["балет"]}))
+        self.assertTrue(ticketland._card_is_drama({"name": "Тоска", "subgenres": ["опера"]}))
+        self.assertTrue(ticketland._card_is_drama({"name": "Снежная королева", "subgenres": ["театр в кино"]}))
+
+    def test_festival_substring_subgenre(self):
+        self.assertTrue(ticketland._card_is_drama({"name": "Кармен", "subgenres": ["фестивальный показ"]}))
+
+    def test_theatre_name_prefix(self):
+        self.assertTrue(ticketland._card_is_drama({"name": "Большой театр: Щелкунчик"}))
+        self.assertTrue(ticketland._card_is_drama({"name": "Арт-лекторий: Джотто"}))
+
+    def test_regular_film_kept(self):
+        self.assertFalse(ticketland._card_is_drama({"name": "Мороз", "subgenres": ["драма"]}))
+        self.assertFalse(ticketland._card_is_drama({"name": "Один дома", "genres": ["семейный", "комедия"]}))
+        self.assertFalse(ticketland._card_is_drama({"name": "Призрак оперы", "subgenres": ["мелодрама", "фэнтези"]}))
+
+    def test_empty_card(self):
+        self.assertFalse(ticketland._card_is_drama({}))
+
+
 class TestTicketlandParseMovieCards(unittest.TestCase):
+    def test_cards_get_is_drama_key(self):
+        cards = ticketland.parse_movie_cards(TL_STATE)
+        for c in cards:
+            self.assertIn("is_drama", c)
+            self.assertIsInstance(c["is_drama"], bool)
+
     def test_filters_and_fields(self):
         cards = ticketland.parse_movie_cards(TL_STATE)
         # остаются только productType=movie с непустым url и title

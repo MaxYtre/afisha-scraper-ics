@@ -2,7 +2,8 @@ name: Daily Cinema Calendar Update
 
 on:
   schedule:
-    - cron: '0 6 * * *'
+    # 22:00 UTC = 03:00 Perm (UTC+5); run finishes ~04:15-04:45 Perm, before the 05:00 deadline.
+    - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       CLEAR_CACHE:

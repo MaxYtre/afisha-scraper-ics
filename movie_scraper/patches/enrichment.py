@@ -347,15 +347,16 @@ from urllib.parse import urljoin as _u
 
 def build_description(f):
     parts = []
+    if f.poster_url: parts.append(f'<img src="{f.poster_url}" width="300">')
     if f.age_limit: parts.append(f.age_limit)
     if f.country: parts.append("Страна " + f.country)
+    if getattr(f, "year", None): parts.append(f"Год: {f.year}")
     if f.imdb_rating: parts.append(f"IMDb: {f.imdb_rating:.1f}")
     if f.kp_rating: parts.append(f"Кинопоиск: {f.kp_rating:.1f}")
     if getattr(f, "actors", None): parts.append("В ролях: " + ", ".join(f.actors[:3]))
     if f.avg_price: parts.append(f"Средняя цена: {f.avg_price} ₽")
     if f.description: parts.append("\n" + f.description)
     if f.trailer_url: parts.append("\nТрейлер: " + f.trailer_url)
-    if f.poster_url: parts.append("\nПостер: " + f.poster_url)
     if f.slug.startswith(("tl_", "c5_")) or re.fullmatch(r"ka\d+", f.slug):
         more_url = f.url
     else:

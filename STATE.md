@@ -21,11 +21,14 @@
 
 - 2026-12-26 13:30: исправлены битые ссылки (user получил 404 по `raw.githubusercontent.com/MaxYtre/movie/development/...`): RAW_ICS_URL → env+Pages-default (simple_scraper.py:42), docs/index.html:5, pyproject.toml:74-77, settings.py:90 UA, README.md:5. Тесты 71 OK. Pages/raw URL проверены — 200.
 
+- 2026-12-27 09:24: новая задача (детали в CHANGELOG.md): (1) cron CI 06:00→22:00 UTC (03:00 Перми, финиш до 05:00); (2) блок спектаклей/фестивалей — `is_festival_title` в base.py, `BLOCKED_SUBGENRES`/`_card_is_drama` в ticketland (фильтрация по карточкам ДО fetch), расширенный `parse_is_drama` по тексту ссылок, reval legacy `is_drama IS NULL` в simple_scraper (targeted UPDATE, imdb/kp не трогаются), keep-логика x3 + reason FESTIVAL_TITLE; (3) `build_description`: `<img>` первым + «Год:» после «Страна», «Постер:» удалена. Тесты **87 OK** (exit 0). Известное ограничение: «Безумный день в Комеди Франсез» [комедия] не ловится. Локальные docs/calendar.ics и data/cache.sqlite НЕ коммитить (в кеше 232 imdb + 470 kp, локальный прогон без ключей затрёт) — перегенерирует CI.
+
 ## Следующий точный шаг
-Задача завершена. Опционально: мониторинг плановых прогонов (06:00 UTC) на стабильность sources_ok; после push — проверить, что экшн перегенерировал index.html с корректной ссылкой.
+Commit (только код+тесты+CHANGELOG/STATE) → push → мониторинг CI-прогона → review docs/calendar.ics (нет спектаклей, есть <img> и «Год:») → отчёт пользователю + ресёрч похожих проектов.
 
 ## Коммиты
-- 50352b5 (action: docs+cache после фикса ссылок) — последний в origin/main; фикс ссылок = 7f694b7, экшн success, живая страница проверялась (link ok, ICS 200).
+- 50352b5 (action: docs+cache после фикса ссылок) — последний в origin/main на момент 2026-12-26; фикс ссылок = 7f694b7, экшн success.
+- (ожидается) commit фильтрации спектаклей 2026-12-27.
 
 ## Ключевые пути
 - movie_scraper/sources/{base,ticketland,cinema5,kinoafisha,__init__}.py

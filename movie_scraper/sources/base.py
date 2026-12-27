@@ -8,7 +8,7 @@ dicts into Film objects.
 Entry dict contract:
     movie_id, slug, title, url, year, country, poster_url,
     description, age_limit, next_date (date|None), actors (List[str]|None),
-    source_url (str)
+    is_drama (bool), source_url (str)
 """
 
 import re
@@ -33,6 +33,28 @@ def is_foreign_country(country: Optional[str]) -> bool:
         if re.search(r"\b(россия|russia|рф|ссср|ussr)\b", part.strip(), re.IGNORECASE):
             return False
     return True
+
+
+# Titles of theatre/opera/ballet/lecture recordings and festival/series
+# listings that must not appear in the foreign-films calendar.
+FESTIVAL_TITLE_PREFIXES = (
+    "theatrehd:", "globe:", "большой театр", "мариинский",
+    "венская опера", "ла скала", "арт-лекторий:", "театр в кино:",
+)
+FESTIVAL_TITLE_SUBSTRINGS = ("фестиваль", "сериал")
+
+
+def is_festival_title(title: Optional[str]) -> bool:
+    if not title:
+        return False
+    t = title.strip().lower()
+    for p in FESTIVAL_TITLE_PREFIXES:
+        if t.startswith(p):
+            return True
+    for s in FESTIVAL_TITLE_SUBSTRINGS:
+        if s in t:
+            return True
+    return False
 
 
 @runtime_checkable

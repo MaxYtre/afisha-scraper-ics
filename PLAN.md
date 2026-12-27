@@ -55,3 +55,17 @@ Research: afisha.yandex.ru — 403 антибот, исключён. Списо�
 4. Ticketland: достаточно `next_date` (без гранулярности по сеансам).
 5. README: детали удалить совсем, только лайт-версия (~1-2 КБ).
 6. CI новых источников: по образцу ka-diag.yml (diagnostic workflow), основной прогон в daily.
+## План 2026-12-27: фильтр спектаклей + описание + время CI
+
+- [x] base.py: is_festival_title (префиксы театров + подстроки фестивал/сериал)
+- [x] ticketland.py: BLOCKED_SUBGENRES + _card_is_drama (subgenres/genres карточки + fallback по названию), is_drama в карточках, skip до fetch детальной страницы
+- [x] simple_scraper.py: parse_is_drama по тексту ссылок /movie/ (не href), reval legacy is_drama IS NULL (targeted UPDATE, imdb/kp целы), keep-логика x3 + FESTIVAL_TITLE, adapter-loop сохраняет card-computed is_drama при NULL
+- [x] enrichment.py build_description: <img> первым, «Год:» после «Страна», «Постер:» удалена
+- [x] daily-update.yml: cron 0 22 * * * (03:00 Перми, финиш до 05:00)
+- [x] Тесты: 87 OK (exit 0), +16 новых
+- [ ] Commit (только код+тесты+память; docs/cache НЕ коммитить) + push
+- [ ] Мониторинг CI + review docs/calendar.ics
+- [ ] Отчёт: точки улучшения + ресёрч похожих проектов
+
+Известное ограничение: «Безумный день в Комеди Франсез» [комедия] не ловится фильтром.
+

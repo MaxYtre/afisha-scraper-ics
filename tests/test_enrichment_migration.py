@@ -115,6 +115,7 @@ class TestBuildDescription(unittest.TestCase):
         f = _make_film("999")
         f.age_limit = "16+"
         f.country = "США"
+        f.year = 2025
         f.imdb_rating = 7.5
         f.kp_rating = 8.1
         f.avg_price = 400
@@ -122,10 +123,19 @@ class TestBuildDescription(unittest.TestCase):
         f.trailer_url = "https://youtu.be/x"
         f.poster_url = "https://cdn/p.jpg"
         desc = build_description(f)
-        for fragment in ("16+", "Страна США", "IMDb: 7.5", "Кинопоиск: 8.1",
+        for fragment in ("16+", "Страна США", "Год: 2025", "IMDb: 7.5", "Кинопоиск: 8.1",
                          "Средняя цена: 400 ₽", "Синопсис.",
-                         "Трейлер: https://youtu.be/x", "Постер: https://cdn/p.jpg"):
+                         "Трейлер: https://youtu.be/x", '<img src="https://cdn/p.jpg"'):
             self.assertIn(fragment, desc)
+        self.assertNotIn("Постер:", desc)
+
+    def test_year_line_omitted_when_none(self):
+        f = _make_film("999")
+        f.year = None
+        f.country = "США"
+        desc = build_description(f)
+        self.assertIn("Страна США", desc)
+        self.assertNotIn("Год:", desc)
 
     def test_minimal_film(self):
         desc = build_description(_make_film("999"))
@@ -144,6 +154,20 @@ class TestParseIsDrama(unittest.TestCase):
     def test_regular_film(self):
         soup = BeautifulSoup('<a href="/prm/movie/drama/1/">Драма</a><p>Фильм</p>', "lxml")
         self.assertFalse(parse_is_drama(soup))
+
+    def test_theatre_genre_link_text_blocked(self):
+        soup = BeautifulSoup('<a href="/movie/balley/">Балет</a>', "lxml")
+        self.assertTrue(parse_is_drama(soup))
+
+    def test_city_link_with_opera_href_but_city_text_kept(self):
+        # Городская ссылка переиспользует product-slug в href (может содержать
+        # "opera"), но текст — название города; матчим только текст.
+        soup = BeautifulSoup('<a href="/movie/opera-permi-theatre/">Пермь</a>', "lxml")
+        self.assertFalse(parse_is_drama(soup))
+
+    def test_festival_genre_link_text_blocked(self):
+        soup = BeautifulSoup('<a href="/movie/festival/">Фестиваль</a>', "lxml")
+        self.assertTrue(parse_is_drama(soup))
 
 
 class TestFilmUrl(unittest.TestCase):

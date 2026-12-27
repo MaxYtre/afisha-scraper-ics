@@ -22,7 +22,7 @@ from movie_scraper.patches.enrichment import enrich_film, build_description, get
 from movie_scraper.patches.parse_first_day_new_fix import parse_first_day_new
 from movie_scraper.patches.migration import ensure_enrichment_columns
 from movie_scraper.sources import build_registry
-from movie_scraper.sources.base import SourceStatus, normalize_title
+from movie_scraper.sources.base import SourceStatus, is_festival_title, normalize_title
 
 LOG_LEVEL = os.getenv("MOVIE_SCRAPER_LOG_LEVEL", "DEBUG").upper()
 USER_AGENT_BASE = os.getenv("MOVIE_SCRAPER_USER_AGENT", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0 Safari/537.36")
@@ -222,9 +222,19 @@ def parse_desc_new(soup: BeautifulSoup) -> Tuple[Optional[str], str]:
         return (desc[:300] + '...') if len(desc) > 300 else desc, "object-desc"
     return None, "miss"
 
+_THEATRE_LINK_KEYWORDS = ("опера", "балет", "концерт", "спектакл", "фестивал", "цирк", "лектор")
+
+
 def parse_is_drama(soup: BeautifulSoup) -> bool:
     if soup.select_one('a[href*="/movie/tv_drama"]'):
         return True
+    # Match genre-link TEXT (not href): city links reuse the product slug in
+    # href (may contain e.g. "opera") but carry the city name as text, so href
+    # matching would false-positive. Genre links carry the Russian genre name.
+    for a in soup.select('a[href*="/movie/"]'):
+        txt = (a.get_text(" ", strip=True) or "").lower()
+        if any(k in txt for k in _THEATRE_LINK_KEYWORDS):
+            return True
     return bool(re.search(r"фильм-спектакл", soup.get_text(" ", strip=True), re.IGNORECASE))
 
 async def scrape() -> Tuple[List['Film'], dict]:
@@ -267,6 +277,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
             stats["region"].append((f.slug, date_url))
 
             cached_ok = False
+            needs_reval = False
             if CACHE_TTL_DAYS > 0 and db.is_fresh(f.slug, CACHE_TTL_DAYS):
                 row = db.get_film_row(f.slug)
                 next_dt = db.get_session(f.slug)
@@ -280,13 +291,40 @@ async def scrape() -> Tuple[List['Film'], dict]:
                     f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
                     f.is_drama = bool(is_drama_val)
                     f.actors = json.loads(actors_val) if actors_val else None
+                    # reval only for afisha-style slugs: tl_/c5_/kaNNN have no
+                    # afisha detail page (404) and are backfilled by the adapter loop.
+                    needs_reval = (
+                        is_drama_val is None
+                        and not f.slug.startswith(("tl_", "c5_"))
+                        and not re.fullmatch(r"ka\d+", f.slug)
+                    )
                     stats["cache_hits"] += 1
                     stats["selectors"].append((f.slug, "cache", "cache", "cache", "cache" if next_dt else "cache-miss-date"))
                     cached_ok = True
 
             if cached_ok:
-                keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama
+                fest = is_festival_title(f.title)
+                base_keep = bool(f.country) and f.is_foreign and bool(f.next_date)
+                if needs_reval and base_keep:
+                    # Legacy row cached before is_drama existed: recompute from
+                    # the detail page and backfill via targeted UPDATE (keeps
+                    # imdb/kp ratings intact — no upsert_film here).
+                    try:
+                        re_html = await robust_get(session, urljoin(BASE, f"/movie/{f.slug}/"), stats["backoffs"])
+                        if re_html:
+                            f.is_drama = parse_is_drama(BeautifulSoup(re_html, 'lxml'))
+                            db.conn.execute("UPDATE films SET is_drama=? WHERE slug=?", (1 if f.is_drama else 0, f.slug))
+                            db.conn.commit()
+                            stats.setdefault('diag_ext', []).append(f"[REVAL] {f.slug} is_drama={f.is_drama}")
+                            await asyncio.sleep(RATE_MIN + random.uniform(0.3, 0.9))
+                        else:
+                            f.is_drama = False
+                    except Exception as e:
+                        stats.setdefault('diag_ext', []).append(f"[REVAL] error slug={f.slug} {type(e).__name__}: {e}")
+                        f.is_drama = False
+                keep = base_keep and not f.is_drama and not fest
                 if f.is_drama: stats["reasons"].append((f.slug, "IS_DRAMA"))
+                elif fest: stats["reasons"].append((f.slug, "FESTIVAL_TITLE"))
                 elif not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
                 elif not f.is_foreign: stats["reasons"].append((f.slug, "NOT_FOREIGN"))
                 elif not f.next_date: stats["reasons"].append((f.slug, "NO_DATE"))
@@ -323,8 +361,10 @@ async def scrape() -> Tuple[List['Film'], dict]:
 
             stats["selectors"].append((f.slug, c_via, a_via, d_via, n_via))
 
-            keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama
+            fest = is_festival_title(f.title)
+            keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama and not fest
             if f.is_drama: stats["reasons"].append((f.slug, "IS_DRAMA"))
+            elif fest: stats["reasons"].append((f.slug, "FESTIVAL_TITLE"))
             elif not f.country: stats["reasons"].append((f.slug, "NO_COUNTRY"))
             elif not f.is_foreign: stats["reasons"].append((f.slug, "NOT_FOREIGN"))
             elif not f.next_date: stats["reasons"].append((f.slug, "NO_DATE"))
@@ -389,13 +429,20 @@ async def scrape() -> Tuple[List['Film'], dict]:
                         f.age_limit = age
                         f.next_date = next_dt
                         f.imdb_rating, f.kp_rating, f.trailer_url, f.poster_url, f.year = imdb_r, kp_r, trl, pst, year_val
-                        f.is_drama = bool(is_drama_val)
+                        if is_drama_val is None:
+                            # Legacy cache row: keep the adapter-computed is_drama
+                            # (e.g. Ticketland card subgenres) and backfill it.
+                            db.conn.execute("UPDATE films SET is_drama=? WHERE slug=?", (1 if f.is_drama else 0, f.slug))
+                            db.conn.commit()
+                        else:
+                            f.is_drama = bool(is_drama_val)
                         f.actors = json.loads(actors_val) if actors_val else None
                         stats["cache_hits"] += 1
 
-                keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama
+                fest = is_festival_title(f.title)
+                keep = bool(f.country) and f.is_foreign and bool(f.next_date) and not f.is_drama and not fest
                 if not keep:
-                    diag_ext.append(f"[SRC {adapter.name}] SKIP {f.slug} keep=False country={f.country} date={f.next_date} drama={f.is_drama}")
+                    diag_ext.append(f"[SRC {adapter.name}] SKIP {f.slug} keep=False country={f.country} date={f.next_date} drama={f.is_drama} fest={fest}")
                 else:
                     if not f.actors and KINOPOISK_API_KEY:
                         try:
