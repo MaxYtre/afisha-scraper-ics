@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-27 14:12
+- Корректность дат + постеры/коалесценция + гигиена CI/кеша (план П1–П6а, evening-план):
+  - `simple_scraper.py`: хелпер `is_future_date(d, today=None)`; cache-hit ветка — если закэшированная `next_date` в прошлом, ре-fetch страницы сеансов и refresh дат (`[DATE] refresh` в diag); adapter-loop перезаписывает дату адаптера закэшированной только если та `>= today`; keep-условия cache-hit-веток требуют `next_date >= today` (reason `STALE_DATE`). Корень проблемы «5/13 событий с прошедшими датами»: cache-hit ставил `next_date` из sessions без валидации (TTL 15 дней).
+  - `parse_first_day_new_fix.py`: year-rollover — январские даты в конце декабря резолвятся в следующий год; опциональный параметр `today` для тестов.
+  - Коалесценция в обеих cache-hit-ветках: `f.poster_url = pst or f.poster_url`, `f.year = year_val or f.year` (NULL из кеша больше не затирает свежие значения).
+  - `enrichment.py` (П6а): `normalize_image_url` (protocol-relative `//host/…` → `https://`, http→https), `parse_poster` с fallback `meta[property="og:image"]`, `_extract_kp_poster` (str/dict/list); KP-постер заполняет только пустое поле.
+  - `CacheDB.purge_expired(ttl_days)` + `vacuum_if_large(2 МБ)` (П5): вызов в конце `scrape()`, diag `[CACHE] purged=N vacuum=0/1 size=N`.
+  - CI (П2): `daily-update.yml` — шаг `python -m unittest discover -s tests` перед скрейпером; `test-on-pr.yml` починен (запускал несуществующий `python main.py` с legacy-зависимостями httpx/pydantic → теперь unittest с проектными зависимостями); README (П1): 22:00 UTC (03:00 Перми) + авто-чистка кеша.
+- Проверено: `python -m unittest discover -s tests` — **130 OK** (exit 0; было 87, +43: test_dates 14, test_posters 23, test_cache 6).
+- ticketland (П4): решение — оставить адаптер; деградирует штатно (`status=fail`, `sources_ok=2/3`, календарь не пустеет). Код не тронут.
+- Коммиты: 3027b22 (fix dates), 579d8d6 (feat posters/coalesce), 690f1cf (chore hygiene). Push — следующий шаг (триггерит искусственный прогон П3). П6b (параметризация города) — не начата.
+
 ## 2026-12-27 09:24
 - Фильтрация спектаклей/фестивалей + доработки описания и расписания CI:
   - `sources/base.py`: `FESTIVAL_TITLE_PREFIXES`/`FESTIVAL_TITLE_SUBSTRINGS` + `is_festival_title()` (префиксы TheatreHD/Globe/Большой театр/Мариинский/Венская опера/Ла Скала/Арт-лекторий/Театр в кино; подстроки «фестиваль», «сериал»); docstring entry-dict + `is_drama`.

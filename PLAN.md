@@ -69,3 +69,20 @@ Research: afisha.yandex.ru — 403 антибот, исключён. Списо�
 
 Известное ограничение: «Безумный день в Комеди Франсез» [комедия] не ловится фильтром.
 
+## План 2026-12-27 (вечер): 6 пунктов улучшения + искусственный прогон
+
+Контекст: CI зелёный (run 52057078119, 13 VEVENT), ticketland блокируется с datacenter IP (сайт жив, 68 событий), постеры 3/13, cache.sqlite 1.3 МБ растёт, README устарел (обещает 06:00 UTC, фактически cron 22:00 UTC), юнит-тесты (87) в CI не запускаются.
+
+- [x] **П1. README**: «06:00 UTC» → «22:00 UTC»; добавить строку про `MOVIE_SCRAPER_CITY` и авто-чистку кеша (TTL). (690f1cf)
+- [x] **П2. Тесты в CI**: в `daily-update.yml` добавить шаг `python -m unittest discover -s tests` до скрейпера; починить `test-on-pr.yml` (сейчас запускает несуществующий `python main.py` и ставит legacy-зависимости httpx/pydantic) → гонять юнит-тесты. (690f1cf)
+- [ ] **П3. Искусственный прогон**: push в `main` (триггер `paths: movie_scraper/**, .github/workflows/**`) → наблюдение run + `docs/calendar.ics`/`diag.txt`. (после подтверждения push)
+- [x] **П4. Решение по ticketland**: оставить адаптер (падает gracefully: `status=fail`, календарь не пустеет, `sources_ok=2/3`). Зафиксировано в STATE/CHANGELOG; код не тронут.
+- [x] **П5. Чистка кеша**: `CacheDB.purge_expired(ttl_days)` (DELETE устаревших films + sessions) + `VACUUM`; вызов в пайплайне; diag-строка `[CACHE] purged=…`. Цель — остановить рост cache.sqlite. (690f1cf)
+- [x] **П6. Постеры + селектор города**:
+  - **П6a постеры**: `parse_poster` + fallback `meta[property="og:image"]` + нормализация protocol-relative `//host/…` → `https://host/…`; вернуть постер из KP-поиска (`poster` уже в `selectFields`, но не используется) как fallback; коалесценция в cache-hit ветках (`f.poster_url = pst or f.poster_url`, `f.year = year_val or f.year`) — иначе NULL из кеша затирает свежие значения адаптера/обогащения. (579d8d6)
+  - **П6b город**: карта `CITY_SLUG` (perm→prm), параметризовать afisha `LIST_URL`/`date_url`/`film_url`/`build_description` городом (сейчас `/prm/` захардкожен, `MOVIE_SCRAPER_CITY` влияет только на адаптеры); миграция `sessions.city` (Design B: `films` шарятся по slug, `sessions` ключуется `(slug, city)`). Perm остаётся дефолтом — прод не меняется; workflow не трогаем (без city-loop во избежание quota/timeout). (не начата — отдельная сессия)
+
+**Порядок:** П6a → П5 → П2 → П1 → П6b → П4 (док) → тесты → пуш. Коммит 1 = П1+П2+П6a+П5+тесты; коммит 2 = П6b (+тесты). Пуш после каждого → искусственный прогон.
+
+**Риски:** П6b — миграция rebuild sessions (идемпотентна, тестируется локально); city-URL (moskva/spb) не проверены на afisha.ru, поэтому мапа только с perm и прод-дефолт не меняется. Локально `python` доступен (87 тестов OK) — верификация до пуша.
+

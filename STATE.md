@@ -25,12 +25,16 @@
 
 - 2026-12-27: commit 3bd8d09 (фильтр спектаклей/фестивалей + <img>/«Год:» + cron 22:00 UTC) запушен; CI run 52057078119 success, Pages 52058416831 success. Ревью @reviewer — APPROVE (добавлен guard reval для tl_/c5_/kaNNN-слагов). Живой прогон: ICS 13 VEVENT, REVAL исключил globe-dvenadcataya-noch + nureev-shchelkunchik (is_drama=True), «Год:» 12/13, `<img>` 3, «Постер:» 0, спектаклей нет. ticketland cards=0 — сетевой сбой раннера (ClientConnectorError к perm.ticketland.ru), не регрессия; sources_ok=2/3.
 
+- 2026-12-27 14:12: вечерний план П1–П6а выполнен: (1) корректность дат — cache-hit refresh устаревших `next_date` + year-rollover в `parse_first_day_new_fix` + `is_future_date` в keep-условиях (reason `STALE_DATE`); (2) коалесценция poster/year в cache-hit ветках + KP-poster fallback (`normalize_image_url`, `og:image`, `_extract_kp_poster`); (3) `CacheDB.purge_expired` + `vacuum_if_large(2MB)` с diag `[CACHE]`; (4) юнит-тесты в CI (`daily-update.yml`) + починка `test-on-pr.yml`; (5) README: 22:00 UTC + авто-чистка кеша. Тесты **130 OK** (exit 0; +43: test_dates/test_posters/test_cache). П4: ticketland-адаптер оставлен (graceful degradation, sources_ok=2/3). Коммиты 3027b22, 579d8d6, 690f1cf — push ожидается (П3: искусственный прогон). П6b (параметризация города) — не начата.
+
 ## Следующий точный шаг
-Задача выполнена. Наблюдать следующий плановый прогон (22:00 UTC): (1) вернётся ли ticketland (если cards=0 повторяется — проверить доступность perm.ticketland.ru с datacenter IP, возможно антибот); (2) бэкфиллится ли is_drama у TL-строк через adapter-loop; (3) прогресс poster_url (сейчас <img> только у 3/13 — у остальных строк кеша poster_url NULL).
+Push в main (после подтверждения пользователя) → наблюдение CI run (П3): (1) в ICS нет событий с прошедшими датами; (2) diag содержит `[DATE] refresh` и `[CACHE] purged=N`; (3) покрытие постером выросло (было 3/13); (4) ticketland — повторится ли cards=0. Затем П6b (город) отдельной сессией.
 
 ## Коммиты
+- 690f1cf (chore hygiene: cache purge/vacuum, CI unit tests, README) — локально, push ожидается.
+- 579d8d6 (feat posters/coalesce) — локально, push ожидается.
+- 3027b22 (fix dates: cache-hit refresh, rollover, STALE_DATE) — локально, push ожидается.
 - 3bd8d09 (feat: block theatre/festival events...) — последний в origin/main; CI success.
-- 50352b5 (action: docs+cache после фикса ссылок) — предыдущий.
 
 ## Ключевые пути
 - movie_scraper/sources/{base,ticketland,cinema5,kinoafisha,__init__}.py
