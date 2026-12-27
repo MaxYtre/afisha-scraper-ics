@@ -1,41 +1,74 @@
-SUMMARY candidates_processed=21 sources_ok=2/3
+SUMMARY candidates_processed=13 sources_ok=2/3
 === DIAG COPY START ===
-limit=200 foreign_films=21 429=0 403=0 cache_hits=69 cache_misses=0 sleep_total=56.3
+limit=200 foreign_films=13 429=0 403=0 cache_hits=59 cache_misses=3 sleep_total=73.4
+[REVAL] golodnye-igry-rassvet-zhatvy-1001731 is_drama=False
+[POSTER] url=-
+[TRAILER] afisha=0 url=-
+[KP.dev] title='Хоттабыч' year=2026 status=200 original='Хоттабыч' kp=- t=0.83s
+[OMDb] attempt=1/1 title='Хоттабыч' year=2026 status=200 imdb=- t=0.10s
+[OMDb] NO RATING FOUND for any variant of 'Хоттабыч'
+[API] YT q='Хоттабыч trailer 2026' status=200 videoId=R3Q6ljUgY9s t=0.35s
+[PRICE] found=88 avg=551
+[REVAL] astral-ritual-santet-1005011 is_drama=False
+[POSTER] url=-
+[TRAILER] afisha=0 url=-
+[KP.dev] title='Как пережить брак' year=2026 status=200 original='Как пережить брак' kp=7.392 t=0.90s
+[OMDb] attempt=1/1 title='Как пережить брак' year=2026 status=200 imdb=- t=0.06s
+[OMDb] NO RATING FOUND for any variant of 'Как пережить брак'
+[API] YT q='Как пережить брак trailer 2026' status=200 videoId=kg0wYfIO7HY t=0.34s
+[PRICE] found=20 avg=312
+[REVAL] unesennye-prizrakami-170648 is_drama=False
+[REVAL] debyut-1004401 is_drama=False
+[REVAL] vedmin-les-1003904 is_drama=False
+[REVAL] dom-kletka-spusk-k-dyavolu-1004132 is_drama=False
+[REVAL] rokki-eto-ya-1001981 is_drama=False
+[REVAL] zaklyate-povelitel-dush-1004598 is_drama=False
+[POSTER] url=-
+[TRAILER] afisha=0 url=-
+[KP.dev] title='Бочка' year=2026 status=200 original='Бочка' kp=5.839 t=0.95s
+[OMDb] attempt=1/1 title='Бочка' year=2026 status=200 imdb=- t=0.06s
+[OMDb] NO RATING FOUND for any variant of 'Бочка'
+[API] YT q='Бочка trailer 2026' status=200 videoId=EZFDcXeLTzQ t=0.33s
+[PRICE] found=16 avg=280
+[REVAL] drimkvil-korporaciya-grez-1004787 is_drama=False
+[REVAL] kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476 is_drama=False
+[REVAL] nureev-shchelkunchik-218002 is_drama=True
+[REVAL] globe-dvenadcataya-noch-219085 is_drama=True
+[REVAL] mertvec-167324 is_drama=False
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
 [KA] SKIP ka8385204 NOT_FOREIGN country=Россия
-[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
 [KA] SKIP ka8386399 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385342 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385730 NOT_FOREIGN country=Россия / Молдавия
-[KA] SKIP ka8385510 NOT_FOREIGN country=Россия
 [KA] SKIP ka8377209 DUP Голодные игры: Рассвет Жатвы
 [KA] SKIP ka1250373 DUP Унесенные призраками
 [KA] SKIP ka8378465 DUP Ведьмин лес
 [KA] SKIP ka8380024 DUP Дебют
-SOURCE name=kinoafisha cards=2 kept=2 status=ok
-[TL] cards=20 from https://perm.ticketland.ru/kino/
-[TL] SKIP tl_7828278 DUP Нуреев: Щелкунчик
-[TL] SKIP tl_9985807 NOT_FOREIGN country=Россия
-[TL] SKIP tl_10823874 DUP Мороз
-[TL] SKIP tl_10901580 DUP Призрак оперы
-[TL] SKIP tl_7829016 DUP Большой театр: Щелкунчик
-[TL] SKIP tl_11169369 NOT_FOREIGN country=Россия
-[TL] SKIP tl_8529139 NOT_FOREIGN country=Россия
-[TL] SKIP tl_7829790 DUP Арт-лекторий: Джотто. Предчувствие Ренессанса
-[TL] SKIP tl_7828919 DUP TheatreHD: Евгений Онегин
-[TL] SKIP tl_10527255 DUP TheatreHD: Нетребко: Богема
-[TL] SKIP tl_9123714 DUP Безумный день в Комеди Франсез
-[TL] SKIP tl_9752069 NOT_FOREIGN country=Россия
-[TL] SKIP tl_10586906 DUP Мариинский театр: Щелкунчик
-[TL] SKIP tl_8479541 DUP TheatreHD: Григорий Соколов. Концерт в Экс-ан-Провансе
-SOURCE name=ticketland cards=6 kept=6 status=ok
-[C5] cards=8 from https://cinema5.ru/perm
-[C5] SKIP c5_14303 NOT_FOREIGN country=Россия
-[C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
-[C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
-[C5] SKIP c5_14456 DUP Зима в Простоквашино
-[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
-[C5] SKIP c5_14815 DUP Дебют
+[KA] SKIP ka8376694 DUP Рокки — это я
+[SRC kinoafisha] SKIP ka8390018 keep=False country=Великобритания / США date=2026-12-26 drama=False fest=True
+SOURCE name=kinoafisha cards=2 kept=1 status=ok
+[TL] GET https://perm.ticketland.ru/kino/ attempt=1 ClientConnectorError: Cannot connect to host perm.ticketland.ru:443 ssl:default [Connect call failed ('109.238.88.23', 443)]
+[TL] GET https://perm.ticketland.ru/kino/ attempt=2 ClientConnectorError: Cannot connect to host perm.ticketland.ru:443 ssl:default [Connect call failed ('109.238.88.23', 443)]
+[TL] GET https://perm.ticketland.ru/kino/ attempt=3 ClientConnectorError: Cannot connect to host perm.ticketland.ru:443 ssl:default [Connect call failed ('109.238.88.23', 443)]
+[TL] list fetch failed
+SOURCE name=ticketland cards=0 kept=0 status=empty
+[C5] cards=17 from https://cinema5.ru/perm
 [C5] SKIP c5_14457 DUP БАСТА. Начало игры
+[C5] SKIP c5_14456 DUP Зима в Простоквашино
+[C5] SKIP c5_14303 NOT_FOREIGN country=Россия
+[C5] SKIP c5_14418 DUP Три богатыря и Гуси-лебеди
+[C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
+[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
+[C5] SKIP c5_14304 DUP Три кота. Дальние страны
+[C5] SKIP c5_15037 NOT_FOREIGN country=Россия
+[C5] SKIP c5_11877 DUP Битва моторов
+[C5] SKIP c5_14163 DUP Рождение империи
+[C5] SKIP c5_11869 DUP Большой театр: Щелкунчик
+[C5] SKIP c5_14815 DUP Дебют
+[C5] SKIP c5_14652 DUP Ведьмин лес
+[C5] SKIP c5_1000000000544 NOT_FOREIGN country=None
+[C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
 [C5] SKIP c5_15019 DUP Астрал. Ритуал Сантет
-SOURCE name=cinema5 cards=0 kept=0 status=empty
+[KP] actors title='Унесенные призраками. 25 лет. Дубляж «Студийная банда»' id=370 found=3 status=200 t=0.28s
+SOURCE name=cinema5 cards=1 kept=1 status=ok
