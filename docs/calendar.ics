@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T044409Z
+DTSTAMP:20261227T092653Z
 UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nГод: 2026\nIMDb: 7.6\nКиноп
@@ -30,10 +30,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/golodnye-igry-rassve
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Астрал. Ритуал Сантет
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261227T044409Z
-UID:astral-ritual-santet-1005011-2026-12-18@perm-cinema
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261227T092653Z
+UID:astral-ritual-santet-1005011-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Индонезия\nГод: 2025\n\nО фи
  льме Ученик закрытой школы Сатрио стано
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Унесенные призраками
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T044409Z
+DTSTAMP:20261227T092653Z
 UID:unesennye-prizrakami-170648-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img11.rl0.ru/afisha/e1050x600p28x0f2523x1442
@@ -75,10 +75,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/unesennye-prizrakami
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Дебют
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261224
-DTSTAMP:20261227T044409Z
-UID:debyut-1004401-2026-12-24@perm-cinema
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261227T092653Z
+UID:debyut-1004401-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nГод: 2026\nКинопоиск: 7.
  6\n\nО фильме Мона всю жизнь жила ради друг
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Ведьмин лес
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T044409Z
+DTSTAMP:20261227T092653Z
 UID:vedmin-les-1003904-2026-12-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nГод: 2026\nIMDb: 8.7\nКиноп
@@ -118,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261227T044409Z
+DTSTAMP:20261227T092653Z
 UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана Великобритания\nГод: 2026\n
@@ -137,10 +137,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Рокки — это я
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261227T044409Z
-UID:rokki-eto-ya-1001981-2026-12-18@perm-cinema
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261227T092653Z
+UID:rokki-eto-ya-1001981-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nГод: 2026\nКинопоиск: 8.
  1\n\nВдохновляющий байопик о Сильвестре С
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Заклятье. Повелитель душ
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261227T044409Z
+DTSTAMP:20261227T092653Z
 UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nГод: 2026\nКинопоиск: 5.
@@ -176,33 +176,12 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
  ush-1004598/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 ДримКвил. Корпорация грез
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T044409Z
-UID:drimkvil-korporaciya-grez-1004787-2026-12-28@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:18+\nСтрана США\nГод: 2026\nКинопоиск: 5.
- 3\n\nО фильме В недалеком будущем уставшая
-  от работы и семейных проблем Кэрол отпр
- авляется в виртуальный оздоровительный 
- ретрит\, надеясь наладить свою жизнь. Вер
- нувшись домой\, она обнаруживает\, что ее 
- место заняла безупречная копия\, от кото
- рой в восторге вся ее семья. Сможет ли Кэ
- рол вернуть свою жизнь\, ...\n\nТрейлер: https:/
- /www.youtube.com/watch?v=X6JCuA-oeEQ\n\nПодробнее: https://www.af
- isha.ru/prm/schedule_cinema_product/drimkvil-korporaciya-grez-1004787/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korporaciya
- -grez-1004787/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
  ой королеве
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261223
-DTSTAMP:20261227T044409Z
-UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-23@perm-c
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261227T092653Z
+UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-28@perm-c
  inema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:6+\nСтрана Норвегия\nГод: 2025\n\nО филь
@@ -220,10 +199,31 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/kay-i-gerda-puteshes
  tvie-k-snezhnoy-koroleve-1002476/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 ДримКвил. Корпорация грез
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261227T092653Z
+UID:drimkvil-korporaciya-grez-1004787-2026-12-28@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:18+\nСтрана США\nГод: 2026\nКинопоиск: 5.
+ 3\n\nО фильме В недалеком будущем уставшая
+  от работы и семейных проблем Кэрол отпр
+ авляется в виртуальный оздоровительный 
+ ретрит\, надеясь наладить свою жизнь. Вер
+ нувшись домой\, она обнаруживает\, что ее 
+ место заняла безупречная копия\, от кото
+ рой в восторге вся ее семья. Сможет ли Кэ
+ рол вернуть свою жизнь\, ...\n\nТрейлер: https:/
+ /www.youtube.com/watch?v=X6JCuA-oeEQ\n\nПодробнее: https://www.af
+ isha.ru/prm/schedule_cinema_product/drimkvil-korporaciya-grez-1004787/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/drimkvil-korporaciya
+ -grez-1004787/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Мертвец
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261227T044409Z
+DTSTAMP:20261227T092653Z
 UID:mertvec-167324-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:18+\nСтрана США\nГод: 1995\nКинопоиск: 7.
@@ -242,10 +242,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Гарри Поттер и Дары смерти. Часть 
  вторая
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261227T044409Z
-UID:ka7667825-2026-12-26@perm-cinema
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261227
+DTSTAMP:20261227T092653Z
+UID:ka7667825-2026-12-27@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://static.kinoafisha.info/k/movie_posters/220/u
  pload/movie_posters/5/2/8/7667825/c91bafb58635c0fd0f47db63716b50fb.jpg" wi
@@ -256,29 +256,5 @@ DESCRIPTION:<img src="https://static.kinoafisha.info/k/movie_posters/220/u
  -Мортом\n\nПодробнее: https://www.kinoafisha.info/movies/76
  67825/
 URL:https://www.kinoafisha.info/movies/7667825/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Унесенные призраками. 25 лет. Дубл
- яж «Студийная банда»
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261227
-DTSTAMP:20261227T044409Z
-UID:c5_15100-2026-12-27@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://media.cinemabox.team/mds/movies/15100/poster
- -unesennye-prizrakami-25-let-dubliaz-studiinaia-banda.jpg" width="300">\n1
- 2+\nСтрана Япония\nВ ролях: Руми Хиираги\, М
- ию Ирино\, Мари Нацуки\n\nТихиро с мамой и 
- папой переезжает в новый дом. Заблудивши
- сь по дороге\, они оказываются в странном
-  пустынном городе\, где их ждет великолеп
- ный пир. Родители с жадностью набрасываю
- тся на еду и к ужасу девочки превращаютс
- я в свиней\, став пленниками злой колдунь
- и Юбабы. Теперь\, оказавшись одна среди в
- олш...\n\nПодробнее: https://cinema5.ru/perm/movie/15100-unese
- nnye-prizrakami-25-let-dubliaz-studiinaia-banda
-URL:https://cinema5.ru/perm/movie/15100-unesennye-prizrakami-25-let-dublia
- z-studiinaia-banda
 END:VEVENT
 END:VCALENDAR
