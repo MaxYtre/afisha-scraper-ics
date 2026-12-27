@@ -31,11 +31,13 @@
 
 - 2026-12-27 15:00: poster backfill — причина постеров 2/12 найдена: cache-hit строки не устаревают (upsert обновляет updated_at каждый прогон) → enrich_film никогда не переисполняется. Фикс: `backfill_posters()` (cap 20/прогон, только cache-hit slug, KP-повтор, diag `[KP] poster backfilled`). Tесты **142 OK** (+6). KP-ключ в CI-secrets есть и проброшен в env — не при чём.
 
+- 2026-12-27 15:12: аудит @reviewer по 3482363+82e184f — APPROVE_WITH_COMMENTS, критичных нет, галлюцинаций нет (сигнатуры/атрибуты проверены). Закрыты minor+nit в fd698d3: `_text()` исключает bool; `image` коэрсится через isinstance(dict); не-list `subgenres`/`genres` → []. Тесты **145 OK** (+3).
+
 ## Следующий точный шаг
-Push двух локальных коммитов (`3482363` ticketland hotfix + poster backfill) после подтверждения пользователя → проверка CI run: ticketland не падает, в diag есть `[KP] poster backfilled`, покрытие постерами растёт. Затем П6b (город) отдельной сессией.
+Push трёх локальных коммитов (3482363, 82e184f, fd698d3) после явного подтверждения пользователя → проверка CI run: ticketland не падает, в diag есть `[KP] poster backfilled`, покрытие постерами растёт. Затем П6b (город) отдельной сессией.
 
 ## Коммиты
-- (local ×2) fix(ticketland) 3482363 + feat(posters) backfill — push ожидается.
+- (local ×3) 3482363 fix(ticketland) + 82e184f feat(posters) + fd698d3 fix(ticketland hardening) — push ожидается.
 - 3c87ada (action: docs+cache после искусственного прогона) — CI-коммит, в origin/main.
 - f715b38 (docs memory), 690f1cf (hygiene), 579d8d6 (posters/coalesce), 3027b22 (fix dates) — запушены (e51d3b7..f715b38); CI run 52087451033 success.
 - 3bd8d09 (feat: block theatre/festival events...) — предыдущий в origin/main.
