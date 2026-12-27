@@ -18,7 +18,7 @@ import aiohttp
 from bs4 import BeautifulSoup
 from icalendar import Calendar, Event
 
-from movie_scraper.patches.enrichment import enrich_film, build_description, get_top_actors, KINOPOISK_API_KEY
+from movie_scraper.patches.enrichment import enrich_film, build_description, get_top_actors, get_original_title_from_kp, KINOPOISK_API_KEY
 from movie_scraper.patches.parse_first_day_new_fix import parse_first_day_new
 from movie_scraper.patches.migration import ensure_enrichment_columns
 from movie_scraper.sources import build_registry
@@ -32,6 +32,7 @@ RATE_MIN = float(os.getenv("MOVIE_SCRAPER_RATE_LIMIT", "5.0"))
 MAX_FILMS = int(os.getenv("MOVIE_SCRAPER_MAX_FILMS", "50"))
 MAX_KEPT = int(os.getenv("MOVIE_SCRAPER_MAX_KEPT", "60"))
 CACHE_TTL_DAYS = int(os.getenv("MOVIE_SCRAPER_CACHE_TTL_DAYS", "15"))
+POSTER_BACKFILL_CAP = int(os.getenv("MOVIE_SCRAPER_POSTER_BACKFILL_CAP", "20"))
 CITY = os.getenv("MOVIE_SCRAPER_CITY", "perm")
 
 logger = logging.getLogger("movie_scraper.simple_scraper")
@@ -262,6 +263,38 @@ def parse_is_drama(soup: BeautifulSoup) -> bool:
             return True
     return bool(re.search(r"фильм-спектакл", soup.get_text(" ", strip=True), re.IGNORECASE))
 
+async def backfill_posters(session, films: List[Film], db, diag: list, cache_hit_slugs: set) -> int:
+    """Fill missing posters for cache-hit films from Kinopoisk.
+
+    Cache-hit rows are upserted with a fresh updated_at on every run, so their
+    TTL never expires and enrich_film (the only KP poster source) never re-runs
+    for them. This stage retries KP for kept films that still lack a poster,
+    capped per run (POSTER_BACKFILL_CAP).
+    """
+    filled = 0
+    pending: List[Film] = []
+    seen = set()
+    for f in films:
+        if not f.poster_url and f.slug in cache_hit_slugs and f.slug not in seen:
+            seen.add(f.slug)
+            pending.append(f)
+    for f in pending[:POSTER_BACKFILL_CAP]:
+        try:
+            _, _, kp_poster = await get_original_title_from_kp(session, f.title, f.year, diag=diag)
+            if kp_poster:
+                f.poster_url = kp_poster
+                db.upsert_film(f.slug, f.title, f.country, None, f.description, f.age_limit, f.url,
+                               imdb_rating=f.imdb_rating, kp_rating=f.kp_rating, trailer_url=f.trailer_url, poster_url=f.poster_url, year=f.year,
+                               is_drama=1 if f.is_drama else 0, actors=json.dumps(f.actors, ensure_ascii=False) if f.actors else None)
+                diag.append(f"[KP] poster backfilled {f.slug}")
+                filled += 1
+        except Exception as e:
+            diag.append(f"[KP] poster backfill error {f.slug} {type(e).__name__}: {e}")
+        await asyncio.sleep(RATE_MIN + random.uniform(0.3, 0.9))
+    if len(pending) > POSTER_BACKFILL_CAP:
+        diag.append(f"[KP] poster backfill deferred={len(pending) - POSTER_BACKFILL_CAP}")
+    return filled
+
 async def scrape() -> Tuple[List['Film'], dict]:
     stats = {"429": 0, "403": 0, "errors": 0, "cache_hits": 0, "cache_misses": 0, "sleep_total": 0.0, "backoffs": [], "selectors": [], "region": [], "reasons": []}
     logger.info(f"[BOOT] py={os.sys.version.split()[0]} ua={USER_AGENT_BASE[:20]}… proxy={'on' if PROXY_URL else 'off'}")
@@ -293,6 +326,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
             await asyncio.sleep(pause)
 
         processed: List[Film] = []
+        cache_hit_slugs: set = set()
         db = CacheDB(CACHE_DB)
         ensure_enrichment_columns(db.conn)
         for i, f in enumerate(films, 1):
@@ -327,6 +361,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
                         and not re.fullmatch(r"ka\d+", f.slug)
                     )
                     stats["cache_hits"] += 1
+                    cache_hit_slugs.add(f.slug)
                     stats["selectors"].append((f.slug, "cache", "cache", "cache", "cache" if next_dt else "cache-miss-date"))
                     cached_ok = True
 
@@ -489,6 +524,7 @@ async def scrape() -> Tuple[List['Film'], dict]:
                             f.is_drama = bool(is_drama_val)
                         f.actors = json.loads(actors_val) if actors_val else None
                         stats["cache_hits"] += 1
+                        cache_hit_slugs.add(f.slug)
 
                 fest = is_festival_title(f.title)
                 keep = bool(f.country) and f.is_foreign and is_future_date(f.next_date) and not f.is_drama and not fest
@@ -509,6 +545,10 @@ async def scrape() -> Tuple[List['Film'], dict]:
             diag_ext.append(st.line())
             source_statuses.append(st)
         stats["source_statuses"] = source_statuses
+
+        if KINOPOISK_API_KEY:
+            filled = await backfill_posters(session, processed, db, diag_ext, cache_hit_slugs)
+            diag_ext.append(f"[KP] poster backfill filled={filled} cap={POSTER_BACKFILL_CAP}")
 
         try:
             purged = db.purge_expired(CACHE_TTL_DAYS)

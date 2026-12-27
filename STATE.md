@@ -29,11 +29,13 @@
 
 - 2026-12-27 14:35: hotfix ticketland (`_text()` коэрсия dict/int полей `name`/`subgenres`/`minAge`; краш `AttributeError: 'dict' object has no attribute 'strip'` на искусственном прогоне, сайт снова отвечает). Тесты **136 OK** (+6 TestTicketlandDictFields). Искусственный прогон (run 52087451033, CI-коммит 3c87ada) — success: ICS 12 VEVENT без прошедших дат, `[DATE] refresh` ×19, `[CACHE] purged=1684 vacuum=0 size=1314816`. Открытый вопрос: постеры 2/12 — KP-fallback не сработал (нет [KP]-строк в diag; проверить KINOPOISK_API_KEY в CI-secrets и вызов enrichment для cache-hit строк).
 
+- 2026-12-27 15:00: poster backfill — причина постеров 2/12 найдена: cache-hit строки не устаревают (upsert обновляет updated_at каждый прогон) → enrich_film никогда не переисполняется. Фикс: `backfill_posters()` (cap 20/прогон, только cache-hit slug, KP-повтор, diag `[KP] poster backfilled`). Tесты **142 OK** (+6). KP-ключ в CI-secrets есть и проброшен в env — не при чём.
+
 ## Следующий точный шаг
-Push hotfix-коммита (после подтверждения) → расследовать постеры: (1) задан ли `KINOPOISK_API_KEY` в GitHub secrets (`gh secret list`); (2) вызывается ли `enrich_film` для cache-hit строк в `scrape()`; при подтверждении — точечная правка. Затем П6b (город) отдельной сессией.
+Push двух локальных коммитов (`3482363` ticketland hotfix + poster backfill) после подтверждения пользователя → проверка CI run: ticketland не падает, в diag есть `[KP] poster backfilled`, покрытие постерами растёт. Затем П6b (город) отдельной сессией.
 
 ## Коммиты
-- (local) fix(ticketland): _text() коэрсия dict/int полей + тесты + память — push ожидается.
+- (local ×2) fix(ticketland) 3482363 + feat(posters) backfill — push ожидается.
 - 3c87ada (action: docs+cache после искусственного прогона) — CI-коммит, в origin/main.
 - f715b38 (docs memory), 690f1cf (hygiene), 579d8d6 (posters/coalesce), 3027b22 (fix dates) — запушены (e51d3b7..f715b38); CI run 52087451033 success.
 - 3bd8d09 (feat: block theatre/festival events...) — предыдущий в origin/main.

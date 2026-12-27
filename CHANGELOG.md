@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-27 15:00
+- Poster backfill (расследование постеров 2/12 завершено): cache-hit строки каждый прогон получают `upsert_film` со свежим `updated_at` → `is_fresh` всегда true → TTL никогда не истекает → `enrich_film` (единственный источник KP-постеров) для активных фильмов не переисполняется; постер остаётся NULL бессрочно. `KINOPOISK_API_KEY` в CI-secrets есть и проброшен в env (daily-update.yml:92) — ключ не при чём; ноль строк `[KP]` в diag, т.к. actors уже закэшированы.
+- `simple_scraper.py`: новый `backfill_posters()` — KP-повтор для kept-фильмов без постера, только для cache-hit slug (`cache_hit_slugs` трекается в обеих cache-hit ветках), cap `POSTER_BACKFILL_CAP=20` (env `MOVIE_SCRAPER_POSTER_BACKFILL_CAP`), diag `[KP] poster backfilled/deferred/error`; вызов после цикла источников, перед `return`.
+- Тесты: +6 `TestBackfillPosters` (tests/test_posters.py) — **142 OK** (exit 0).
+
 ## 2026-12-27 14:35
 - Hotfix адаптера ticketland (найден на искусственном прогоне П3, CI run 52087451033 — success):
   - Симптом: `[SRC] ticketland FAILED AttributeError: 'dict' object has no attribute 'strip'`, `sources_ok=1/3`. Сайт снова отвечает (ранее ClientConnectorError) — вскрылся латентный баг: поля `name`/`subgenres`/`minAge` могут приходить dict/int.
