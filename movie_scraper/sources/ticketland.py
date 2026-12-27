@@ -80,6 +80,8 @@ def _text(v) -> str:
     """Coerce a card field to str: ticketland may send dicts/numbers instead of strings."""
     if isinstance(v, str):
         return v
+    if isinstance(v, bool):
+        return ""
     if isinstance(v, (int, float)):
         return str(v)
     if isinstance(v, dict):
@@ -96,6 +98,8 @@ def _card_is_drama(card: Dict) -> bool:
         vals = card.get(key) or []
         if isinstance(vals, str):
             vals = [vals]
+        elif not isinstance(vals, (list, tuple, set)):
+            vals = []
         for v in vals:
             term = _text(v).strip().lower()
             if term:
@@ -122,7 +126,9 @@ def parse_movie_cards(state: Optional[dict]) -> List[Dict]:
                 year = int(y)
             except (TypeError, ValueError):
                 year = None
-        image = c.get("image") or {}
+        image = c.get("image")
+        if not isinstance(image, dict):
+            image = {}
         title = _text(c.get("name")).strip()
         if not title:
             continue

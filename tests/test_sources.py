@@ -284,6 +284,23 @@ class TestTicketlandDictFields(unittest.TestCase):
         self.assertEqual(cards[0]["age_limit"], "12+")
         self.assertFalse(cards[0]["is_drama"])
 
+    def test_image_list_no_crash(self):
+        cards = ticketland.parse_movie_cards(self._state({
+            "id": 5, "productType": "movie", "url": "/u/", "name": "Ф",
+            "image": [{"path": "https://x.jpg"}],
+        }))
+        self.assertEqual(len(cards), 1)
+        self.assertIsNone(cards[0]["poster_url"])
+
+    def test_bool_minAge_not_coerced(self):
+        cards = ticketland.parse_movie_cards(self._state({
+            "id": 6, "productType": "movie", "url": "/u/", "name": "Ф", "minAge": True,
+        }))
+        self.assertIsNone(cards[0]["age_limit"])
+
+    def test_int_subgenres_no_crash(self):
+        self.assertFalse(ticketland._card_is_drama({"name": "Ф", "subgenres": 5}))
+
 
 TL_PAGE = """<html><head>
 <meta property="og:description" content="OG описание фильма">

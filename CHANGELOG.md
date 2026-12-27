@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-27 15:12
+- Review-фиксы по аудиту @reviewer (APPROVE_WITH_COMMENTS, критичных нет) для ticketland: (1) `_text()` теперь исключает `bool` (подкласс int) → `minAge=True` не даёт `"True"`; (2) поле `image` коэрсится через `isinstance(image, dict)` (list/None → `{}`, без AttributeError); (3) `_card_is_drama`: не-list/tuple/set `subgenres`/`genres` → `[]` (int больше не роняет итерацию). +3 теста (`test_sources.py`) — **145 OK** (exit 0).
+
 ## 2026-12-27 15:00
 - Poster backfill (расследование постеров 2/12 завершено): cache-hit строки каждый прогон получают `upsert_film` со свежим `updated_at` → `is_fresh` всегда true → TTL никогда не истекает → `enrich_film` (единственный источник KP-постеров) для активных фильмов не переисполняется; постер остаётся NULL бессрочно. `KINOPOISK_API_KEY` в CI-secrets есть и проброшен в env (daily-update.yml:92) — ключ не при чём; ноль строк `[KP]` в diag, т.к. actors уже закэшированы.
 - `simple_scraper.py`: новый `backfill_posters()` — KP-повтор для kept-фильмов без постера, только для cache-hit slug (`cache_hit_slugs` трекается в обеих cache-hit ветках), cap `POSTER_BACKFILL_CAP=20` (env `MOVIE_SCRAPER_POSTER_BACKFILL_CAP`), diag `[KP] poster backfilled/deferred/error`; вызов после цикла источников, перед `return`.
