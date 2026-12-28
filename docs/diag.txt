@@ -1,74 +1,71 @@
-SUMMARY candidates_processed=13 sources_ok=2/3
+SUMMARY candidates_processed=14 sources_ok=3/3
 === DIAG COPY START ===
-limit=200 foreign_films=13 429=0 403=0 cache_hits=62 cache_misses=0 sleep_total=55.1
-[DATE] refresh teatr-v-kino-zolushka-1005279 -> 2027-01-22
+limit=200 foreign_films=14 429=0 403=0 cache_hits=62 cache_misses=2 sleep_total=67.5
+[POSTER] url=https://img.rl0.ru/afisha/e1200x630p55x0f908x519q85iw13cc/s.afisha.ru/mediastorage/83/eb/9dbd348bc4e1472697c529dbeb83.jpeg
+[TRAILER] afisha=0 url=-
+[KP.dev] title='Чебурашка 3' year=2026 status=200 original='Чебурашка 3' kp=- poster=1 t=0.79s
+[OMDb] attempt=1/1 title='Чебурашка 3' year=2026 status=200 imdb=5.7 t=0.13s
+[OMDb] SUCCESS with Чебурашка 3
+[API] YT q='Чебурашка 3 trailer 2026' status=200 videoId=MqTGCArgftY t=0.32s
+[PRICE] found=150 avg=697
+[POSTER] url=https://img09.rl0.ru/afisha/e1200x630p0x152f2560x1462q85iw13cc/s.afisha.ru/mediastorage/f0/d2/33a4f80ff0224fe48ab844cdd2f0.jpg
+[TRAILER] afisha=0 url=-
+[KP.dev] title='Дедмобиль' year=2026 status=200 original='Дедмобиль' kp=6.391 poster=1 t=0.81s
+[OMDb] attempt=1/1 title='Дедмобиль' year=2026 status=200 imdb=- t=0.05s
+[OMDb] NO RATING FOUND for any variant of 'Дедмобиль'
+[API] YT q='Дедмобиль trailer 2026' status=200 videoId=zxLMrgkBCvg t=0.33s
+[PRICE] found=16 avg=400
+[DATE] refresh theatrehd-dyadya-vanya-1005090 -> 2027-01-12
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
 [KA] SKIP ka8385204 NOT_FOREIGN country=Россия
-[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
 [KA] SKIP ka8386399 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385342 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385730 NOT_FOREIGN country=Россия / Молдавия
 [KA] SKIP ka8377209 DUP Голодные игры: Рассвет Жатвы
 [KA] SKIP ka1250373 DUP Унесенные призраками
+[KA] SKIP ka8376694 DUP Рокки — это я
 [KA] SKIP ka8378465 DUP Ведьмин лес
 [KA] SKIP ka8380024 DUP Дебют
-[KA] SKIP ka8376694 DUP Рокки — это я
-[SRC kinoafisha] SKIP ka8390018 keep=False country=Великобритания / США date=2026-12-27 drama=False fest=True
+[SRC kinoafisha] SKIP ka8390018 keep=False country=Великобритания / США date=2026-12-28 drama=False fest=True
 SOURCE name=kinoafisha cards=2 kept=1 status=ok
 [TL] cards=20 from https://perm.ticketland.ru/kino/
-[TL] SKIP tl_10089105 DUP Волшебник Изумрудного города. Великий и ужасный
-[TL] SKIP tl_10119783 DUP Умка
-[TL] SKIP tl_10127219 DUP Три богатыря и гуси-лебеди
-[TL] SKIP tl_10127220 DUP Зима в Простоквашино
-[TL] SKIP tl_10155164 DUP Хоттабыч
-[TL] SKIP tl_10324259 DUP Кай и Герда: Путешествие к Снежной королеве
-[TL] SKIP tl_10516499 DUP Сказочные выходные
-[TL] SKIP tl_10527255 DUP TheatreHD: Нетребко: Богема
-[TL] SKIP tl_10531228 DUP Три кота. Дальние страны
-[TL] SKIP tl_10586906 DUP Мариинский театр: Щелкунчик
-[TL] SKIP tl_10624680 DUP Ведьмин лес
-[TL] SKIP tl_10665616 FESTIVAL Театр в кино: Золушка. Пермский театр оперы и балета
-[TL] SKIP tl_10688578 DUP Дебют
-[TL] SKIP tl_10722995 DUP Астрал. Ритуал Сантет
-[TL] SKIP tl_10793775 DUP Падший
-[TL] SKIP tl_10819529 DUP Дом-клетка. Спуск к дьяволу
+[TL] SKIP tl_7829763 FESTIVAL TheatreHD: Globe: Двенадцатая ночь
+[TL] SKIP tl_7828278 DUP Нуреев: Щелкунчик
 [TL] SKIP tl_10823874 DUP Мороз
-[TL] SKIP tl_10834821 DUP Бочка
 [TL] SKIP tl_10901580 DUP Призрак оперы
+[TL] SKIP tl_7829016 DUP Большой театр: Щелкунчик
+[TL] SKIP tl_11169369 FESTIVAL Театр в кино: МАМТ: Снежная королева
+[TL] SKIP tl_8529139 FESTIVAL TheatreHD: Золотая Маска в кино: Гамлет | Коллаж
+[TL] SKIP tl_11165017 FESTIVAL TheatreHD: Доминго: Тоска
+[TL] SKIP tl_7829790 DUP Арт-лекторий: Джотто. Предчувствие Ренессанса
+[TL] SKIP tl_7828919 DUP TheatreHD: Евгений Онегин
+[TL] SKIP tl_10527255 DUP TheatreHD: Нетребко: Богема
+[TL] SKIP tl_9123714 DUP Безумный день в Комеди Франсез
+[TL] SKIP tl_9752069 FESTIVAL TheatreHD: Театр Наций: Сказки Пушкина
+[TL] SKIP tl_9985807 FESTIVAL TheatreHD: Театр Наций: Дядя Ваня
+[TL] SKIP tl_10586906 DUP Мариинский театр: Щелкунчик
+[TL] SKIP tl_8479541 DUP TheatreHD: Григорий Соколов. Концерт в Экс-ан-Провансе
+[TL] SKIP tl_7828280 FESTIVAL TheatreHD: Дрезден: Щелкунчик
+[TL] SKIP tl_8738513 FESTIVAL TheatreHD: Зальцбургский фестиваль: Курентзис: Кармен
+[TL] SKIP tl_9860257 FESTIVAL Арт-лекторий: Караваджо: Се человек
 SOURCE name=ticketland cards=1 kept=1 status=ok
-[C5] cards=12 from https://cinema5.ru/perm
+[C5] cards=16 from https://cinema5.ru/perm
 [C5] SKIP c5_14457 DUP БАСТА. Начало игры
 [C5] SKIP c5_14456 DUP Зима в Простоквашино
-[C5] SKIP c5_14303 NOT_FOREIGN country=Россия
 [C5] SKIP c5_14418 DUP Три богатыря и Гуси-лебеди
-[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
+[C5] SKIP c5_14303 NOT_FOREIGN country=Россия
 [C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
+[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
 [C5] SKIP c5_14304 DUP Три кота. Дальние страны
 [C5] SKIP c5_14815 DUP Дебют
+[C5] SKIP c5_13003 DUP Сказочные выходные
+[C5] SKIP c5_11877 DUP Битва моторов
+[C5] SKIP c5_14163 DUP Рождение империи
 [C5] SKIP c5_14652 DUP Ведьмин лес
-[C5] SKIP c5_1000000000544 NOT_FOREIGN country=None
 [C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
+[C5] SKIP c5_1000000000544 NOT_FOREIGN country=None
 [C5] SKIP c5_15019 DUP Астрал. Ритуал Сантет
-SOURCE name=cinema5 cards=0 kept=0 status=empty
-[KP.dev] title='Голодные игры: Рассвет Жатвы' year=2026 status=200 original='The Hunger Games: Sunrise on the Reaping' kp=7.533 poster=1 t=1.09s
-[KP] poster backfilled golodnye-igry-rassvet-zhatvy-1001731
-[KP.dev] title='Астрал. Ритуал Сантет' year=2025 status=200 original='Pembantaian Dukun Santet' kp=- poster=1 t=1.17s
-[KP] poster backfilled astral-ritual-santet-1005011
-[KP.dev] title='Ведьмин лес' year=2026 status=200 original='Wildwood' kp=8.118 poster=1 t=1.13s
-[KP] poster backfilled vedmin-les-1003904
-[KP.dev] title='Дебют' year=2026 status=200 original='The Debut' kp=7.68 poster=1 t=1.15s
-[KP] poster backfilled debyut-1004401
-[KP.dev] title='Дом-клетка. Спуск к дьяволу' year=2026 status=200 original='The Caged' kp=- poster=1 t=1.16s
-[KP] poster backfilled dom-kletka-spusk-k-dyavolu-1004132
-[KP.dev] title='Рокки — это я' year=2026 status=200 original='I Play Rocky' kp=8.05 poster=1 t=1.06s
-[KP] poster backfilled rokki-eto-ya-1001981
-[KP.dev] title='Заклятье. Повелитель душ' year=2026 status=200 original='Lockbox' kp=5.232 poster=1 t=1.07s
-[KP] poster backfilled zaklyate-povelitel-dush-1004598
-[KP.dev] title='Кай и Герда: Путешествие к Снежной королеве' year=2025 status=200 original='Reisen mot nord' kp=- poster=1 t=1.10s
-[KP] poster backfilled kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476
-[KP.dev] title='ДримКвил. Корпорация грез' year=2026 status=200 original='Dreamquil' kp=5.358 poster=1 t=1.10s
-[KP] poster backfilled drimkvil-korporaciya-grez-1004787
-[KP.dev] title='Мертвец' year=1995 status=200 original='Dead Man' kp=7.864 poster=1 t=1.05s
-[KP] poster backfilled mertvec-167324
-[KP] poster backfill filled=10 cap=20
+SOURCE name=cinema5 cards=1 kept=1 status=ok
+[KP] poster backfill filled=0 cap=20
 [CACHE] purged=0 vacuum=0 size=1314816
