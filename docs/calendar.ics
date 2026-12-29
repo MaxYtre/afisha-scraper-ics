@@ -9,10 +9,10 @@ X-WR-CALNAME:Зарубежные фильмы в кинотеатрах
  Перми
 BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-28@perm-cinema
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T041413Z
+UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-30@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/10703859/a05ce079-205b-4853-962a-9bfd522f94b3/600x900" wid
@@ -31,11 +31,58 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/golodnye-igry-rassve
  t-zhatvy-1001731/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Бункер
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270114
+DTSTAMP:20261229T041413Z
+UID:bunker-1004068-2027-01-14@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://img04.rl0.ru/afisha/e1200x630p17x0f2186x1249
+ q85iw13cc/s2.afisha.ru/mediastorage/79/43/d2aff75cace044a39c3880ca4379.jpg
+ " width="300">\n18+\nСтрана Франция\nГод: 2026\nКиноп
+ оиск: 5.4\nВ ролях: Кэти Кэссиди\, Девон Сав
+ а\, Кристофер Бакус\nСредняя цена: 350 ₽\n\nО
+  фильме Архитектор Антонио получает нео
+ бычное предложение — спроектировать ро
+ скошный бункер для известного техномагн
+ ата. Проект необычный и амбициозный\, и А
+ нтонио уходит в его разработку с головой
+ . Однако строительство убежища на случай
+  катастрофы\, рассчитанное на 30 человек и
+  год автономного сущес...\n\nТрейлер: https://ww
+ w.youtube.com/watch?v=6Z-78xNh2KI\n\nПодробнее: https://www.afish
+ a.ru/prm/schedule_cinema_product/bunker-1004068/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/bunker-1004068/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Астрал. Ритуал Сантет
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T041413Z
+UID:astral-ritual-santet-1005011-2026-12-30@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/10768063/6c3d3d52-68b8-465a-9298-fc58d180c1e9/600x900" wid
+ th="300">\n18+\nСтрана Индонезия\nГод: 2025\n\nО фил
+ ьме Ученик закрытой школы Сатрио станов
+ ится свидетелем серии зверских убийств: 
+ неизвестные в масках и черной одежде жес
+ токо расправляются с его учителями и дру
+ зьями. Вскоре он выясняет\, что причиной 
+ стали массовые обвинения в черной магии
+ \, из-за которых люди убивают всех\, кто по
+ пал под подозрен...\n\nТрейлер: https://www.youtube.c
+ om/watch?v=W8FUcJbD270\n\nПодробнее: https://www.afisha.ru/prm/sc
+ hedule_cinema_product/astral-ritual-santet-1005011/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-ritual-santet
+ -1005011/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Унесенные призраками
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:unesennye-prizrakami-170648-2026-12-28@perm-cinema
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T041413Z
+UID:unesennye-prizrakami-170648-2026-12-30@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img11.rl0.ru/afisha/e1050x600p28x0f2523x1442
  q85i/s3.afisha.ru/mediastorage/4c/27/45c0ae92ffae4d9cabde19a0274c.jpg" wid
@@ -55,100 +102,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/unesennye-prizrakami
  -170648/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Астрал. Ритуал Сантет
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:astral-ritual-santet-1005011-2026-12-28@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10768063/6c3d3d52-68b8-465a-9298-fc58d180c1e9/600x900" wid
- th="300">\n18+\nСтрана Индонезия\nГод: 2025\n\nО фил
- ьме Ученик закрытой школы Сатрио станов
- ится свидетелем серии зверских убийств: 
- неизвестные в масках и черной одежде жес
- токо расправляются с его учителями и дру
- зьями. Вскоре он выясняет\, что причиной 
- стали массовые обвинения в черной магии
- \, из-за которых люди убивают всех\, кто по
- пал под подозрен...\n\nТрейлер: https://www.youtube.c
- om/watch?v=W8FUcJbD270\n\nПодробнее: https://www.afisha.ru/prm/sc
- hedule_cinema_product/astral-ritual-santet-1005011/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-ritual-santet
- -1005011/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261228T015600Z
-UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/16490236/20a80a63-6723-4767-ad38-cc144414d751/600x900" wid
- th="300">\n18+\nСтрана Великобритания\nГод: 2026\n
- \nО фильме После переезда в уютный дом се
- мью начинает терроризировать некая злов
- ещая сила. Пытаясь разобраться\, что прои
- сходит\, герои выясняют\, что их дом мечты
-  местные прозвали «клеткой» — больше 300 
- лет здесь происходили жуткие события\, с
- вязанные с религиозными обрядами. Родит
- ели принимают решение п...\n\nТрейлер: https://
- www.youtube.com/watch?v=SQWEnMonpTo\n\nПодробнее: https://www.afi
- sha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-dyavolu-1004132/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
- yavolu-1004132/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Ведьмин лес
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:vedmin-les-1003904-2026-12-28@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10703959/92a2b950-af2f-4144-96ee-822d67074d47/600x900" wid
- th="300">\n18+\nСтрана США\nГод: 2026\nIMDb: 8.7\nКинопо
- иск: 8.1\n\nО фильме Когда стая ворон похища
- ет маленького брата Прю МакКил\, девочка 
- отправляется на его поиски в заколдован
- ный лес у самой окраины города. Вместе с 
- верным\, но неуклюжим одноклассником Кер
- тисом ей предстоит исследовать мир\, нас
- еленный говорящими животными\, разбойни
- ками и древними могущественными ...\n\nТре
- йлер: https://www.youtube.com/watch?v=95zIZDc6_iw\n\nПодробне
- е: https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Дебют
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:debyut-1004401-2026-12-28@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10812607/91701751-6f3d-4c5d-b7ce-b87ef2090adf/600x900" wid
- th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 7.6
- \n\nО фильме Мона всю жизнь жила ради друг
- их\, откладывая собственные мечты на пот
- ом. Но когда она неожиданно для своей сем
- ьи решает присоединиться к труппе небол
- ьшого местного театра\, все меняется. Ест
- ь лишь одна проблема: энтузиазма у Моны х
- оть отбавляй\, а актерских навыков не хва
- тает. Помочь ей раскры...\n\nТрейлер: https://www
- .youtube.com/watch?v=lF9n06SMDPU\n\nПодробнее: https://www.afisha
- .ru/prm/schedule_cinema_product/debyut-1004401/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/debyut-1004401/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Рокки — это я
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T015600Z
+DTSTAMP:20261229T041413Z
 UID:rokki-eto-ya-1001981-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
@@ -168,11 +125,100 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981
  /
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Рокки — это я
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261229T041413Z
+UID:rokki-eto-ya-1001981-2026-12-29@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/10671298/c42be79b-f42f-47d4-a894-d13dd1c1ff09/600x900" wid
+ th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 8.1
+ \n\nВдохновляющий байопик о Сильвестре Ст
+ аллоне от оскароносного режиссера «Зеле
+ ной книги» Реальная история невероятног
+ о успеха. Начинающий актер Сильвестр Ста
+ ллоне пишет сценарий про молодого боксе
+ ра. Блестящую историю хочет купить крупн
+ ая голливудская студия\, но Сталлоне гот
+ ов ее продать только при ус...\n\nТрейлер: ht
+ tps://www.youtube.com/watch?v=V_g_Ut0jO-0\n\nПодробнее: https://w
+ ww.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Ведьмин лес
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T041413Z
+UID:vedmin-les-1003904-2026-12-30@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/10703959/92a2b950-af2f-4144-96ee-822d67074d47/600x900" wid
+ th="300">\n18+\nСтрана США\nГод: 2026\nIMDb: 8.7\nКинопо
+ иск: 8.1\n\nО фильме Когда стая ворон похища
+ ет маленького брата Прю МакКил\, девочка 
+ отправляется на его поиски в заколдован
+ ный лес у самой окраины города. Вместе с 
+ верным\, но неуклюжим одноклассником Кер
+ тисом ей предстоит исследовать мир\, нас
+ еленный говорящими животными\, разбойни
+ ками и древними могущественными ...\n\nТре
+ йлер: https://www.youtube.com/watch?v=95zIZDc6_iw\n\nПодробне
+ е: https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/vedmin-les-1003904/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Заклятье. Повелитель душ
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261229T041413Z
+UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/10853012/1692c25f-8601-4590-b62f-114f0dacaf40/600x900" wid
+ th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 5.3
+ \n\nО фильме Город потрясает череда стран
+ ных смертей. Полиция подозревает недавн
+ о появившегося в нем Уинтропа. Но в ходе 
+ расследования выясняется\, что все ответ
+ ы нужно искать там\, где зло собиралось и 
+ пряталось миллионы лет.\n\nТрейлер: https://www
+ .youtube.com/watch?v=-_-4fiQ3gwM\n\nПодробнее: https://www.afisha
+ .ru/prm/schedule_cinema_product/zaklyate-povelitel-dush-1004598/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
+ ush-1004598/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261229T041413Z
+UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/16490236/20a80a63-6723-4767-ad38-cc144414d751/600x900" wid
+ th="300">\n18+\nСтрана Великобритания\nГод: 2026\n
+ \nО фильме После переезда в уютный дом се
+ мью начинает терроризировать некая злов
+ ещая сила. Пытаясь разобраться\, что прои
+ сходит\, герои выясняют\, что их дом мечты
+  местные прозвали «клеткой» — больше 300 
+ лет здесь происходили жуткие события\, с
+ вязанные с религиозными обрядами. Родит
+ ели принимают решение п...\n\nТрейлер: https://
+ www.youtube.com/watch?v=SQWEnMonpTo\n\nПодробнее: https://www.afi
+ sha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-dyavolu-1004132/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
+ yavolu-1004132/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 ДримКвил. Корпорация грез
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:drimkvil-korporaciya-grez-1004787-2026-12-28@perm-cinema
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T041413Z
+UID:drimkvil-korporaciya-grez-1004787-2026-12-30@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/4486454/d3d50329-d942-44ad-9e1b-b98fb7db6381/600x900" widt
@@ -193,10 +239,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
  ой королеве
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-28@perm-c
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T041413Z
+UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-30@perm-c
  inema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
@@ -216,31 +262,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/kay-i-gerda-puteshes
  tvie-k-snezhnoy-koroleve-1002476/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Заклятье. Повелитель душ
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261228T015600Z
-UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10853012/1692c25f-8601-4590-b62f-114f0dacaf40/600x900" wid
- th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 5.3
- \n\nО фильме Город потрясает череда стран
- ных смертей. Полиция подозревает недавн
- о появившегося в нем Уинтропа. Но в ходе 
- расследования выясняется\, что все ответ
- ы нужно искать там\, где зло собиралось и 
- пряталось миллионы лет.\n\nТрейлер: https://www
- .youtube.com/watch?v=-_-4fiQ3gwM\n\nПодробнее: https://www.afisha
- .ru/prm/schedule_cinema_product/zaklyate-povelitel-dush-1004598/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
- ush-1004598/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Мертвец
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261228T015600Z
+DTSTAMP:20261229T041413Z
 UID:mertvec-167324-2026-12-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
@@ -261,10 +286,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Гарри Поттер и Дары смерти. Часть 
  вторая
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:ka7667825-2026-12-28@perm-cinema
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261229T041413Z
+UID:ka7667825-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://static.kinoafisha.info/k/movie_posters/220/u
  pload/movie_posters/5/2/8/7667825/c91bafb58635c0fd0f47db63716b50fb.jpg" wi
@@ -277,10 +302,27 @@ DESCRIPTION:<img src="https://static.kinoafisha.info/k/movie_posters/220/u
 URL:https://www.kinoafisha.info/movies/7667825/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Дебют
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261229T041413Z
+UID:ka8380024-2026-12-29@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://static.kinoafisha.info/k/movie_posters/220/u
+ pload/movie_posters/4/2/0/8380024/596774332737.jpg" width="300">\nСтра
+ на США\nГод: 2026\nВ ролях: Джулианна Мур\, По
+ л Джаматти\, Холли Бейли\n\nЗатурканная до
+ мохозяйка неистово осваивает актерское 
+ искусство. Признанное драмеди с Джулиан
+ ной Мур и Полом Джаматти\n\nПодробнее: https:
+ //www.kinoafisha.info/movies/8380024/
+URL:https://www.kinoafisha.info/movies/8380024/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Один дома
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T015600Z
+DTSTAMP:20261229T041413Z
 UID:tl_7827894-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdn.kinopass.ru/r/ps/ru/9e/9ec2ab1c-020b-415
@@ -296,10 +338,10 @@ URL:https://perm.ticketland.ru/kino/movie/1460514/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Рокки – это я
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T015600Z
-UID:c5_14213-2026-12-28@perm-cinema
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261229T041413Z
+UID:c5_14213-2026-12-29@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://media.cinemabox.team/mds/movies/14213/poster
  -rokki-eto-ia.jpg" width="300">\n18+\nСтрана США\nВ ролях: 
