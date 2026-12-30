@@ -1,79 +1,39 @@
 SUMMARY candidates_processed=16 sources_ok=3/3
 === DIAG COPY START ===
-limit=200 foreign_films=16 429=0 403=0 cache_hits=61 cache_misses=6 sleep_total=90.2
-[POSTER] url=https://img04.rl0.ru/afisha/e1200x630p0x0f5168x2953q85iw13cc/s.afisha.ru/mediastorage/37/20/7948f57d6e0345468ff022502037.jpg
+limit=200 foreign_films=16 429=0 403=0 cache_hits=66 cache_misses=2 sleep_total=67.9
+[DATE] refresh bitva-motorov-306960 -> 2026-12-30
+[DATE] refresh debyut-1004401 -> 2026-12-30
+[DATE] refresh rokki-eto-ya-1001981 -> 2026-12-30
+[POSTER] url=https://img04.rl0.ru/afisha/e1200x630p0x0f2100x1200q85iw18cc/s2.afisha.ru/mediastorage/89/e1/317022edad8c46ffb7b16786e189.jpg
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Елки 13' year=2026 status=200 original='Ёлки 13' kp=6.259 poster=1 t=1.03s
-[OMDb] attempt=1/2 title='Ёлки 13' year=2026 status=200 imdb=6.2 t=0.12s
-[OMDb] SUCCESS with Ёлки 13
-[API] YT q='Ёлки 13 trailer 2026' status=200 videoId=we8RYfTZeZk t=0.40s
-[PRICE] found=128 avg=434
-[DATE] refresh basta-nachalo-igry-1003045 -> 2026-12-30
-[DATE] refresh golodnye-igry-rassvet-zhatvy-1001731 -> 2026-12-30
-[POSTER] url=https://img04.rl0.ru/afisha/e1200x630p0x683f8192x4681q85iw13cc/s.afisha.ru/mediastorage/01/46/ae037cacfd244807b38149224601.jpg
+[KP.dev] title='Грузовички: Новогоднее приключение' year=2026 status=200 original='Грузовички: Новогоднее приключение' kp=- poster=1 t=1.08s
+[OMDb] attempt=1/1 title='Грузовички: Новогоднее приключение' year=2026 status=200 imdb=- t=1.00s
+[OMDb] NO RATING FOUND for any variant of 'Грузовички: Новогоднее приключение'
+[API] YT q='Грузовички: Новогоднее приключение trailer 2026' status=200 videoId=Z82vJZYgqic t=0.32s
+[PRICE] found=22 avg=740
+[POSTER] url=https://img07.rl0.ru/afisha/e1200x630p70x0f4361x2492q85iw13cc/s4.afisha.ru/mediastorage/d5/14/76343e1e5de745ec95f2b60014d5.jpg
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Зима в Простоквашино' year=2026 status=200 original='Зима в Простоквашино' kp=5.895 poster=1 t=1.04s
-[OMDb] attempt=1/2 title='Зима в Простоквашино' year=2026 status=200 imdb=- t=0.06s
-[OMDb] attempt=2/2 title='Зима в Простоквашино' year=2026 status=200 imdb=- t=0.03s
-[OMDb] NO RATING FOUND for any variant of 'Зима в Простоквашино'
-[API] YT q='Зима в Простоквашино trailer 2026' status=200 videoId=gj7JAyzvqeA t=0.37s
-[PRICE] found=130 avg=419
-[DATE] refresh tri-bogatyrya-i-gusi-lebedi-1003150 -> 2026-12-30
-[DATE] refresh rozhdenie-imperii-306962 -> 2026-12-30
-[DATE] refresh ochen-skazochnye-dela-1004818 -> 2026-12-30
-[POSTER] url=https://img04.rl0.ru/afisha/e1200x630p17x0f2186x1249q85iw13cc/s2.afisha.ru/mediastorage/79/43/d2aff75cace044a39c3880ca4379.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Бункер' year=2026 status=200 original='Bunker' kp=5.38 poster=1 t=1.06s
-[OMDb] attempt=1/2 title='Bunker' year=2026 status=200 imdb=- t=0.05s
-[OMDb] attempt=2/2 title='Бункер' year=2026 status=200 imdb=- t=0.03s
-[OMDb] NO RATING FOUND for any variant of 'Бункер'
-[API] YT q='Bunker trailer 2026' status=200 videoId=6Z-78xNh2KI t=0.33s
-[PRICE] found=16 avg=350
-[KP] actors title='Бункер' id=1102391 found=3 status=200 t=0.32s
-[DATE] refresh astral-ritual-santet-1005011 -> 2026-12-30
-[DATE] refresh unesennye-prizrakami-170648 -> 2026-12-30
-[DATE] refresh kak-perezhit-brak-1004236 -> 2026-12-30
-[DATE] refresh vedmin-les-1003904 -> 2026-12-30
-[POSTER] url=https://img07.rl0.ru/afisha/e1200x630p274x0f2555x1460q85iw13cc/s2.afisha.ru/mediastorage/44/0f/e55e584c81354fdeb1a8344f0f44.png
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Сказочные выходные' year=2026 status=200 original='Сказочные выходные' kp=5.088 poster=1 t=1.10s
-[OMDb] attempt=1/1 title='Сказочные выходные' year=2026 status=200 imdb=- t=0.05s
-[OMDb] NO RATING FOUND for any variant of 'Сказочные выходные'
-[API] YT q='Сказочные выходные trailer 2026' status=200 videoId=uMrg71YfDnc t=0.30s
-[PRICE] found=16 avg=490
-[DATE] refresh padshiy-1004714 -> 2026-12-30
-[POSTER] url=https://img02.rl0.ru/afisha/e1200x630p21x0f1890x1080q85iw18cc/s5.afisha.ru/mediastorage/a2/68/ea17c5cfc5d44697be32ba9168a2.png
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Три кота. Дальние страны' year=2026 status=200 original='Три кота. Дальние страны' kp=6.973 poster=1 t=1.16s
-[OMDb] attempt=1/1 title='Три кота. Дальние страны' year=2026 status=200 imdb=- t=0.05s
-[OMDb] NO RATING FOUND for any variant of 'Три кота. Дальние страны'
-[API] YT q='Три кота. Дальние страны trailer 2026' status=200 videoId=IdljrpcTZAc t=0.34s
-[PRICE] found=60 avg=304
-[DATE] refresh drimkvil-korporaciya-grez-1004787 -> 2026-12-30
-[DATE] refresh kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476 -> 2026-12-30
-[POSTER] url=https://img02.rl0.ru/afisha/e1200x630p0x0f1260x720q85iw13cc/s5.afisha.ru/mediastorage/ea/b7/a6012b5a47734555b5185d40b7ea.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Сумерки. Сага. Рассвет: Часть 2' year=2012 status=200 original='The Twilight Saga: Breaking Dawn - Part 2' kp=6.6 poster=1 t=1.12s
-[OMDb] attempt=1/2 title='The Twilight Saga: Breaking Dawn' year=2012 status=200 imdb=5.6 t=0.11s
-[OMDb] SUCCESS with The Twilight Saga: Breaking Dawn
-[API] YT q='The Twilight Saga: Breaking Dawn - Part 2 trailer 2012' status=200 videoId=bUXjqQ4GKRg t=0.36s
-[PRICE] found=16 avg=640
-[DATE] refresh bochka-1005119 -> 2026-12-30
+[KP.dev] title='Голос русалки' year=2026 status=200 original='Titanic Ocean' kp=- poster=1 t=1.06s
+[OMDb] attempt=1/2 title='Titanic Ocean' year=2026 status=200 imdb=- t=0.06s
+[OMDb] attempt=2/2 title='Голос русалки' year=2026 status=200 imdb=- t=0.06s
+[OMDb] NO RATING FOUND for any variant of 'Голос русалки'
+[API] YT q='Titanic Ocean trailer 2026' status=200 videoId=7rQnibjmPDc t=0.27s
+[PRICE] found=16 avg=400
+[KP] actors title='Голос русалки' id=12120183 found=3 status=200 t=0.34s
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
-[KA] SKIP ka8385204 NOT_FOREIGN country=Россия
 [KA] SKIP ka8386399 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385204 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385250 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385342 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385730 NOT_FOREIGN country=Россия / Молдавия
 [KA] SKIP ka8377209 DUP Голодные игры: Рассвет Жатвы
 [KA] SKIP ka1250373 DUP Унесенные призраками
-[KA] SKIP ka8378465 DUP Ведьмин лес
 [KA] SKIP ka8376694 DUP Рокки — это я
-[SRC kinoafisha] SKIP ka8390018 keep=False country=Великобритания / США date=2026-12-29 drama=False fest=True
-[KP] actors title='Дебют' id=7661386 found=3 status=200 t=0.33s
-SOURCE name=kinoafisha cards=3 kept=2 status=ok
+[KA] SKIP ka8378465 DUP Ведьмин лес
+[KA] SKIP ka8380024 DUP Дебют
+[SRC kinoafisha] SKIP ka8390018 keep=False country=Великобритания / США date=2026-12-30 drama=False fest=True
+SOURCE name=kinoafisha cards=2 kept=1 status=ok
 [TL] cards=20 from https://perm.ticketland.ru/kino/
-[TL] SKIP tl_7829763 FESTIVAL TheatreHD: Globe: Двенадцатая ночь
 [TL] SKIP tl_7828278 DUP Нуреев: Щелкунчик
 [TL] SKIP tl_10823874 DUP Мороз
 [TL] SKIP tl_10901580 DUP Призрак оперы
@@ -92,23 +52,25 @@ SOURCE name=kinoafisha cards=3 kept=2 status=ok
 [TL] SKIP tl_7828280 FESTIVAL TheatreHD: Дрезден: Щелкунчик
 [TL] SKIP tl_8738513 FESTIVAL TheatreHD: Зальцбургский фестиваль: Курентзис: Кармен
 [TL] SKIP tl_9860257 FESTIVAL Арт-лекторий: Караваджо: Се человек
+[TL] SKIP tl_10665616 FESTIVAL Театр в кино: Золушка. Пермский театр оперы и балета
 SOURCE name=ticketland cards=1 kept=1 status=ok
-[C5] cards=16 from https://cinema5.ru/perm
+[C5] cards=17 from https://cinema5.ru/perm
 [C5] SKIP c5_14457 DUP БАСТА. Начало игры
 [C5] SKIP c5_14456 DUP Зима в Простоквашино
 [C5] SKIP c5_14418 DUP Три богатыря и Гуси-лебеди
 [C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
 [C5] SKIP c5_14303 NOT_FOREIGN country=Россия
 [C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
-[C5] SKIP c5_14815 DUP Дебют
-[C5] SKIP c5_11877 DUP Битва моторов
 [C5] SKIP c5_14304 DUP Три кота. Дальние страны
-[C5] SKIP c5_14163 DUP Рождение империи
+[C5] SKIP c5_14815 DUP Дебют
+[C5] SKIP c5_13003 DUP Сказочные выходные
+[C5] SKIP c5_11877 DUP Битва моторов
 [C5] SKIP c5_14652 DUP Ведьмин лес
+[C5] SKIP c5_11869 DUP Большой театр: Щелкунчик
 [C5] SKIP c5_1000000000565 NOT_FOREIGN country=None
-[C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
 [C5] SKIP c5_1000000000544 NOT_FOREIGN country=None
+[C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
 [C5] SKIP c5_15019 DUP Астрал. Ритуал Сантет
 SOURCE name=cinema5 cards=1 kept=1 status=ok
 [KP] poster backfill filled=0 cap=20
-[CACHE] purged=4 vacuum=0 size=1314816
+[CACHE] purged=2 vacuum=0 size=1314816
