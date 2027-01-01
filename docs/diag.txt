@@ -1,151 +1,87 @@
-SUMMARY candidates_processed=15 sources_ok=3/3
+SUMMARY candidates_processed=11 sources_ok=0/3
 === DIAG COPY START ===
-limit=200 foreign_films=15 429=0 403=0 cache_hits=44 cache_misses=15 sleep_total=139.8
-[DATE] refresh elki-13-1003116 -> 2026-12-31
-[DATE] refresh basta-nachalo-igry-1003045 -> 2027-01-11
-[DATE] refresh zima-v-prostokvashino-1003375 -> 2027-01-11
-[POSTER] url=https://img12.rl0.ru/afisha/e1050x600p1x0f2096x1198q85i/s2.afisha.ru/mediastorage/40/90/30b5964d0f584fda979477269040.jpg
-[TRAILER] afisha=1 url=https://s5.afisha.ru/mediastorage/bc/97/7656b47b36244d5db6dc291797bc.mp4#t=0.1
-[KP.dev] title='Волшебник Изумрудного города. Великий и ужасный' year=2026 status=200 original='Волшебник Изумрудного города. Великий и Ужасный' kp=- poster=1 t=0.87s
-[OMDb] attempt=1/2 title='Волшебник Изумрудного города. Великий и Ужасный' year=2026 status=200 imdb=- t=0.08s
-[OMDb] attempt=2/2 title='Волшебник Изумрудного города. Великий и ужасный' year=2026 status=200 imdb=- t=0.04s
-[OMDb] NO RATING FOUND for any variant of 'Волшебник Изумрудного города. Великий и ужасный'
-[PRICE] found=130 avg=560
-[POSTER] url=https://img.rl0.ru/afisha/e1200x630p0x76f1280x732q85iw13cc/s5.afisha.ru/mediastorage/be/5f/3e5b9252f3ad4825b0e20d055fbe.jpg
+limit=200 foreign_films=11 429=0 403=0 cache_hits=45 cache_misses=7 sleep_total=94.9
+[DATE] refresh elki-13-1003116 -> 2027-01-01
+[POSTER] url=https://img01.rl0.ru/afisha/e1200x630p2x602f6305x3603q85iw13cc/s4.afisha.ru/mediastorage/ef/4a/442acc40413e4517a7e55ef94aef.jpg
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Умка' year=2026 status=200 original='Умка' kp=- poster=1 t=0.98s
-[OMDb] attempt=1/1 title='Умка' year=2026 status=200 imdb=- t=0.06s
-[OMDb] NO RATING FOUND for any variant of 'Умка'
-[API] YT q='Умка trailer 2026' status=200 videoId=yb63sYv9OCk t=0.30s
-[PRICE] found=102 avg=523
-[POSTER] url=https://img06.rl0.ru/afisha/e1200x630p114x0f2370x1354q85iw18cc/s5.afisha.ru/mediastorage/66/2c/6f8c35a992d44cd68f4832002c66.png
+[KP.dev] title='Война и мир' year=2027 status=200 original='War & Peace' kp=8.029 poster=1 t=0.94s
+[OMDb] attempt=1/2 title='War & Peace' year=2027 status=200 imdb=- t=0.10s
+[OMDb] attempt=2/2 title='Война и мир' year=2027 status=200 imdb=- t=0.05s
+[OMDb] NO RATING FOUND for any variant of 'Война и мир'
+[API] YT q='War & Peace trailer 2027' status=200 videoId=KYWQm3WicnE t=0.40s
+[PRICE] found=40 avg=561
+[DATE] refresh golodnye-igry-rassvet-zhatvy-1001731 -> 2027-01-01
+[POSTER] url=https://img03.rl0.ru/afisha/e1200x630p368x0f2040x1166q85iw13cc/s5.afisha.ru/mediastorage/a1/60/beaffe3680d5441b90f4dc4060a1.png
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Три богатыря и гуси-лебеди' year=2026 status=200 original='Три богатыря и гуси-лебеди' kp=6.094 poster=1 t=0.88s
-[OMDb] attempt=1/2 title='Три богатыря и гуси-лебеди' year=2026 status=200 imdb=- t=0.05s
-[OMDb] attempt=2/2 title='Три богатыря и гуси-лебеди' year=2026 status=200 imdb=- t=0.04s
-[OMDb] NO RATING FOUND for any variant of 'Три богатыря и гуси-лебеди'
-[API] YT q='Три богатыря и гуси-лебеди trailer 2026' status=200 videoId=h9wmEO0J98g t=0.36s
-[PRICE] found=84 avg=419
-[DATE] refresh golodnye-igry-rassvet-zhatvy-1001731 -> 2026-12-31
-[DATE] refresh ochen-skazochnye-dela-1004818 -> 2026-12-31
-[DATE] refresh rozhdenie-imperii-306962 -> 2027-01-01
-[DATE] refresh debyut-1004401 -> 2027-01-11
-[POSTER] url=https://img05.rl0.ru/afisha/e1200x630p192x0f1535x877q85iw13cc/s4.afisha.ru/mediastorage/93/00/9cd1bd20ec7e4c2ea2d7f90f0093.jpg
+[KP.dev] title='Пчеловод 2' year=2027 status=200 original='The Beekeeper 2' kp=- poster=1 t=0.90s
+[OMDb] attempt=1/2 title='The Beekeeper 2' year=2027 status=200 imdb=- t=0.06s
+[OMDb] attempt=2/2 title='Пчеловод 2' year=2027 status=200 imdb=6.2 t=0.11s
+[OMDb] SUCCESS with Пчеловод 2
+[API] YT q='The Beekeeper 2 trailer 2027' status=200 videoId=AUVZV7KfuJE t=0.35s
+[PRICE] found=24 avg=453
+[KP] actors title='Пчеловод 2' id=7293756 found=3 status=200 t=0.31s
+[DATE] refresh ochen-skazochnye-dela-1004818 -> 2027-01-01
+[DATE] refresh zaklyate-povelitel-dush-1004598 -> 2027-01-01
+[DATE] refresh dom-kletka-spusk-k-dyavolu-1004132 -> 2027-01-01
+[DATE] refresh tri-kota-dalnie-strany-1003192 -> 2027-01-01
+[POSTER] url=https://img07.rl0.ru/afisha/e1200x630p0x61f2308x1319q85iw13cc/s.afisha.ru/mediastorage/ed/f5/b1522f738d5343cda5d0dbd9f5ed.png
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Над бездной' year=2026 status=200 original='Above the Below' kp=- poster=1 t=0.82s
-[OMDb] attempt=1/2 title='Above the Below' year=2026 status=200 imdb=- t=0.05s
-[OMDb] attempt=2/2 title='Над бездной' year=2026 status=200 imdb=- t=0.29s
-[OMDb] NO RATING FOUND for any variant of 'Над бездной'
-[API] YT q='Above the Below trailer 2026' status=200 videoId=aoJnW02WBHE t=0.33s
-[PRICE] found=22 avg=890
-[KP] actors title='Над бездной' id=5699476 found=3 status=200 t=0.24s
-[DATE] refresh tri-kota-dalnie-strany-1003192 -> 2026-12-31
-[DATE] refresh astral-ritual-santet-1005011 -> 2027-01-01
-[DATE] refresh rokki-eto-ya-1001981 -> 2026-12-31
-[POSTER] url=https://img03.rl0.ru/afisha/e1200x630p0x337f3543x2025q85iw13cc/s1.afisha.ru/mediastorage/91/25/9789af21091a4b5dafebb4bd2591.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Большой театр: Щелкунчик' year=2024 status=200 original='Большой театр: Щелкунчик' kp=8.352 poster=1 t=0.85s
-[OMDb] attempt=1/1 title='Большой театр: Щелкунчик' year=2024 status=200 imdb=- t=0.06s
-[OMDb] NO RATING FOUND for any variant of 'Большой театр: Щелкунчик'
-[API] YT q='Большой театр: Щелкунчик trailer 2024' status=200 videoId=jf_uK0CJ4FA t=0.50s
-[PRICE] found=28 avg=750
-[DATE] refresh kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476 -> 2026-12-31
-[DATE] refresh nureev-shchelkunchik-218002 -> 2026-12-31
-[POSTER] url=https://img05.rl0.ru/afisha/e1200x630p0x0f1050x600q85iw13cc/s3.afisha.ru/mediastorage/2a/e4/00af067dd7ce48e8bf3891b0e42a.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Театр в кино: Рождественская история' year=2025 status=200 original='Театр в кино: Рождественская история' kp=- poster=1 t=0.85s
-[OMDb] attempt=1/2 title='Театр в кино: Рождественская история' year=2025 status=200 imdb=- t=0.05s
-[OMDb] attempt=2/2 title='Театр в кино: Рождественская история' year=2025 status=200 imdb=- t=0.04s
-[OMDb] NO RATING FOUND for any variant of 'Театр в кино: Рождественская история'
-[API] YT q='Театр в кино: Рождественская история trailer 2025' status=200 videoId=IL_8603QotM t=0.28s
+[KP.dev] title='TheatreHD: Евгений Онегин' year=2026 status=200 original='TheatreHD: Евгений Онегин' kp=- poster=1 t=0.79s
+[OMDb] attempt=1/1 title='TheatreHD: Евгений Онегин' year=2026 status=200 imdb=- t=0.05s
+[OMDb] NO RATING FOUND for any variant of 'TheatreHD: Евгений Онегин'
+[API] YT q='TheatreHD: Евгений Онегин trailer 2026' status=200 videoId=JdXxwhozj44 t=0.35s
 [PRICE] found=16 avg=650
-[POSTER] url=https://img06.rl0.ru/afisha/e1200x630p11x0f1890x1080q85iw13cc/s4.afisha.ru/mediastorage/be/4c/d8880f7f4b13440a965ad9d94cbe.jpg
+[DATE] refresh mertvec-167324 -> 2027-01-19
+[DATE] refresh mult-v-kino-vypusk-203-chudesa-pod-elkiy-1005459 -> 2027-01-02
+[POSTER] url=https://img08.rl0.ru/afisha/e1200x630p28x0f1890x1080q85iw13cc/s3.afisha.ru/mediastorage/d8/63/87ac634b660b477780efacf663d8.png
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Мариинский театр: Щелкунчик' year=2012 status=200 original='Мариинский театр: Щелкунчик' kp=- poster=1 t=0.90s
-[OMDb] attempt=1/1 title='Мариинский театр: Щелкунчик' year=2012 status=200 imdb=- t=0.09s
-[OMDb] NO RATING FOUND for any variant of 'Мариинский театр: Щелкунчик'
-[API] YT q='Мариинский театр: Щелкунчик trailer 2012' status=200 videoId=rKWR5NkmcO0 t=0.40s
-[PRICE] found=16 avg=650
-[POSTER] url=https://img05.rl0.ru/afisha/e1200x630p0x0f2098x1200q85iw13cc/s3.afisha.ru/mediastorage/15/a5/d208242b4c93438b915f9e8aa515.jpg
+[KP.dev] title='Арт-лекторий: Джотто. Предчувствие Ренессанса' year=2023 status=200 original='Giotto e il sogno del Rinascimento' kp=- poster=1 t=0.84s
+[OMDb] attempt=1/2 title='Giotto e il sogno del Rinascimento' year=2023 status=200 imdb=- t=0.06s
+[OMDb] attempt=2/2 title='Арт-лекторий: Джотто. Предчувствие Ренессанса' year=2023 status=200 imdb=- t=0.05s
+[OMDb] NO RATING FOUND for any variant of 'Арт-лекторий: Джотто. Предчувствие Ренессанса'
+[API] YT q='Giotto e il sogno del Rinascimento trailer 2023' status=200 videoId=EKYws8Oixeo t=0.30s
+[PRICE] found=16 avg=500
+[POSTER] url=https://img03.rl0.ru/afisha/e1200x630p292x0f1633x933q85iw13cc/s4.afisha.ru/mediastorage/8d/8a/e6c1d8b18c754ec28a1efd468a8d.jpg
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Старый новый бывший' year=2026 status=200 original='Старый новый бывший' kp=- poster=1 t=0.79s
-[OMDb] attempt=1/1 title='Старый новый бывший' year=2026 status=200 imdb=- t=0.05s
-[OMDb] NO RATING FOUND for any variant of 'Старый новый бывший'
-[API] YT q='Старый новый бывший trailer 2026' status=200 videoId=q0FrjX-n7Rw t=0.31s
+[KP.dev] title='Арт-лекторий: Караваджо. Се человек' year=2025 status=200 original='The Sleeper. El Caravaggio perdido' kp=- poster=1 t=0.83s
+[OMDb] attempt=1/2 title='The Sleeper. El Caravaggio perdido' year=2025 status=200 imdb=6.7 t=0.05s
+[OMDb] SUCCESS with The Sleeper. El Caravaggio perdido
+[API] YT q='The Sleeper. El Caravaggio perdido trailer 2025' status=200 videoId=3J0H55NLJeA t=0.33s
+[PRICE] found=16 avg=500
+[POSTER] url=https://img.rl0.ru/afisha/e1200x630p0x227f2002x1144q85iw13cc/s5.afisha.ru/mediastorage/3d/24/92ef6b2b6b9e41f59130a4fc243d.jpg
+[TRAILER] afisha=0 url=-
+[KP.dev] title='TheatreHD: Роберт Уилсон. Орфей и Эвридика' year=1999 status=200 original='Orphée et Eurydice' kp=- poster=1 t=0.86s
+[OMDb] attempt=1/2 title='Orphée et Eurydice' year=1999 status=200 imdb=- t=0.06s
+[OMDb] attempt=2/2 title='TheatreHD: Роберт Уилсон. Орфей и Эвридика' year=1999 status=200 imdb=- t=0.05s
+[OMDb] NO RATING FOUND for any variant of 'TheatreHD: Роберт Уилсон. Орфей и Эвридика'
+[API] YT q='Orphée et Eurydice trailer 1999' status=200 videoId=xTexRJysXk0 t=0.29s
 [PRICE] found=16 avg=750
-[POSTER] url=https://img05.rl0.ru/afisha/e1200x630p0x210f3000x1714q85iw13cc/s4.afisha.ru/mediastorage/b2/2d/2589a957889147d59743b45e2db2.jpg
+[POSTER] url=https://img03.rl0.ru/afisha/e1200x630p0x0f2068x1182q85iw13cc/s.afisha.ru/mediastorage/15/23/88d7141ca6dd435386c5fa612315.jpg
 [TRAILER] afisha=0 url=-
-[KP.dev] title='Театр в кино: Снежная королева' year=2025 status=200 original='Театр в кино: Снежная королева' kp=- poster=1 t=0.93s
-[OMDb] attempt=1/2 title='Театр в кино: Снежная королева' year=2025 status=200 imdb=- t=0.05s
-[OMDb] attempt=2/2 title='Театр в кино: Снежная королева' year=2025 status=200 imdb=- t=0.04s
-[OMDb] NO RATING FOUND for any variant of 'Театр в кино: Снежная королева'
-[API] YT q='Театр в кино: Снежная королева trailer 2025' status=200 videoId=VZxnNJpEdFg t=0.30s
-[PRICE] found=16 avg=650
-[POSTER] url=https://img06.rl0.ru/afisha/e1200x630p0x805f5068x2896q85iw13cc/s.afisha.ru/mediastorage/db/26/372f8d0544ac4a29afdcaff126db.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Театр в кино: Женитьба Бальзаминова' year=2026 status=200 original='Театр в кино: Женитьба Бальзаминова' kp=- poster=1 t=0.79s
-[OMDb] attempt=1/2 title='Театр в кино: Женитьба Бальзаминова' year=2026 status=200 imdb=- t=0.07s
-[OMDb] attempt=2/2 title='Театр в кино: Женитьба Бальзаминова' year=2026 status=200 imdb=- t=0.04s
-[OMDb] NO RATING FOUND for any variant of 'Театр в кино: Женитьба Бальзаминова'
-[API] YT q='Театр в кино: Женитьба Бальзаминова trailer 2026' status=200 videoId=_q5ITm4wrq8 t=0.27s
-[PRICE] found=16 avg=650
-[POSTER] url=https://img03.rl0.ru/afisha/e1200x630p0x0f2067x1181q85iw13cc/s5.afisha.ru/mediastorage/af/e6/0ebc7e42838a47e0880c4fede6af.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='Безумный день в Комеди Франсез' year=2026 status=200 original='De la Comédie-Française' kp=7.009 poster=1 t=0.83s
-[OMDb] attempt=1/2 title='De la Comédie-Française' year=2026 status=200 imdb=- t=0.05s
-[OMDb] attempt=2/2 title='Безумный день в Комеди Франсез' year=2026 status=200 imdb=- t=0.05s
-[OMDb] NO RATING FOUND for any variant of 'Безумный день в Комеди Франсез'
-[API] YT q='De la Comédie-Française trailer 2026' status=200 videoId=vYSoVcuFxNg t=0.33s
-[PRICE] found=16 avg=650
-[KP] actors title='Безумный день в Комеди Франсез' id=13539331 found=3 status=200 t=0.24s
-[POSTER] url=https://img02.rl0.ru/afisha/e1200x630p65x77f3464x1979q85iw13cc/s5.afisha.ru/mediastorage/66/44/aadb905f3e264c6eb808aeb84466.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='TheatreHD: Нетребко: Богема' year=2008 status=200 original='La Bohème' kp=7.935 poster=1 t=0.90s
-[OMDb] attempt=1/2 title='La Bohème' year=2008 status=200 imdb=7.2 t=0.05s
-[OMDb] SUCCESS with La Bohème
-[API] YT q='La Bohème trailer 2008' status=200 videoId=K-gWwDYjNU4 t=0.34s
-[PRICE] found=16 avg=750
-[POSTER] url=https://img05.rl0.ru/afisha/e1200x630p0x0f2068x1182q85iw13cc/s3.afisha.ru/mediastorage/8c/a9/64e6379d7a854954b230ee32a98c.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='TheatreHD: Доминго. Тоска' year=1976 status=200 original='La traviata' kp=8.309 poster=1 t=0.83s
-[OMDb] attempt=1/2 title='La traviata' year=1976 status=200 imdb=7.7 t=0.05s
-[OMDb] SUCCESS with La traviata
-[API] YT q='La traviata trailer 1976' status=200 videoId=WSEhUkdtXis t=0.30s
-[PRICE] found=16 avg=750
-[POSTER] url=https://img04.rl0.ru/afisha/e1200x630p0x439f6720x3840q85iw13cc/s2.afisha.ru/mediastorage/6f/a9/47342e253c924e3987cfb11da96f.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='TheatreHD: Гамлет | Коллаж' year=2019 status=200 original='TheatreHD: Гамлет | Коллаж' kp=7.796 poster=1 t=0.79s
-[OMDb] attempt=1/1 title='TheatreHD: Гамлет | Коллаж' year=2019 status=200 imdb=- t=0.10s
-[OMDb] NO RATING FOUND for any variant of 'TheatreHD: Гамлет | Коллаж'
-[API] YT q='TheatreHD: Гамлет | Коллаж trailer 2019' status=200 videoId=6fsq0iknquA t=0.26s
-[PRICE] found=16 avg=650
-[POSTER] url=https://img04.rl0.ru/afisha/e1200x630p1x0f689x394q85iw13cc/s.afisha.ru/mediastorage/a0/bb/64a33fa65b45430eaf3c3057bba0.jpg
-[TRAILER] afisha=0 url=-
-[KP.dev] title='TheatreHD: Сказки Пушкина' year=2020 status=200 original='TheatreHD: Сказки Пушкина' kp=- poster=1 t=0.82s
-[OMDb] attempt=1/1 title='TheatreHD: Сказки Пушкина' year=2020 status=200 imdb=- t=0.05s
-[OMDb] NO RATING FOUND for any variant of 'TheatreHD: Сказки Пушкина'
-[API] YT q='TheatreHD: Сказки Пушкина trailer 2020' status=200 videoId=jTLNc-XJNFo t=0.29s
+[KP.dev] title='TheatreHD: Григорий Соколов. Концерт в Экс-ан-Провансе' year=2015 status=200 original='Grigory Sokolov à la Roque d'Anthéron' kp=- poster=1 t=0.90s
+[OMDb] attempt=1/2 title='Grigory Sokolov à la Roque d'Anthéron' year=2015 status=200 imdb=- t=0.10s
+[OMDb] attempt=2/2 title='TheatreHD: Григорий Соколов. Концерт в Экс-ан-Провансе' year=2015 status=200 imdb=- t=0.05s
+[OMDb] NO RATING FOUND for any variant of 'TheatreHD: Григорий Соколов. Концерт в Экс-ан-Провансе'
+[API] YT q='Grigory Sokolov à la Roque d'Anthéron trailer 2015' status=200 videoId=GuLN4v6EoTw t=0.29s
 [PRICE] found=16 avg=650
 [KA] cards=12 from https://www.kinoafisha.info/russia/perm/cinema/
 [KA] SKIP ka8382941 NOT_FOREIGN country=Россия / Китай
-[KA] SKIP ka8386399 NOT_FOREIGN country=Россия
-[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
-[KA] SKIP ka8385204 NOT_FOREIGN country=Россия
 [KA] SKIP ka8380103 NOT_FOREIGN country=Россия
-[KA] SKIP ka8385342 NOT_FOREIGN country=Россия
 [KA] SKIP ka8380090 NOT_FOREIGN country=Россия
 [KA] SKIP ka8380089 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385204 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385250 NOT_FOREIGN country=Россия
+[KA] SKIP ka8386399 NOT_FOREIGN country=Россия
+[KA] SKIP ka8385342 NOT_FOREIGN country=Россия
 [KA] SKIP ka8385730 NOT_FOREIGN country=Россия / Молдавия
-[KA] GET https://www.kinoafisha.info/movies/7667825/ attempt=1 status=502
 [KA] SKIP ka8377209 DUP Голодные игры: Рассвет Жатвы
-[KA] SKIP ka8376694 DUP Рокки — это я
-SOURCE name=kinoafisha cards=1 kept=1 status=ok
+[KA] SKIP ka8389028 DUP Пункт назначения. Семейное проклятие
+[KA] SKIP ka8387714 DUP Дом-клетка. Спуск к дьяволу
+SOURCE name=kinoafisha cards=0 kept=0 status=empty
 [TL] cards=20 from https://perm.ticketland.ru/kino/
-[TL] SKIP tl_7828278 DUP Нуреев: Щелкунчик
 [TL] SKIP tl_10823874 DUP Мороз
 [TL] SKIP tl_10901580 DUP Призрак оперы
 [TL] SKIP tl_11169369 FESTIVAL Театр в кино: МАМТ: Снежная королева
-[TL] SKIP tl_7829016 DUP Большой театр: Щелкунчик
 [TL] SKIP tl_8529139 FESTIVAL TheatreHD: Золотая Маска в кино: Гамлет | Коллаж
 [TL] SKIP tl_11165017 FESTIVAL TheatreHD: Доминго: Тоска
 [TL] SKIP tl_7829790 DUP Арт-лекторий: Джотто. Предчувствие Ренессанса
@@ -160,21 +96,24 @@ SOURCE name=kinoafisha cards=1 kept=1 status=ok
 [TL] SKIP tl_8738513 FESTIVAL TheatreHD: Зальцбургский фестиваль: Курентзис: Кармен
 [TL] SKIP tl_9860257 FESTIVAL Арт-лекторий: Караваджо: Се человек
 [TL] SKIP tl_10665616 FESTIVAL Театр в кино: Золушка. Пермский театр оперы и балета
-SOURCE name=ticketland cards=1 kept=1 status=ok
-[C5] cards=14 from https://cinema5.ru/perm
-[C5] SKIP c5_14456 DUP Зима в Простоквашино
-[C5] SKIP c5_14418 DUP Три богатыря и Гуси-лебеди
-[C5] SKIP c5_14457 DUP БАСТА. Начало игры
-[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
+[TL] SKIP tl_11188642 FESTIVAL TheatreHD: Роберт Уилсон: Орфей и Эвридика
+[TL] SKIP tl_7827915 DUP Театр в кино: Рождественская история
+[TL] SKIP tl_11160464 DUP Война и мир
+SOURCE name=ticketland cards=0 kept=0 status=empty
+[C5] cards=13 from https://cinema5.ru/perm
+[C5] SKIP c5_13448 DUP Чебурашка 3
+[C5] SKIP c5_13146 DUP Волшебник Изумрудного города. Великий и Ужасный
+[C5] SKIP c5_13358 DUP Умка
+[C5] SKIP c5_13085 DUP Хоттабыч
 [C5] SKIP c5_14303 NOT_FOREIGN country=Россия
-[C5] SKIP c5_1000000000570 NOT_FOREIGN country=None
+[C5] SKIP c5_14457 DUP БАСТА. Начало игры
+[C5] SKIP c5_14418 DUP Три богатыря и Гуси-лебеди
 [C5] SKIP c5_14304 DUP Три кота. Дальние страны
-[C5] SKIP c5_1000000000565 NOT_FOREIGN country=None
-[C5] SKIP c5_10430 DUP Нуреев: Щелкунчик
-[C5] SKIP c5_1000000000544 NOT_FOREIGN country=None
-[C5] SKIP c5_14768 DUP Дом-клетка. Спуск к дьяволу
-[C5] SKIP c5_1000000000562 NOT_FOREIGN country=None
+[C5] SKIP c5_14456 DUP Зима в Простоквашино
+[C5] SKIP c5_13317 DUP Голодные игры: Рассвет Жатвы
+[C5] SKIP c5_14399 DUP Пункт назначения. Семейное проклятие
 [C5] SKIP c5_14927 DUP Заклятье. Повелитель душ
-SOURCE name=cinema5 cards=1 kept=1 status=ok
+[C5] SKIP c5_14768 DUP Дом-клетка. Спуск к дьяволу
+SOURCE name=cinema5 cards=0 kept=0 status=empty
 [KP] poster backfill filled=0 cap=20
-[CACHE] purged=8 vacuum=0 size=1314816
+[CACHE] purged=0 vacuum=0 size=1314816

@@ -9,10 +9,10 @@ X-WR-CALNAME:Зарубежные фильмы в кинотеатрах
  Перми
 BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:golodnye-igry-rassvet-zhatvy-1001731-2026-12-31@perm-cinema
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20270101T022858Z
+UID:golodnye-igry-rassvet-zhatvy-1001731-2027-01-01@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/10703859/a05ce079-205b-4853-962a-9bfd522f94b3/600x900" wid
@@ -31,10 +31,34 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/golodnye-igry-rassve
  t-zhatvy-1001731/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Пчеловод 2
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270122
+DTSTAMP:20270101T022858Z
+UID:pchelovod-2-1005031-2027-01-22@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://img03.rl0.ru/afisha/e1200x630p368x0f2040x116
+ 6q85iw13cc/s5.afisha.ru/mediastorage/a1/60/beaffe3680d5441b90f4dc4060a1.pn
+ g" width="300">\n18+\nСтрана Великобритания\nГод: 2
+ 027\nIMDb: 6.2\nВ ролях: Джейсон Стэйтем\, Джере
+ ми Айронс\, Пом Клементьефф\nСредняя цена
+ : 453 ₽\n\nО фильме Адам Клэй\, бывший агент 
+ сверхсекретной организации «Пчеловоды»
+ \, объявил войну коррумпированной верхуш
+ ке американской власти и победил. Но теп
+ ерь система наносит ответный удар. На Кл
+ эя открыта охота\, и по его следу идут луч
+ шие из лучших — такие же безжалостные и 
+ смертоносные профессионалы\, к...\n\nТрейл
+ ер: https://www.youtube.com/watch?v=AUVZV7KfuJE\n\nПодробнее: h
+ ttps://www.afisha.ru/prm/schedule_cinema_product/pchelovod-2-1005031/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/pchelovod-2-1005031/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Бункер
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261231T021955Z
+DTSTAMP:20270101T022858Z
 UID:bunker-1004068-2027-01-14@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img04.rl0.ru/afisha/e1200x630p17x0f2186x1249
@@ -55,10 +79,55 @@ DESCRIPTION:<img src="https://img04.rl0.ru/afisha/e1200x630p17x0f2186x1249
 URL:https://www.afisha.ru/prm/schedule_cinema_product/bunker-1004068/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Над бездной
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20270101T022858Z
+UID:nad-bezdnoy-1005201-2027-01-07@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://img05.rl0.ru/afisha/e1200x630p192x0f1535x877
+ q85iw13cc/s4.afisha.ru/mediastorage/93/00/9cd1bd20ec7e4c2ea2d7f90f0093.jpg
+ " width="300">\n18+\nСтрана Великобритания\nГод: 20
+ 26\nВ ролях: Хиро Файнс Тиффин\, Айла Джекс
+ он-Ричи\, Кейтлин Фицджералд\n\nО фильме П
+ осле аварии в космосе трое астронавтов с
+ овершают экстренную посадку в открытый 
+ океан. Отрезанные от связи\, в ловушке на 
+ огромной глубине с критически низким за
+ пасом кислорода\, они вступают в гонку со
+  временем\, где каждый вдох может стать п
+ оследним. Экипажу приходится принимать 
+ быстрые реше...\n\nТрейлер: https://www.youtube.com/watc
+ h?v=aoJnW02WBHE\n\nПодробнее: https://www.afisha.ru/prm/schedule_
+ cinema_product/nad-bezdnoy-1005201/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/nad-bezdnoy-1005201/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Заклятье. Повелитель душ
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20270101T022858Z
+UID:zaklyate-povelitel-dush-1004598-2027-01-01@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/10853012/1692c25f-8601-4590-b62f-114f0dacaf40/600x900" wid
+ th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 5.3
+ \n\nО фильме Город потрясает череда стран
+ ных смертей. Полиция подозревает недавн
+ о появившегося в нем Уинтропа. Но в ходе 
+ расследования выясняется\, что все ответ
+ ы нужно искать там\, где зло собиралось и 
+ пряталось миллионы лет.\n\nТрейлер: https://www
+ .youtube.com/watch?v=-_-4fiQ3gwM\n\nПодробнее: https://www.afisha
+ .ru/prm/schedule_cinema_product/zaklyate-povelitel-dush-1004598/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
+ ush-1004598/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Дебют
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261231T021955Z
+DTSTAMP:20270101T022858Z
 UID:debyut-1004401-2027-01-11@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
@@ -78,10 +147,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/debyut-1004401/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:dom-kletka-spusk-k-dyavolu-1004132-2026-12-31@perm-cinema
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20270101T022858Z
+UID:dom-kletka-spusk-k-dyavolu-1004132-2027-01-01@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/16490236/20a80a63-6723-4767-ad38-cc144414d751/600x900" wid
@@ -100,34 +169,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
  yavolu-1004132/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Над бездной
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270107
-DTSTAMP:20261231T021955Z
-UID:nad-bezdnoy-1005201-2027-01-07@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://img05.rl0.ru/afisha/e1200x630p192x0f1535x877
- q85iw13cc/s4.afisha.ru/mediastorage/93/00/9cd1bd20ec7e4c2ea2d7f90f0093.jpg
- " width="300">\n18+\nСтрана Великобритания\nГод: 20
- 26\nВ ролях: Хиро Файнс Тиффин\, Айла Джекс
- он-Ричи\, Кейтлин Фицджералд\nСредняя цен
- а: 890 ₽\n\nО фильме После аварии в космосе 
- трое астронавтов совершают экстренную п
- осадку в открытый океан. Отрезанные от с
- вязи\, в ловушке на огромной глубине с кр
- итически низким запасом кислорода\, они 
- вступают в гонку со временем\, где каждый
-  вдох может стать последним. Экипажу при
- ходится принимать быстрые реше...\n\nТрейл
- ер: https://www.youtube.com/watch?v=aoJnW02WBHE\n\nПодробнее: h
- ttps://www.afisha.ru/prm/schedule_cinema_product/nad-bezdnoy-1005201/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/nad-bezdnoy-1005201/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Астрал. Ритуал Сантет
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T021955Z
+DTSTAMP:20270101T022858Z
 UID:astral-ritual-santet-1005011-2027-01-01@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
@@ -147,79 +192,32 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-ritual-santet
  -1005011/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Рокки — это я
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:rokki-eto-ya-1001981-2026-12-31@perm-cinema
+SUMMARY:🎬 Мертвец
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20270101T022858Z
+UID:mertvec-167324-2027-01-19@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10671298/c42be79b-f42f-47d4-a894-d13dd1c1ff09/600x900" wid
- th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 8.1
- \n\nВдохновляющий байопик о Сильвестре Ст
- аллоне от оскароносного режиссера «Зеле
- ной книги» Реальная история невероятног
- о успеха. Начинающий актер Сильвестр Ста
- ллоне пишет сценарий про молодого боксе
- ра. Блестящую историю хочет купить крупн
- ая голливудская студия\, но Сталлоне гот
- ов ее продать только при ус...\n\nТрейлер: ht
- tps://www.youtube.com/watch?v=V_g_Ut0jO-0\n\nПодробнее: https://w
- ww.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/rokki-eto-ya-1001981
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Кай и Герда: Путешествие к Снежн
- ой королеве
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476-2026-12-31@perm-c
- inema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/4486454/814d01aa-9f45-4da1-9755-46c3d676605a/600x900" widt
- h="300">\n6+\nСтрана Норвегия\nГод: 2025\n\nО фильм
- е Юная Герда отправляется на поиски Кая\,
-  который таинственно исчез. На пути\, пол
- ном опасностей\, она встречается с добры
- ми помощниками: птицами\, зверями\, охотн
- иком Сампо и волшебницей. И даже не подоз
- ревает\, что за ней следит невидимый враг
-  — Снежная королева и ее ученик-злодей Л
- уис. Д�евочка ...\n\nТрейлер: https://www.youtube.com/w
- atch?v=XkvpaPAjzh0\n\nПодробнее: https://www.afisha.ru/prm/schedu
- le_cinema_product/kay-i-gerda-puteshestvie-k-snezhnoy-koroleve-1002476/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/kay-i-gerda-puteshes
- tvie-k-snezhnoy-koroleve-1002476/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Заклятье. Повелитель душ
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:zaklyate-povelitel-dush-1004598-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10853012/1692c25f-8601-4590-b62f-114f0dacaf40/600x900" wid
- th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 5.3
- \n\nО фильме Город потрясает череда стран
- ных смертей. Полиция подозревает недавн
- о появившегося в нем Уинтропа. Но в ходе 
- расследования выясняется\, что все ответ
- ы нужно искать там\, где зло собиралось и 
- пряталось миллионы лет.\n\nТрейлер: https://www
- .youtube.com/watch?v=-_-4fiQ3gwM\n\nПодробнее: https://www.afisha
- .ru/prm/schedule_cinema_product/zaklyate-povelitel-dush-1004598/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
- ush-1004598/
+ kinopoisk-image/6201401/0ca9a5b2-4648-4a59-b270-1b24ac653792/600x900" widt
+ h="300">\n18+\nСтрана США\nГод: 1995\nКинопоиск: 7.9
+ \n\nМистический вестерн Джима Джармуша По
+ сле смерти родителей молодой счетовод Б
+ илли Блейк (Джонни Депп) в надежде найти 
+ работу приезжает на Дикий Запад\, где\, об
+ ороняясь\, убивает человека и сам получа
+ ет пулю. Его выхаживает индеец Никто (Гэр
+ и Фармер)\, принявший юношу за дух поэта У
+ илльяма Блейка\, которы...\n\nТрейлер: https://w
+ ww.youtube.com/watch?v=nn2nQMfLqwg\n\nПодробнее: https://www.afis
+ ha.ru/prm/schedule_cinema_product/mertvec-167324/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/mertvec-167324/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Голос русалки
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261231T021955Z
+DTSTAMP:20270101T022858Z
 UID:golos-rusalki-1003421-2027-01-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img07.rl0.ru/afisha/e1200x630p70x0f4361x2492
@@ -240,107 +238,27 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/golos-rusalki-100342
  1/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Мертвец
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:mertvec-167324-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/6201401/0ca9a5b2-4648-4a59-b270-1b24ac653792/600x900" widt
- h="300">\n18+\nСтрана США\nГод: 1995\nКинопоиск: 7.9
- \n\nМистический вестерн Джима Джармуша По
- сле смерти родителей молодой счетовод Б
- илли Блейк (Джонни Депп) в надежде найти 
- работу приезжает на Дикий Запад\, где\, об
- ороняясь\, убивает человека и сам получа
- ет пулю. Его выхаживает индеец Никто (Гэр
- и Фармер)\, принявший юношу за дух поэта У
- илльяма Блейка\, которы...\n\nТрейлер: https://w
- ww.youtube.com/watch?v=nn2nQMfLqwg\n\nПодробнее: https://www.afis
- ha.ru/prm/schedule_cinema_product/mertvec-167324/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/mertvec-167324/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Безумный день в Комеди Франсез
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261231T021955Z
+DTSTAMP:20270101T022858Z
 UID:bezumniy-den-v-komedi-fransez-1004464-2027-01-10@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img03.rl0.ru/afisha/e1200x630p0x0f2067x1181q
  85iw13cc/s5.afisha.ru/mediastorage/af/e6/0ebc7e42838a47e0880c4fede6af.jpg"
   width="300">\n18+\nСтрана Франция\nГод: 2026\nКиноп
  оиск: 7.0\nВ ролях: Полин Клеман\, Лоран Сто
- кер\, Жюльен Фрисон\nСредняя цена: 650 ₽\n\nО
-  фильме «Комеди Франсез» ставит «Макбет
- а». Что может пойти не так? Да буквально в
- се. День премьеры превращается в череду 
- катастроф\, но начинающему режиссеру Нин
- е и исполнителям главных ролей во что бы 
- то ни стало нужно сыграть спектакль\, вед
- ь от его успеха зависит будущее театра.\n
- \nТрейлер: https://www.youtube.com/watch?v=vYSoVcuFxNg\n\nПодр
- обнее: https://www.afisha.ru/prm/schedule_cinema_product/bezumniy-den
- -v-komedi-fransez-1004464/
+ кер\, Жюльен Фрисон\n\nО фильме «Комеди Фр
+ ансез» ставит «Макбета». Что может пойти
+  не так? Да буквально все. День премьеры п
+ ревращается в череду катастроф\, но начи
+ нающему режиссеру Нине и исполнителям г
+ лавных ролей во что бы то ни стало нужно 
+ сыграть спектакль\, ведь от его успеха за
+ висит будущее театра.\n\nТрейлер: https://www.you
+ tube.com/watch?v=vYSoVcuFxNg\n\nПодробнее: https://www.afisha.ru/
+ prm/schedule_cinema_product/bezumniy-den-v-komedi-fransez-1004464/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/bezumniy-den-v-komed
  i-fransez-1004464/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Гарри Поттер и Дары смерти. Часть 
- вторая
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:ka7667825-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://static.kinoafisha.info/k/movie_posters/220/u
- pload/movie_posters/5/2/8/7667825/c91bafb58635c0fd0f47db63716b50fb.jpg" wi
- dth="300">\nСтрана США / Великобритания\nГод: 20
- 11\nВ ролях: Дэниэл Рэдклифф\, Руперт Гринт
- \, Эмма Уотсон\n\nБитва за Хогвартс и финал
- ьная схватка юного волшебника с Волан-де
- -Мортом\n\nПодробнее: https://www.kinoafisha.info/movies/76
- 67825/
-URL:https://www.kinoafisha.info/movies/7667825/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Один дома
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:tl_7827894-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdn.kinopass.ru/r/ps/ru/9e/9ec2ab1c-020b-415
- a-a78a-db0c777b79fc/f3526bc6-a691-4664-9e27-e2f905ba07e8.jpg" width="300">
- \n0+\nСтрана США\nГод: 1990\nВ ролях: Маколей К
- алкин\, Джо Пеши\, Дэниел Стерн\n\nАбсолютн
- ый хит начала 90-х. Универсальная семейна
- я комедия о восьмилетнем Кевине\, которо
- го случайно оставили дома на время рожде
- ственских праздников\, ...\n\nПодробнее: https
- ://perm.ticketland.ru/kino/movie/1460514/
-URL:https://perm.ticketland.ru/kino/movie/1460514/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Рокки – это я
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T021955Z
-UID:c5_14213-2026-12-31@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://media.cinemabox.team/mds/movies/14213/poster
- -rokki-eto-ia.jpg" width="300">\n18+\nСтрана США\nВ ролях: 
- Энтони Ипполито\, Трэйси Леттс\, Аннасофи
- я Робб\n\nНачинающий актер Сильвестр Стал
- лоне пишет сценарий про молодого боксер
- а по имени Рокки. Блестящий проект хочет 
- купить крупная голливудская студия\, но 
- Сталлоне готов ее продать только при усл
- овии\, что главную роль сыграет он сам. Ст
- удийные боссы не воспринимают всерьез а
- мбиции молодого выскочки\, чье ...\n\nПодро
- бнее: https://cinema5.ru/perm/movie/14213-rokki-eto-ia
-URL:https://cinema5.ru/perm/movie/14213-rokki-eto-ia
 END:VEVENT
 END:VCALENDAR
