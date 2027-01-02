@@ -9,10 +9,10 @@ X-WR-CALNAME:Зарубежные фильмы в кинотеатрах
  Перми
 BEGIN:VEVENT
 SUMMARY:🎬 Голодные игры: Рассвет Жатвы
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20270101T022858Z
-UID:golodnye-igry-rassvet-zhatvy-1001731-2027-01-01@perm-cinema
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270102T022839Z
+UID:golodnye-igry-rassvet-zhatvy-1001731-2027-01-02@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/10703859/a05ce079-205b-4853-962a-9bfd522f94b3/600x900" wid
@@ -34,31 +34,31 @@ BEGIN:VEVENT
 SUMMARY:🎬 Пчеловод 2
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20270101T022858Z
+DTSTAMP:20270102T022839Z
 UID:pchelovod-2-1005031-2027-01-22@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img03.rl0.ru/afisha/e1200x630p368x0f2040x116
  6q85iw13cc/s5.afisha.ru/mediastorage/a1/60/beaffe3680d5441b90f4dc4060a1.pn
  g" width="300">\n18+\nСтрана Великобритания\nГод: 2
  027\nIMDb: 6.2\nВ ролях: Джейсон Стэйтем\, Джере
- ми Айронс\, Пом Клементьефф\nСредняя цена
- : 453 ₽\n\nО фильме Адам Клэй\, бывший агент 
- сверхсекретной организации «Пчеловоды»
- \, объявил войну коррумпированной верхуш
- ке американской власти и победил. Но теп
- ерь система наносит ответный удар. На Кл
- эя открыта охота\, и по его следу идут луч
- шие из лучших — такие же безжалостные и 
- смертоносные профессионалы\, к...\n\nТрейл
- ер: https://www.youtube.com/watch?v=AUVZV7KfuJE\n\nПодробнее: h
- ttps://www.afisha.ru/prm/schedule_cinema_product/pchelovod-2-1005031/
+ ми Айронс\, Пом Клементьефф\n\nО фильме Ад
+ ам Клэй\, бывший агент сверхсекретной ор
+ ганизации «Пчеловоды»\, объявил войну ко
+ ррумпированной верхушке американской в
+ ласти и победил. Но теперь система нанос
+ ит ответный удар. На Клэя открыта охота\, 
+ и по его следу идут лучшие из лучших — та
+ кие же безжалостные и смертоносные проф
+ ессионалы\, к...\n\nТрейлер: https://www.youtube.com/watc
+ h?v=AUVZV7KfuJE\n\nПодробнее: https://www.afisha.ru/prm/schedule_
+ cinema_product/pchelovod-2-1005031/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/pchelovod-2-1005031/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Бункер
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20270101T022858Z
+DTSTAMP:20270102T022839Z
 UID:bunker-1004068-2027-01-14@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img04.rl0.ru/afisha/e1200x630p17x0f2186x1249
@@ -82,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Над бездной
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20270101T022858Z
+DTSTAMP:20270102T022839Z
 UID:nad-bezdnoy-1005201-2027-01-07@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img05.rl0.ru/afisha/e1200x630p192x0f1535x877
@@ -104,10 +104,10 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/nad-bezdnoy-1005201/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Заклятье. Повелитель душ
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20270101T022858Z
-UID:zaklyate-povelitel-dush-1004598-2027-01-01@perm-cinema
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270102T022839Z
+UID:zaklyate-povelitel-dush-1004598-2027-01-02@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/10853012/1692c25f-8601-4590-b62f-114f0dacaf40/600x900" wid
@@ -124,33 +124,11 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/zaklyate-povelitel-d
  ush-1004598/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Дебют
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270111
-DTSTAMP:20270101T022858Z
-UID:debyut-1004401-2027-01-11@perm-cinema
-CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/10812607/91701751-6f3d-4c5d-b7ce-b87ef2090adf/600x900" wid
- th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 7.6
- \n\nО фильме Мона всю жизнь жила ради друг
- их\, откладывая собственные мечты на пот
- ом. Но когда она неожиданно для своей сем
- ьи решает присоединиться к труппе небол
- ьшого местного театра\, все меняется. Ест
- ь лишь одна проблема: энтузиазма у Моны х
- оть отбавляй\, а актерских навыков не хва
- тает. Помочь ей раскры...\n\nТрейлер: https://www
- .youtube.com/watch?v=lF9n06SMDPU\n\nПодробнее: https://www.afisha
- .ru/prm/schedule_cinema_product/debyut-1004401/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/debyut-1004401/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Дом-клетка. Спуск к дьяволу
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20270101T022858Z
-UID:dom-kletka-spusk-k-dyavolu-1004132-2027-01-01@perm-cinema
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270102T022839Z
+UID:dom-kletka-spusk-k-dyavolu-1004132-2027-01-02@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/16490236/20a80a63-6723-4767-ad38-cc144414d751/600x900" wid
@@ -169,11 +147,33 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/dom-kletka-spusk-k-d
  yavolu-1004132/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Дебют
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20270102T022839Z
+UID:debyut-1004401-2027-01-11@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/10812607/91701751-6f3d-4c5d-b7ce-b87ef2090adf/600x900" wid
+ th="300">\n18+\nСтрана США\nГод: 2026\nКинопоиск: 7.6
+ \n\nО фильме Мона всю жизнь жила ради друг
+ их\, откладывая собственные мечты на пот
+ ом. Но когда она неожиданно для своей сем
+ ьи решает присоединиться к труппе небол
+ ьшого местного театра\, все меняется. Ест
+ ь лишь одна проблема: энтузиазма у Моны х
+ оть отбавляй\, а актерских навыков не хва
+ тает. Помочь ей раскры...\n\nТрейлер: https://www
+ .youtube.com/watch?v=lF9n06SMDPU\n\nПодробнее: https://www.afisha
+ .ru/prm/schedule_cinema_product/debyut-1004401/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/debyut-1004401/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 Астрал. Ритуал Сантет
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20270101T022858Z
-UID:astral-ritual-santet-1005011-2027-01-01@perm-cinema
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270102T022839Z
+UID:astral-ritual-santet-1005011-2027-01-02@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
  kinopoisk-image/10768063/6c3d3d52-68b8-465a-9298-fc58d180c1e9/600x900" wid
@@ -192,32 +192,28 @@ URL:https://www.afisha.ru/prm/schedule_cinema_product/astral-ritual-santet
  -1005011/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Мертвец
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270119
-DTSTAMP:20270101T022858Z
-UID:mertvec-167324-2027-01-19@perm-cinema
+SUMMARY:🎬 Леди Баг и Супер-Кот. Возвращение
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270131
+DTSTAMP:20270102T022839Z
+UID:ledi-bag-i-super-kot-vozvrashchenie-1005469-2027-01-31@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
-DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
- kinopoisk-image/6201401/0ca9a5b2-4648-4a59-b270-1b24ac653792/600x900" widt
- h="300">\n18+\nСтрана США\nГод: 1995\nКинопоиск: 7.9
- \n\nМистический вестерн Джима Джармуша По
- сле смерти родителей молодой счетовод Б
- илли Блейк (Джонни Депп) в надежде найти 
- работу приезжает на Дикий Запад\, где\, об
- ороняясь\, убивает человека и сам получа
- ет пулю. Его выхаживает индеец Никто (Гэр
- и Фармер)\, принявший юношу за дух поэта У
- илльяма Блейка\, которы...\n\nТрейлер: https://w
- ww.youtube.com/watch?v=nn2nQMfLqwg\n\nПодробнее: https://www.afis
- ha.ru/prm/schedule_cinema_product/mertvec-167324/
-URL:https://www.afisha.ru/prm/schedule_cinema_product/mertvec-167324/
+DESCRIPTION:<img src="https://img09.rl0.ru/afisha/e1200x630p36x0f2040x1166
+ q85iw18cc/s1.afisha.ru/mediastorage/87/6c/22802bb5086c4cd0a1e21e816c87.jpg
+ " width="300">\n6+\nСтрана Франция\nГод: 2027\nВ роля
+ х: Анук Отбуа\, Бенжамен Болен\, Мари Нонн
+ енмахер\nСредняя цена: 660 ₽\n\nО фильме\n\nТ
+ рейлер: https://www.youtube.com/watch?v=Zl37PbY7Cqo\n\nПодроб
+ нее: https://www.afisha.ru/prm/schedule_cinema_product/ledi-bag-i-super
+ -kot-vozvrashchenie-1005469/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/ledi-bag-i-super-kot
+ -vozvrashchenie-1005469/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 Голос русалки
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20270101T022858Z
+DTSTAMP:20270102T022839Z
 UID:golos-rusalki-1003421-2027-01-28@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img07.rl0.ru/afisha/e1200x630p70x0f4361x2492
@@ -241,7 +237,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Безумный день в Комеди Франсез
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20270101T022858Z
+DTSTAMP:20270102T022839Z
 UID:bezumniy-den-v-komedi-fransez-1004464-2027-01-10@perm-cinema
 CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
 DESCRIPTION:<img src="https://img03.rl0.ru/afisha/e1200x630p0x0f2067x1181q
@@ -260,5 +256,27 @@ DESCRIPTION:<img src="https://img03.rl0.ru/afisha/e1200x630p0x0f2067x1181q
  prm/schedule_cinema_product/bezumniy-den-v-komedi-fransez-1004464/
 URL:https://www.afisha.ru/prm/schedule_cinema_product/bezumniy-den-v-komed
  i-fransez-1004464/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 Мертвец
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20270102T022839Z
+UID:mertvec-167324-2027-01-19@perm-cinema
+CATEGORIES:ЗАРУБЕЖНЫЕ-ФИЛЬМЫ,КИНО,ПЕРМЬ
+DESCRIPTION:<img src="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-
+ kinopoisk-image/6201401/0ca9a5b2-4648-4a59-b270-1b24ac653792/600x900" widt
+ h="300">\n18+\nСтрана США\nГод: 1995\nКинопоиск: 7.9
+ \n\nМистический вестерн Джима Джармуша По
+ сле смерти родителей молодой счетовод Б
+ илли Блейк (Джонни Депп) в надежде найти 
+ работу приезжает на Дикий Запад\, где\, об
+ ороняясь\, убивает человека и сам получа
+ ет пулю. Его выхаживает индеец Никто (Гэр
+ и Фармер)\, принявший юношу за дух поэта У
+ илльяма Блейка\, которы...\n\nТрейлер: https://w
+ ww.youtube.com/watch?v=nn2nQMfLqwg\n\nПодробнее: https://www.afis
+ ha.ru/prm/schedule_cinema_product/mertvec-167324/
+URL:https://www.afisha.ru/prm/schedule_cinema_product/mertvec-167324/
 END:VEVENT
 END:VCALENDAR
